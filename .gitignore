@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Dados, modelos e artefatos pesados (não versionar)
+data/raw/
+data/**/images/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+models/
+adapters/
+outputs/
+
+# Resultados gerados (manter results.csv versionável se desejado; ignorar figuras pesadas)
+results/figures/
+*.log
+
+# Segredos / ambiente
+.env
+.env.*
+*.key
+*.pem
+secrets*
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

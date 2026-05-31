@@ -1,0 +1,24 @@
+# Core ML
+torch
+transformers
+peft
+bitsandbytes
+unsloth  # Note: requires specific installation for some GPUs
+
+# Orchestration & Inference
+ollama
+langchain
+langchain-community
+langchain-openai
+
+# Data & Analysis
+pandas
+matplotlib
+seaborn
+scikit-learn
+tqdm
+
+# Quality & Testing
+pytest
+ruff
+black
