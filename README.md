@@ -1,22 +1,30 @@
-# teste-sml — Prova de conceito: SLM modular vs LLM de fronteira
+# teste-sml - Prova de conceito: SLM modular vs LLM de fronteira
 
-Prova de conceito (PoC) experimental do TCC **"Arquiteturas modulares de linguagem: eficiência operacional e viabilidade econômica na transição de LLMs para Small Language Models"**  (ICMC/USP).
+Prova de conceito (PoC) experimental do TCC "Arquiteturas modulares de linguagem: eficiencia operacional e viabilidade economica na transicao de LLMs para Small Language Models" (ICMC/USP).
 
-> **Status:** desenho e protocolo definidos · experimentos ainda **não executados** · resultados pendentes.
-> Nenhum número de resultado é reportado até a execução (integridade científica).
+> Status atual:
+> - desenho e protocolo definidos
+> - experimentos ainda nao executados
+> - resultados pendentes
+>
+> Nenhum numero de resultado e publicado antes da execucao (integridade cientifica).
 
 ---
 
-## 1. O que é
+## 1. Objetivo do estudo
 
-Um estudo empírico que testa se um **Small Language Model (SLM, 3–7B)** ajustado e orquestrado em **cascata** pode substituir um **LLM de fronteira (Gemini 3)** em duas tarefas corporativas, com **menor custo, menor latência e sem expor dados a terceiros** (soberania / LGPD), rodando em **hardware de consumidor**.
+Este projeto testa se um Small Language Model (SLM, 3-7B), ajustado com QLoRA e usado em cascata, consegue substituir um LLM de fronteira (Gemini 3) em tarefas corporativas.
 
-Duas tarefas, ambas reduzidas a **saída estruturada verificável** (para comparação objetiva):
+Hipotese central:
+- manter qualidade equivalente
+- reduzir custo e latencia
+- preservar soberania de dados (LGPD), com execucao local em hardware de consumidor
 
-- **Tarefa A — Conteúdo SEO:** dado um tema, gerar um artigo de blog otimizado para SEO (front-matter, H1/H2/H3, meta description, densidade de keyword, legibilidade, JSON-LD).
-- **Tarefa B — OCR → dados:** dado texto bruto de OCR, entender e estruturar em **CSV** e **Markdown** válidos.
+Tarefas avaliadas (ambas com saida estruturada verificavel):
+- Tarefa A - Conteudo SEO: dado um tema, gerar artigo otimizado (front-matter, H1/H2/H3, meta description, densidade de keyword, legibilidade e JSON-LD).
+- Tarefa B - OCR para dados: dado texto bruto de OCR, estruturar em CSV e Markdown validos.
 
-## 2. Como funciona (arquitetura em cascata)
+## 2. Como a arquitetura funciona
 
 ```
   ENTRADA                                                        
@@ -37,29 +45,60 @@ Duas tarefas, ambas reduzidas a **saída estruturada verificável** (para compar
    SAÍDA do SLM           [TIER 1] LLM via API (Gemini 3)        
 ```
 
-O SLM local resolve a maioria das consultas a custo ~zero e em privacidade; o LLM de fronteira só é acionado quando o roteador detecta baixa confiança ou ambiguidade. Esse é o mecanismo que a tese busca provar: **custo proporcional à complexidade real de cada consulta.**
+O SLM local resolve a maioria das consultas com baixo custo e sem sair do perimetro local.
+O LLM de fronteira so e acionado quando o roteador detecta baixa confianca, ambiguidade ou quebra de criterio de qualidade.
 
-## 3. Hardware usado (detectado)
+Tese testada: custo proporcional a complexidade real de cada consulta.
+
+## 3. Hardware
 
 | Nó | Especificação | Função |
 |---|---|---|
 | Estação | Intel Core i7-12700 (10C/20T) · **NVIDIA RTX 5060 Ti 16 GB** (Blackwell) · 64 GB RAM | Treino (QLoRA) + serving principal |
 | Borda | Apple Mac Mini M4 · 16 GB | Inferência on-device (Metal) |
 
-> ⚠️ A RTX 50xx (Blackwell, `sm_120`) exige **CUDA 12.8+** e versões recentes de Unsloth/bitsandbytes. Validar com treino-fumaça antes de treinar.
+> Atencao: RTX 50xx (Blackwell, sm_120) exige CUDA 12.8+ e versoes recentes de Unsloth/bitsandbytes.
+> Recomenda-se validar com treino fumaca antes do treino completo.
 
-## 4. Os testes
+## 4. Desenho experimental
 
-5 configurações × 2 tarefas: **(A)** LLM puro · **(B)** SLM base · **(C)** SLM+QLoRA · **(D) cascata (a tese)** · **(E)** escala 7B.
-Ablações: limiar de roteamento τ; gramática on/off; com/sem QLoRA.
+5 configuracoes x 2 tarefas:
+- (A) LLM puro
+- (B) SLM base
+- (C) SLM + QLoRA
+- (D) Cascata (hipotese principal)
+- (E) Escala 7B
 
-**Métricas:** Schema Adherence Score (SAS), score SEO, F1 por campo, custo/1k, latência TTFT/TPOT p50/p95, % escalonamento, TCO + break-even.
-**Estatística:** TOST (equivalência), Scheirer-Ray-Hare, Wilcoxon.
-**Critério de sucesso:** cascata com qualidade equivalente a A, custo ≤ 30%, SAS ≥ 99%, p95 local sub-segundo.
+Ablacoes:
+- limiar de roteamento (tau)
+- gramatica on/off
+- com/sem QLoRA
 
-### Tabela head-to-head — Cascata SLM (D) vs Gemini 3 (A)
+Metricas:
+- Schema Adherence Score (SAS)
+- score SEO
+- F1 por campo
+- custo/1k
+- latencia TTFT/TPOT p50/p95
+- percentual de escalonamento
+- TCO e break-even
 
-> **Resultados PENDENTES** — preenchidos após a execução. Δ e "vencedor" são calculados ao final; gaps abaixo do limiar de significância são marcados como *depende de metodologia*. Nenhum número antes da execução (integridade científica).
+Estatistica:
+- TOST (equivalencia)
+- Scheirer-Ray-Hare
+- Wilcoxon
+
+Criterio de sucesso:
+- cascata com qualidade equivalente ao braco A
+- custo <= 30% do baseline
+- SAS >= 99%
+- latencia local p95 sub-segundo
+
+### Tabela comparativa - Cascata SLM (D) vs Gemini 3 (A)
+
+> Resultados pendentes: a tabela sera preenchida apos a execucao.
+> Delta e vencedor serao calculados ao final.
+> Nenhum numero e publicado antes da coleta (integridade cientifica).
 
 | Métrica / Tarefa | Vencedor · Δ | Cascata SLM (D) | Gemini 3 (A) |
 |---|---|---|---|
@@ -71,18 +110,19 @@ Ablações: limiar de roteamento τ; gramática on/off; com/sem QLoRA.
 | Custo / 1k consultas (USD) | _pendente_ | — | — |
 | % escalonamento ao LLM | _pendente_ | — | — |
 
-> **Snapshot (a redigir):** uma frase resumindo onde a cascata vence (esperado: SAS, custo, latência) e onde o LLM puro ainda lidera (esperado: ambiguidade alta / fora de domínio). Fonte dos números: medições próprias (este repositório) — ver `results/results.csv`.
+> Snapshot (a redigir): resumo de onde a cascata vence (esperado: SAS, custo, latencia) e onde o LLM puro ainda lidera (esperado: ambiguidade alta/fora de dominio).
+> Fonte dos numeros: medicoes proprias deste repositorio (results/results.csv).
 
-O **padrão reutilizável** desta tabela (e o exemplo de referência) está em [`docs/template-case-study.md`](docs/template-case-study.md).
+O padrao reutilizavel desta tabela esta em docs/template-case-study.md.
 
-## 5. Estrutura do repositório
+## 5. Estrutura do repositorio
 
 ```
 teste-sml/
 ├── README.md                 # este arquivo (visão geral + como funciona)
 ├── paper.md                  # preprint estilo arXiv (protocolo científico)
 ├── PLAN.md                   # estudo experimental detalhado + fundamentação
-├── claude.md                 # contexto vivo do projeto (decisões, roadmap)
+├── claude.md                 # notas de contexto e roadmap do projeto
 ├── requirements.txt          # (a criar) deps com versões Blackwell
 ├── schemas/                  # (a criar) seo_article + ocr_record (JSON Schema)
 ├── data/                     # (a criar) seo/ e ocr/ (raw, synthetic, gold)
@@ -91,27 +131,34 @@ teste-sml/
 └── results/                  # (a criar) results.csv, stats, figures
 ```
 
-## 6. Como reproduzir (fases)
+## 6. Como reproduzir
 
-- **F0 Setup** — ambiente CUDA 12.8 + Unsloth; treino-fumaça; Ollama com Qwen2.5; chave Gemini 3.
-- **F1 Baselines** — rodar braços A e B; medir custo/latência/SAS.
-- **F2 Dados** — destilar dataset SEO; anotar gold OCR.
-- **F3 Fine-tuning** — QLoRA 3B (→ C) e 7B (→ E).
-- **F4 Cascata** — roteador + decodificação restrita (→ D) + ablações.
-- **F5 Análise** — testes estatísticos, TCO/break-even, figuras.
-- **F6 Entregável** — framework de decisão + redação Cap. 3 e 4 do TCC.
+- F0 Setup - ambiente CUDA 12.8 + Unsloth; treino fumaca; Ollama com Qwen2.5; chave Gemini 3.
+- F1 Baselines - rodar bracos A e B; medir custo/latencia/SAS.
+- F2 Dados - destilar dataset SEO; anotar gold OCR.
+- F3 Fine-tuning - QLoRA 3B (C) e 7B (E).
+- F4 Cascata - roteador + decodificacao restrita (D) + ablacoes.
+- F5 Analise - testes estatisticos, TCO/break-even, figuras.
+- F6 Entregavel - framework de decisao + redacao dos capitulos 3 e 4 do TCC.
 
 ## 7. Documentos do projeto
 
-- **`paper.md`** — preprint estilo arXiv (resumo, related work, metodologia, protocolo, referências verificadas).
-- **`PLAN.md`** — estudo detalhado: modelos, técnicas, orçamento de VRAM, fundamento de cada escolha.
-- **`claude.md`** — contexto vivo, decisões travadas e roadmap.
-- **`../tcc.md`** — monografia.
-- **`../material-apoio/`** — fontes de pesquisa e relatórios de verificação de citações.
+- paper.md - preprint estilo arXiv (resumo, related work, metodologia, protocolo e referencias verificadas).
+- PLAN.md - estudo detalhado: modelos, tecnicas, orcamento de VRAM e justificativas.
+- claude.md - notas internas de contexto e roadmap do projeto.
+- ../tcc.md - monografia.
+- ../material-apoio/ - fontes de pesquisa e relatorios de verificacao de citacoes.
 
 ## 8. Base factual
 
-Todas as referências foram **verificadas contra fonte primária** (arXiv/ACL) em 31/05/2026, em duas rodadas adversariais. A lista completa em formato ABNT está em `PLAN.md §11` e em `paper.md`. Itens ainda não verificados (Marlin, LoRAX, Banking77) não são citados.
+Todas as referencias foram verificadas contra fonte primaria (arXiv/ACL) em 31/05/2026, em duas rodadas adversariais.
+A lista completa em formato ABNT esta em PLAN.md (secao 11) e em paper.md.
+Itens ainda nao verificados (Marlin, LoRAX, Banking77) nao sao citados.
 
 ---
-*Projeto em desenvolvimento —  (ICMC/USP).*
+## 9. Autoria
+
+Autor do projeto: Neilton Rocha da Silva.
+Nao ha contribuidores de IA listados como autores deste projeto.
+
+Projeto em desenvolvimento (ICMC/USP).
