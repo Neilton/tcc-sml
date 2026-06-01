@@ -1,0 +1,11 @@
+# Braço D — Cascata (a tese): SLM(C) + decodificação restrita → roteador → DeepSeek
+arm: D
+generator: cascade
+slm_model: qwen3:4b-instruct-2507-q4_K_M
+adapter: adapters/seo-4b      # usa o SLM ajustado (C) como tier 0
+constrained_decoding: true    # Outlines/XGrammar (F4.2)
+escalation_role: cascade      # llm_api: deepseek/deepseek-v4-flash
+tau: 0.5                       # limiar de confiança (varrido na F4.4, no val)
+min_quality: 0.0
+temperature: 0.0
+reps: 3

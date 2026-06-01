@@ -1,0 +1,9 @@
+# Braço E — escala: Qwen3.5-9B + QLoRA (curva de escala vs C)
+arm: E
+generator: slm_local
+model: qwen3.5:9b
+adapter: adapters/seo-9b   # e adapters/ocr-9b conforme a tarefa
+constrained_decoding: false
+think: false              # Qwen3.5-9B raciocina por padrão; desligado p/ comparar com o 4B (não-thinking)
+temperature: 0.0
+reps: 3

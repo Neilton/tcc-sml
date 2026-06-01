@@ -47,7 +47,7 @@ Este trabalho operacionaliza essas evidências em uma prova de conceito que mede
 A entrada (tema, para a Tarefa A; imagem/documento, para a Tarefa B) é pré-processada — na Tarefa B, por OCR local. Um SLM ajustado por QLoRA, com decodificação restrita, gera a saída no esquema-alvo. Um roteador/verificador avalia validade de esquema, confiança (limiar τ) e qualidade mínima; consultas aprovadas retornam a saída do SLM, e as demais são escaladas a um LLM de fronteira.
 
 ### 3.2 Modelos
-SLM principal: **Qwen2.5-3B-Instruct**; braço de escala: **Qwen2.5-7B-Instruct**; braço teórico opcional: **Phi-3.5-mini**; LLM de fronteira (baseline e topo da cascata): **Gemini 3** (via API).
+SLM principal: **Qwen3-4B-Instruct-2507** (não-thinking); braço de escala: **Qwen3.5-9B** (modelo de raciocínio, rodado com raciocínio desligado para comparabilidade). LLMs de fronteira via **OpenRouter**: o baseline/teto (braço A) é **Gemini 3.5 Flash** (`google/gemini-3.5-flash`) e o topo da cascata (alvo do escalonamento no braço D) é **DeepSeek v4 flash** (`deepseek/deepseek-v4-flash`).
 
 ### 3.3 Técnicas
 Ajuste fino por **QLoRA 4-bit** [12]; **decodificação restrita** (Outlines/XGrammar) [3,10]; **cascata com roteamento por confiança** [6,7,9]; **destilação** de dados do LLM professor para a Tarefa A.

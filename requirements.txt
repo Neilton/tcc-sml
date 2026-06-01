@@ -1,24 +1,58 @@
-# Core ML
-torch
-transformers
-peft
-bitsandbytes
-unsloth  # Note: requires specific installation for some GPUs
+# ------------------------------------------------------------------
+# teste-sml — dependências da PoC (SLM modular vs LLM de fronteira)
+# Hardware alvo: RTX 5060 Ti 16 GB (Blackwell, sm_120) sob WSL2 / Ubuntu 24.04
+#
+# ⚠️ BLACKWELL (sm_120): o PyTorch precisa de wheels CUDA 12.8+.
+#    Instale o torch ANTES do resto, a partir do índice cu128:
+#
+#        pip install torch --index-url https://download.pytorch.org/whl/cu128
+#
+#    Depois:   pip install -r requirements.txt
+#    Valide:   python scripts/check_env.py     (espera capability sm_120 = (12, 0))
+#    Gate:     python scripts/smoke_qlora.py    (treino-fumaça QLoRA 3B)
+#
+# OCR (Tarefa B) exige o binário do Tesseract no SO:
+#        sudo apt-get install -y tesseract-ocr tesseract-ocr-por
+# Serving local exige o Ollama (binário, não-pip): https://ollama.com
+#        ollama pull qwen3:4b-instruct-2507-q4_K_M && ollama pull qwen3.5:9b
+# ------------------------------------------------------------------
 
-# Orchestration & Inference
-ollama
-langchain
-langchain-community
-langchain-openai
+# --- Fine-tuning QLoRA (4-bit) ---
+unsloth                  # QLoRA rápido; requer build recente p/ kernel sm_120
+bitsandbytes>=0.45.0     # 4-bit; versões antigas NÃO compilam sm_120
+transformers>=4.46.0
+peft>=0.13.0
+trl>=0.12.0
+accelerate>=1.0.0
+datasets>=3.0.0
 
-# Data & Analysis
-pandas
-matplotlib
-seaborn
-scikit-learn
-tqdm
+# --- Saída estruturada (decodificação restrita) ---
+outlines>=0.1.0          # alternativa equivalente: xgrammar
+jsonschema>=4.23.0
 
-# Quality & Testing
-pytest
-ruff
-black
+# --- LLM de fronteira via OpenRouter (baseline A + topo da cascata) ---
+openai>=1.50.0           # cliente compatível com a API do OpenRouter (Gemini Flash + DeepSeek)
+
+# --- OCR local (Tarefa B) — soberania de dados (roda no perímetro) ---
+pytesseract>=0.3.13      # wrapper; requer binário tesseract-ocr
+paddleocr>=2.9.0         # alternativa de layout: python-doctr
+pillow>=10.4.0
+
+# --- Métricas, estatística e figuras ---
+pandas>=2.2.0
+numpy>=1.26.0
+scipy>=1.14.0            # base p/ Scheirer-Ray-Hare (rank + qui-quadrado, manual)
+statsmodels>=0.14.0      # TOST (teste de equivalência) e Wilcoxon
+matplotlib>=3.9.0
+seaborn>=0.13.0
+textstat>=0.7.4          # legibilidade (Flesch) p/ o score SEO composto
+
+# --- Utilidades ---
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+jupyter>=1.1.0
+pyyaml>=6.0               # configs por braço (experiments/configs/*.yaml)
+
+# --- Qualidade / testes ---
+pytest>=8.3.0
+ruff>=0.7.0

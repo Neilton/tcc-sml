@@ -47,10 +47,11 @@ Ambas reduzem-se a **saída estruturada verificável** → comparação objetiva
 
 | Papel | Modelo | Por quê (fundamento) | Cabe no 5060 Ti? |
 |---|---|---|---|
-| **SLM principal** | **Qwen2.5-3B-Instruct** | Forte em PT-BR e saída estruturada; treina rápido; roda nos 2 nós (inclusive Mac Mini) | QLoRA 4-bit folgado (~6-8 GB) |
-| **Braço de escala** | **Qwen2.5-7B-Instruct** | Mede ganho marginal de escala; ainda hardware de consumidor | QLoRA 4-bit viável (~10-13 GB, grad-checkpointing) |
+| **SLM principal** | **Qwen3-4B-Instruct-2507** (não-thinking) | Forte em PT-BR e saída estruturada; instruct atualizado (ago/2025); roda nos 2 nós | QLoRA 4-bit folgado (~6-8 GB); inferência ~3.9 GB |
+| **Braço de escala** | **Qwen3.5-9B** (raciocínio; rodado c/ `think=False`) | Mede ganho de escala; supera Qwen3-30B em benchmarks; ainda hardware de consumidor | QLoRA 4-bit viável; inferência ~8.4 GB |
 | **Braço teórico (opc.)** | **Phi-3.5-mini** | Liga ao pilar "textbook quality / curadoria > escala" (phi) | Treina folgado |
-| **LLM baseline + topo da cascata** | **Gemini 3** (API) | Teto de qualidade e custo; multimodal (útil p/ OCR fim-a-fim) | N/A (nuvem) |
+| **LLM baseline / teto (braço A)** | **Gemini 3.5 Flash** (`google/gemini-3.5-flash`, via OpenRouter) | Teto de qualidade; multimodal (útil p/ OCR fim-a-fim) | N/A (nuvem) |
+| **Topo da cascata (braço D)** | **DeepSeek v4 flash** (`deepseek/deepseek-v4-flash`, via OpenRouter) | Alvo barato do escalonamento (10-40x < teto); minimiza custo por consulta escalada | N/A (nuvem) |
 
 Fundamento da faixa 1-7B: SLMs ajustados atingem paridade em tarefas restritas (Zadenoori 2025; Jhandi et al. 2025 — um opt-350m ajustado chega a 77,55% no ToolBench, superando generalistas grandes) e custam 10-30× menos em inferência saturada (Belcák et al. 2025).
 
@@ -76,11 +77,11 @@ Mesmo conjunto de teste submetido a **5 braços × 2 tarefas**:
 
 | Braço | Configuração | Hipótese que testa |
 |---|---|---|
-| A | LLM puro (Gemini 3) | Teto de qualidade/custo |
+| A | LLM puro (Gemini 3.5 Flash) | Teto de qualidade/custo |
 | B | SLM base (sem FT) | Piso |
 | C | SLM + QLoRA | H2 (ganho do FT) |
-| D | **Cascata** (C → roteador → A) | **H1 (a tese)** |
-| E (opc.) | Qwen2.5-7B + QLoRA / VLM p/ OCR | Curva de escala |
+| D | **Cascata** (C → roteador → DeepSeek v4 flash) | **H1 (a tese)** |
+| E (opc.) | Qwen3.5-9B + QLoRA | Curva de escala |
 
 **Ablations:** (1) varredura do limiar de roteamento τ (0,0→1,0); (2) constrained decoding ligado vs desligado (efeito em SAS e latência); (3) com vs sem QLoRA.
 
@@ -90,8 +91,8 @@ Mesmo conjunto de teste submetido a **5 braços × 2 tarefas**:
 
 | Operação | Estimativa | Status |
 |---|---|---|
-| QLoRA 4-bit, Qwen2.5-3B, seq 2048, batch 2-4 | ~6-8 GB | ✅ folgado |
-| QLoRA 4-bit, Qwen2.5-7B, seq 2048, batch 1-2 + grad-checkpoint | ~10-13 GB | ✅ viável |
+| QLoRA 4-bit, Qwen3-4B-Instruct-2507, seq 2048, batch 2-4 | ~6-8 GB | ✅ folgado (gate validado) |
+| QLoRA 4-bit, Qwen3.5-9B, seq 2048, batch 1-2 + grad-checkpoint | ~10-13 GB | ✅ viável |
 | Inferência Q4: 3B / 7B / 14B | ~2,5 / ~5 / ~9 GB | ✅ todos cabem |
 
 Estratégias se faltar VRAM no 7B: `gradient_checkpointing`, `paged_adamw_8bit`, reduzir seq len/batch, acumulação de gradiente. Preparo de dados e OCR vão para CPU/RAM.
@@ -100,7 +101,7 @@ Estratégias se faltar VRAM no 7B: `gradient_checkpointing`, `paged_adamw_8bit`,
 
 ## 7. Datasets
 
-- **Tarefa A (SEO):** destilação — Gemini 3 gera N artigos SEO de alta qualidade em temas variados → curadoria → split train/val/test. Gold de avaliação = temas held-out + checklist SEO objetivo.
+- **Tarefa A (SEO):** destilação — o professor (Gemini 3.5 Flash, via OpenRouter) gera N artigos SEO de alta qualidade em temas variados → curadoria → split train/val/test. Gold de avaliação = temas held-out + checklist SEO objetivo.
 - **Tarefa B (OCR):** datasets públicos (**SROIE**, **FUNSD**, **CORD**, **DocILE**) ou documentos PT-BR anotados; pipeline imagem → OCR local → gold estruturado (campos→valores) para F1.
 
 ---
@@ -118,8 +119,8 @@ Estratégias se faltar VRAM no 7B: `gradient_checkpointing`, `paged_adamw_8bit`,
 
 ## 9. Fases de execução (o plano)
 
-- **F0 — Setup:** repo (`schemas/`, `src/`, `requirements.txt`); ambiente CUDA 12.8 + Unsloth/bitsandbytes Blackwell; treino-fumaça de 3B p/ validar `sm_120`; Ollama com Qwen2.5-3B/7B; chave Gemini 3.
-- **F1 — Baselines:** rodar A (Gemini 3) e B (SLM base) nas 2 tarefas; instrumentar custo/latência/SAS.
+- **F0 — Setup:** repo (`schemas/`, `src/`, `requirements.txt`); ambiente CUDA 12.8 + Unsloth/bitsandbytes Blackwell; treino-fumaça p/ validar `sm_120`; Ollama com Qwen3-4B-Instruct-2507 + Qwen3.5-9B; chave OpenRouter (Gemini 3.5 Flash + DeepSeek v4 flash).
+- **F1 — Baselines:** rodar A (Gemini 3.5 Flash) e B (SLM base) nas 2 tarefas; instrumentar custo/latência/SAS.
 - **F2 — Dados:** destilar dataset SEO; montar/anotar gold OCR; splits estritos.
 - **F3 — Fine-tuning:** QLoRA 3B (→ braço C); medir; depois 7B (braço E).
 - **F4 — Cascata:** roteador + constrained decoding (→ braço D); ablations (τ, gramática).

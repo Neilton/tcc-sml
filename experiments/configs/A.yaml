@@ -1,0 +1,8 @@
+# Braço A — LLM de fronteira puro (teto de qualidade e custo)
+arm: A
+role: ceiling          # llm_api: google/gemini-3.5-flash via OpenRouter
+generator: llm_api
+constrained_decoding: false
+reasoning_effort: low  # Gemini obriga reasoning; 'low' minimiza overhead (fixo p/ todos)
+temperature: 0.0
+reps: 3

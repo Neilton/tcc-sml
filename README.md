@@ -13,7 +13,7 @@ Prova de conceito (PoC) experimental do TCC "Arquiteturas modulares de linguagem
 
 ## 1. Objetivo do estudo
 
-Este projeto testa se um Small Language Model (SLM, 3-7B), ajustado com QLoRA e usado em cascata, consegue substituir um LLM de fronteira (Gemini 3) em tarefas corporativas.
+Este projeto testa se um Small Language Model (SLM, 3-7B), ajustado com QLoRA e usado em cascata, consegue substituir um LLM de fronteira (Gemini 3.5 Flash, via OpenRouter) em tarefas corporativas.
 
 Hipotese central:
 - manter qualidade equivalente
@@ -34,7 +34,7 @@ Tarefas avaliadas (ambas com saida estruturada verificavel):
   [PRÉ-PROCESSO]  Tarefa B: OCR local (Tesseract/PaddleOCR)  ← dado não sai do perímetro
         │                                                        
         ▼                                                        
-  [TIER 0] SLM LOCAL (Qwen2.5-3B + QLoRA)                        
+  [TIER 0] SLM LOCAL (Qwen3-4B-Instruct-2507 + QLoRA)            
            + decodificação restrita (Outlines/XGrammar)  ← garante JSON/CSV válido
         │                                                        
         ▼                                                        
@@ -42,7 +42,8 @@ Tarefas avaliadas (ambas com saida estruturada verificavel):
         │                         │                              
      aceita (maioria)          escala (casos difíceis)           
         ▼                         ▼                              
-   SAÍDA do SLM           [TIER 1] LLM via API (Gemini 3)        
+   SAÍDA do SLM           [TIER 1] LLM via OpenRouter            
+                          (DeepSeek v4 flash — topo da cascata)  
 ```
 
 O SLM local resolve a maioria das consultas com baixo custo e sem sair do perimetro local.
@@ -59,6 +60,33 @@ Tese testada: custo proporcional a complexidade real de cada consulta.
 
 > Atencao: RTX 50xx (Blackwell, sm_120) exige CUDA 12.8+ e versoes recentes de Unsloth/bitsandbytes.
 > Recomenda-se validar com treino fumaca antes do treino completo.
+
+### Ambiente validado (F0 — gate Blackwell PASSOU em 31/05/2026)
+
+Stack exato em que o treino-fumaça QLoRA 4-bit (`scripts/smoke_qlora.py`) rodou sem OOM
+na RTX 5060 Ti (sm_120), em `.venv` isolado (Python 3.12.2, WSL2 Ubuntu/glibc 2.39):
+
+| Componente | Versão | Observação |
+|---|---|---|
+| torch | `2.10.0+cu128` | índice `cu128`; `arch_list` inclui `sm_120` |
+| CUDA build | 12.8 | capability detectada `(12, 0)` |
+| unsloth | `2026.5.9` | fixa `torch<2.11`; FA2 ausente, usa Xformers |
+| bitsandbytes | `0.49.2` | aviso de cpp-ext (pede torch≥2.11) é **cosmético** — 4-bit funcionou |
+| transformers | `5.5.0` | — |
+| peft / trl | `0.19.1` / `0.24.0` | — |
+| xformers | `0.0.35` | fallback de atenção |
+| outlines | `1.3.0` | decodificação restrita |
+
+Resultado do gate (re-validado no modelo de produção **Qwen3-4B-Instruct-2507** via
+`unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit`): 20 passos, loss 2.44→0.34,
+~1.5 steps/s, adapter salvo, sem OOM em 16 GB. **F1 (baselines) liberado.**
+
+Serving local e OCR validados (31/05/2026): **ollama 0.24.0** servindo
+`qwen3:4b-instruct-2507-q4_K_M` (~3.9 GB VRAM) e `qwen3.5:9b` (~8.4 GB; raciocínio,
+rodado com `think=False`); **tesseract 5.3.4** + idioma `por` extraindo texto de recibo
+corretamente. SLM principal = Qwen3-4B-Instruct-2507; braço de escala = Qwen3.5-9B.
+
+> Reproduzir: `python -m venv .venv && .venv/bin/pip install torch --index-url https://download.pytorch.org/whl/cu128 && .venv/bin/pip install -r requirements.txt && .venv/bin/python scripts/check_env.py && .venv/bin/python scripts/smoke_qlora.py`
 
 ## 4. Desenho experimental
 
@@ -94,13 +122,16 @@ Criterio de sucesso:
 - SAS >= 99%
 - latencia local p95 sub-segundo
 
-### Tabela comparativa - Cascata SLM (D) vs Gemini 3 (A)
+### Tabela comparativa - Cascata SLM (D) vs Gemini 3.5 Flash (A)
+
+> Provedor dos LLMs: OpenRouter. Braço A (teto) = `google/gemini-3.5-flash`;
+> topo da cascata (alvo do escalonamento no braço D) = `deepseek/deepseek-v4-flash`.
 
 > Resultados pendentes: a tabela sera preenchida apos a execucao.
 > Delta e vencedor serao calculados ao final.
 > Nenhum numero e publicado antes da coleta (integridade cientifica).
 
-| Métrica / Tarefa | Vencedor · Δ | Cascata SLM (D) | Gemini 3 (A) |
+| Métrica / Tarefa | Vencedor · Δ | Cascata SLM (D) | Gemini 3.5 Flash (A) |
 |---|---|---|---|
 | SAS — Tarefa A (SEO) | _pendente_ | — | — |
 | SAS — Tarefa B (OCR) | _pendente_ | — | — |
@@ -133,7 +164,7 @@ teste-sml/
 
 ## 6. Como reproduzir
 
-- F0 Setup - ambiente CUDA 12.8 + Unsloth; treino fumaca; Ollama com Qwen2.5; chave Gemini 3.
+- F0 Setup - ambiente CUDA 12.8 + Unsloth; treino fumaca; Ollama com Qwen3-4B-Instruct-2507 + Qwen3.5-9B; chave OpenRouter (Gemini 3.5 Flash + DeepSeek v4 flash).
 - F1 Baselines - rodar bracos A e B; medir custo/latencia/SAS.
 - F2 Dados - destilar dataset SEO; anotar gold OCR.
 - F3 Fine-tuning - QLoRA 3B (C) e 7B (E).

@@ -18,6 +18,7 @@ data/**/images/
 models/
 adapters/
 outputs/
+unsloth_compiled_cache/
 
 # Resultados gerados (manter results.csv versionável se desejado; ignorar figuras pesadas)
 results/figures/

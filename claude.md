@@ -65,8 +65,8 @@ Sub-hipóteses:
                           aceita│                       │escala (difícil/ambíguo)
                                 ▼                       ▼
                      ┌──────────────────┐   ┌───────────────────────────┐
-                     │ SAÍDA do SLM     │   │ TIER 1: LLM via API        │  ← só quando precisa
-                     │ (maioria)        │   │ (GPT/Claude/Gemini)        │
+                     │ SAÍDA do SLM     │   │ TIER 1: LLM via OpenRouter │  ← só quando precisa
+                     │ (maioria)        │   │ (DeepSeek v4 flash)        │
                      └──────────────────┘   └───────────────────────────┘
 ```
 
@@ -78,14 +78,19 @@ Sub-hipóteses:
 ## 4. Modelos candidatos
 
 SLM (open-weight, 1-7B, rodam local via Ollama/vLLM; bom PT-BR):
-- **Qwen2.5-3B-Instruct** e **Qwen2.5-7B-Instruct** (multilingue forte) — candidatos principais
+- **Qwen3-4B-Instruct-2507** (principal, não-thinking) e **Qwen3.5-9B** (escala) — candidatos travados
 - **Llama-3.2-3B-Instruct**
 - **Phi-3.5-mini-instruct** (3.8B)
 - **Gemma-2-2B / 9B-it**
 
-OCR (local, Tarefa B): **Tesseract** (baseline) e **PaddleOCR** ou **docTR** (melhor em layout). Opcional: VLM **Qwen2.5-VL-3B/7B** para OCR+compreensão fim-a-fim (braço extra).
+OCR (local, Tarefa B): **Tesseract** (baseline) e **PaddleOCR** ou **docTR** (melhor em layout). Opcional: VLM **Qwen3-VL** para OCR+compreensão fim-a-fim (braço extra).
 
-LLM de fronteira (baseline A e topo da cascata): 1 modelo via API — **GPT-5** OU **Claude Sonnet 4.5** OU **Gemini 3** (escolher 1 e fixar).
+LLM de fronteira via **OpenRouter** (gateway único, API compatível com OpenAI — SDK `openai`):
+- **Braço A (teto de qualidade)**: `google/gemini-3.5-flash`.
+- **Topo da cascata (braço D — alvo do escalonamento)**: `deepseek/deepseek-v4-flash` (10-40x mais barato; minimiza o custo de cada escalonamento).
+- **Professor da destilação SEO (F2.A1)**: o teto (`google/gemini-3.5-flash`), pela melhor qualidade dos dados.
+
+> Decisão de desenho: A (teto) e o topo da cascata são modelos **diferentes** — A mede o teto de qualidade; a cascata escala para o LLM barato. Isso fortalece o argumento de custo/TCO sem confundir as variáveis (o roteador, não o modelo de destino, é a variável da tese).
 
 ---
 
@@ -163,7 +168,7 @@ Se não atingir, o resultado ainda é válido cientificamente: documenta **onde*
 - Fine-tuning: **Unsloth** (QLoRA) / PEFT + TRL.
 - Saída estruturada: **Outlines** / **XGrammar** / **llguidance** + `jsonschema`.
 - OCR: **Tesseract**, **PaddleOCR**/**docTR**.
-- LLM API: SDK do provedor escolhido.
+- LLM API: **OpenRouter** via SDK `openai` (mesmo cliente p/ Gemini Flash e DeepSeek).
 - Análise: Python, pandas, scipy/statsmodels (testes), matplotlib (figuras).
 
 ---
@@ -245,16 +250,19 @@ Reforça os pilares de democratização (../tcc.md linha 182) e edge/soberania (
 | **Workstation** | Intel i7 12ª geração + **NVIDIA RTX 5060 Ti 16GB** (Blackwell) + 64GB RAM | Treino QLoRA + serving local principal (nó corporativo on-premise) |
 | **Edge** | **Apple Mac Mini M4, 16GB** memória unificada | Inferência na borda (on-device), via Ollama/llama.cpp (Metal) |
 
-Capacidades:
-- 5060 Ti 16GB: QLoRA 4-bit de 3B (folgado) e 7B (bem); inferência 3B/7B Q4 com sobra.
-- Mac Mini M4 16GB: inferência 3B Q4 confortável, 7B Q4 funciona (mais lento). NÃO treina (sem CUDA).
+Capacidades (medido):
+- 5060 Ti 16GB: QLoRA 4-bit do 4B (folgado) e do 9B (viável); inferência Q4 com sobra (4B ~3.9 GB, 9B ~8.4 GB VRAM no Ollama).
+- Mac Mini M4 16GB: inferência 4B Q4 confortável, 9B Q4 funciona (mais lento). NÃO treina (sem CUDA).
 - Registrar specs exatas no README (reprodutibilidade).
 
 ## 18. DECISÕES TRAVADAS
-- **SLM principal**: Qwen2.5-3B-Instruct.
-- **Braço de escala**: Qwen2.5-7B-Instruct.
+- **SLM principal**: Qwen3-4B-Instruct-2507 (ollama `qwen3:4b-instruct-2507-q4_K_M`; unsloth `unsloth/Qwen3-4B-Instruct-2507`). Não-thinking.
+- **Braço de escala**: Qwen3.5-9B (ollama `qwen3.5:9b`; unsloth `unsloth/Qwen3.5-9B`). Modelo de raciocínio — rodado com `think=False` p/ comparar com o 4B.
 - **Braço teórico opcional**: Phi-3.5-mini (liga ao pilar "textbook quality"/phi).
-- **LLM baseline (teto + topo da cascata)**: **Gemini 3** (API).
+- **Provedor de LLM de fronteira**: **OpenRouter** (SDK `openai`, API compatível).
+- **LLM baseline / teto (braço A)**: **Gemini 3.5 Flash** (`google/gemini-3.5-flash`).
+- **Topo da cascata (braço D)**: **DeepSeek v4 flash** (`deepseek/deepseek-v4-flash`).
+- **Professor da destilação SEO**: Gemini 3.5 Flash (teto).
 - **OCR local**: Tesseract (baseline) + PaddleOCR/docTR.
 - **Saída estruturada**: constrained decoding (Outlines/XGrammar) + validação `jsonschema`.
 
