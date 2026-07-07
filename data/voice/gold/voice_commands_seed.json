@@ -1,0 +1,37 @@
+[
+  {
+    "source_kind": "synthetic_seed",
+    "audio_path": null,
+    "language": "pt-BR",
+    "transcript": "gere um artigo de blog sobre cafes especiais com palavra chave torra clara",
+    "intent": "create_seo_article",
+    "slots": {
+      "topic": "cafes especiais",
+      "keyword": "torra clara"
+    },
+    "confidence": 1.0
+  },
+  {
+    "source_kind": "synthetic_seed",
+    "audio_path": null,
+    "language": "pt-BR",
+    "transcript": "extraia os campos do recibo e devolva em formato estruturado",
+    "intent": "extract_ocr_record",
+    "slots": {
+      "output_format": "json"
+    },
+    "confidence": 1.0
+  },
+  {
+    "source_kind": "synthetic_seed",
+    "audio_path": null,
+    "language": "pt-BR",
+    "transcript": "procure no dataset exemplos de recibos com pagamento por pix",
+    "intent": "search_dataset",
+    "slots": {
+      "doc_type": "receipt",
+      "payment_method": "pix"
+    },
+    "confidence": 1.0
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "source_kind": "synthetic_seed",
+    "raw_text_path": "data/ocr/raw_text/receipt_seed_001.txt",
+    "doc_type": "receipt",
+    "merchant": "MERCADO SAO JOAO",
+    "date": "2026-06-12",
+    "address": "RUA DAS FLORES 120, SAO CARLOS SP",
+    "currency": "BRL",
+    "total": 54.0,
+    "items": [
+      {
+        "description": "ARROZ 5KG",
+        "amount": 28.9
+      },
+      {
+        "description": "FEIJAO 1KG",
+        "amount": 8.4
+      },
+      {
+        "description": "CAFE 500G",
+        "amount": 16.7
+      }
+    ]
+  }
+]

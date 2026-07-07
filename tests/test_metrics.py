@@ -198,3 +198,12 @@ def test_latency_invalid_pctl():
 def test_escalation_rate():
     assert m.escalation_rate(["accept", "escalate", "accept", "escalate"]) == 0.5
     assert m.escalation_rate([]) == 0.0
+
+
+def test_rag_retrieval_metrics():
+    retrieved = ["a.md", "b.md", "c.md"]
+    relevant = {"b.md", "x.md"}
+    assert m.precision_at_k(retrieved, relevant, 2) == 0.5
+    assert m.recall_at_k(retrieved, relevant, 2) == 0.5
+    assert m.reciprocal_rank(retrieved, relevant) == 0.5
+    assert m.citation_coverage("ver b.md e x.md", relevant) == 1.0

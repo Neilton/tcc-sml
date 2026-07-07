@@ -1,0 +1,30 @@
+{
+  "id": "ocr_0001",
+  "split": "train",
+  "dataset_source": "sroie|cord|funsd|docile|own_anon",
+  "source_url": "https://...",
+  "license": "licenca",
+  "image_path": "data/ocr/images/doc_0001.png",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/doc_0001.txt",
+  "prompt": "Estruture este texto de OCR em JSON: ...",
+  "gold": {
+    "doc_type": "receipt",
+    "merchant": "NOME DO EMISSOR",
+    "date": "2026-01-01",
+    "address": "Endereco se houver",
+    "currency": "BRL",
+    "total": 0.0,
+    "items": [
+      {
+        "description": "ITEM",
+        "quantity": 1,
+        "unit_price": 0.0,
+        "amount": 0.0
+      }
+    ]
+  },
+  "contains_personal_data": false,
+  "anonymization": "nao_aplicavel",
+  "notes": ""
+}

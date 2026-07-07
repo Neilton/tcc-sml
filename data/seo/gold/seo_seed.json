@@ -1,0 +1,80 @@
+[
+  {
+    "source_kind": "synthetic_seed",
+    "topic": "boas praticas de SEO tecnico para pequenos negocios",
+    "title": "SEO Tecnico para Pequenos Negocios em 2026",
+    "keywords": ["seo tecnico", "pequenos negocios", "google search"],
+    "meta_description": "Guia pratico de SEO tecnico para pequenos negocios, com estrutura, dados organizados e melhorias simples para busca.",
+    "key_takeaways": [
+      "SEO tecnico deve ajudar buscadores e usuarios a entenderem o conteudo.",
+      "Estrutura clara de titulos reduz ambiguidade para leitura humana e automatica.",
+      "Dados estruturados devem representar o conteudo real da pagina.",
+      "Medições consistentes evitam confundir opiniao editorial com desempenho."
+    ],
+    "headings": [
+      { "level": 1, "text": "SEO Tecnico para Pequenos Negocios em 2026" },
+      { "level": 2, "text": "Fundamentos que devem vir primeiro" },
+      { "level": 2, "text": "Como organizar conteudo e dados estruturados" },
+      { "level": 3, "text": "Checklist operacional" }
+    ],
+    "body": "Pequenos negocios costumam tratar SEO como uma disputa por palavras-chave, mas a base tecnica vem antes. Uma pagina precisa ser facil de rastrear, entender e apresentar. Isso inclui titulos coerentes, meta description objetiva, conteudo que responde a uma necessidade real e dados estruturados que descrevem o que existe na pagina. Em um fluxo operacional, o objetivo nao e prometer posicao em buscadores, e sim reduzir friccao para usuarios e mecanismos de busca. O conteudo deve usar linguagem clara, responder perguntas frequentes e manter consistencia entre titulo, resumo, corpo e marcacao estruturada. Para avaliacao automatica, esses criterios viram campos mensuraveis: tamanho de titulo, limite de meta description, hierarquia de headings, FAQ, tabelas com fonte e JSON-LD valido. Essa abordagem permite comparar modelos de linguagem sem depender apenas de avaliacao subjetiva. No contexto deste projeto, o artigo SEO e tratado como uma saida estruturada. O modelo deve respeitar schema, produzir secoes esperadas e manter uma densidade moderada das palavras-chave. Quando a saida falha no formato ou fica pobre em estrutura, o roteador pode escalar a consulta para um modelo maior. Assim, o SEO vira uma tarefa adequada para medir aderencia a esquema, qualidade operacional e custo por consulta.",
+    "tables": [
+      {
+        "caption": "Criterios objetivos usados no score SEO",
+        "source": "Google Search Central e Schema.org, consultados em 2026-07-05",
+        "rows": [
+          ["criterio", "objetivo"],
+          ["meta_description", "resumir a pagina em ate 155 caracteres"],
+          ["headings", "manter um H1 e subtitulos coerentes"],
+          ["jsonld", "representar Article e FAQPage quando aplicavel"]
+        ]
+      },
+      {
+        "caption": "Uso no experimento",
+        "source": "Protocolo experimental do repositorio teste-sml",
+        "rows": [
+          ["campo", "metrica"],
+          ["schema", "SAS"],
+          ["faq", "score SEO"],
+          ["latencia", "p50 e p95"]
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "SEO tecnico garante melhor posicao no Google?",
+        "answer": "Nao. Ele melhora a clareza e a rastreabilidade, mas ranking depende de muitos fatores."
+      },
+      {
+        "question": "Por que usar JSON-LD?",
+        "answer": "Porque ele expressa dados estruturados de forma legivel para maquinas sem alterar a apresentacao visual."
+      },
+      {
+        "question": "Quantos H1 uma pagina deve ter neste experimento?",
+        "answer": "O schema experimental exige exatamente um H1 para facilitar a avaliacao automatica."
+      },
+      {
+        "question": "A meta description deve ter qual tamanho?",
+        "answer": "Neste projeto, a regra operacional limita o campo a 155 caracteres."
+      },
+      {
+        "question": "Esta amostra e resultado experimental?",
+        "answer": "Nao. Ela e uma fixture sintetica para validar schema e pipeline."
+      },
+      {
+        "question": "Como o SLM sera comparado ao LLM?",
+        "answer": "Pelos mesmos prompts, mesmo schema e metricas de SAS, score SEO, custo e latencia."
+      }
+    ],
+    "jsonld": [
+      {
+        "@type": "Article",
+        "headline": "SEO Tecnico para Pequenos Negocios em 2026"
+      },
+      {
+        "@type": "FAQPage",
+        "name": "FAQ sobre SEO tecnico"
+      }
+    ]
+  }
+]

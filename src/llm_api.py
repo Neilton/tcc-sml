@@ -85,13 +85,13 @@ def _prices(role: str | None, model: str) -> tuple[float, float]:
 
 def _client():
     """Instancia o cliente OpenAI apontado ao OpenRouter. Erro claro se sem chave."""
-    from openai import OpenAI
-
     key = os.getenv("OPENROUTER_API_KEY")
     if not key:
         raise RuntimeError(
             "OPENROUTER_API_KEY ausente. Copie .env.example para .env e preencha a chave."
         )
+    from openai import OpenAI
+
     base_url = os.getenv("OPENROUTER_BASE_URL", DEFAULT_BASE_URL)
     # Cabeçalhos opcionais de atribuição do OpenRouter.
     headers = {}

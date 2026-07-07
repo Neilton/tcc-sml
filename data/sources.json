@@ -1,0 +1,81 @@
+{
+  "verified_at": "2026-07-05",
+  "seo": [
+    {
+      "id": "google_search_central_seo_starter",
+      "name": "Google Search Central - SEO Starter Guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "role": "Checklist primario para boas praticas de SEO.",
+      "use": "Derivar criterios objetivos do score SEO e prompts da Tarefa A."
+    },
+    {
+      "id": "google_search_central_article_structured_data",
+      "name": "Google Search Central - Article structured data",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/article",
+      "role": "Referencia primaria para dados estruturados de artigos.",
+      "use": "Validar exigencias de JSON-LD Article em artigos SEO."
+    },
+    {
+      "id": "schema_org_article",
+      "name": "Schema.org Article",
+      "url": "https://schema.org/Article",
+      "role": "Vocabulário canonico para Article.",
+      "use": "Base semantica do campo jsonld."
+    },
+    {
+      "id": "schema_org_faqpage",
+      "name": "Schema.org FAQPage",
+      "url": "https://schema.org/FAQPage",
+      "role": "Vocabulário canonico para FAQPage.",
+      "use": "Base semantica do bloco FAQ."
+    }
+  ],
+  "ocr": [
+    {
+      "id": "sroie_icdar_2019",
+      "name": "ICDAR 2019 SROIE - Scanned Receipts OCR and Information Extraction",
+      "url": "https://rrc.cvc.uab.es/?ch=13",
+      "role": "Benchmark de recibos escaneados para OCR e extracao de campos.",
+      "use": "Fonte candidata para Tarefa B: recibos e campos chave."
+    },
+    {
+      "id": "funsd",
+      "name": "FUNSD - Form Understanding in Noisy Scanned Documents",
+      "url": "https://guillaumejaume.github.io/FUNSD/",
+      "role": "Forms anotados para OCR, layout e entendimento de documentos.",
+      "use": "Fonte candidata para formularios ruidosos."
+    },
+    {
+      "id": "cord",
+      "name": "CORD - Consolidated Receipt Dataset for Post-OCR Parsing",
+      "url": "https://github.com/clovaai/cord",
+      "role": "Recibos anotados para parsing pos-OCR.",
+      "use": "Fonte candidata para recibos com labels semanticos."
+    },
+    {
+      "id": "docile",
+      "name": "DocILE - Document Information Localization and Extraction",
+      "url": "https://docile.rossum.ai/",
+      "role": "Benchmark de documentos de negocio para extracao de informacao.",
+      "use": "Fonte candidata para invoices e documentos semiestruturados."
+    }
+  ],
+  "voice": [
+    {
+      "id": "mozilla_common_voice_pt",
+      "name": "Mozilla Common Voice - Portuguese",
+      "url": "https://dev.mozilladatacollective.com/datasets/cmj8l8coo00llnlov2jc70mgy",
+      "license": "CC0-1.0",
+      "role": "Fala transcrita em portugues para ASR.",
+      "use": "Fonte principal para amostras reais da Tarefa C de voz."
+    },
+    {
+      "id": "google_fleurs_pt",
+      "name": "Google FLEURS - Portuguese",
+      "url": "https://huggingface.co/datasets/google/fleurs",
+      "license": "CC-BY-4.0",
+      "role": "Benchmark multilingue de fala com portugues.",
+      "use": "Fonte secundaria para avaliacao padronizada de ASR."
+    }
+  ]
+}

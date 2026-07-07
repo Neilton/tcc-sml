@@ -1,0 +1,17 @@
+arm,task,metric,value,rep
+SEED_RAG,seo,sas,1.0,0
+SEED_RAG,seo,seo_score,0.8726666666666667,0
+SEED_RAG,seo,cost_per_1k_usd,0.0,0
+SEED_RAG,seo,latency_p50_ms,1.0,0
+SEED_RAG,seo,latency_p95_ms,1.0,0
+SEED_RAG,seo,retrieval_precision_at_3,0.6666666666666666,0
+SEED_RAG,seo,retrieval_recall_at_3,1.0,0
+SEED_RAG,seo,retrieval_mrr,1.0,0
+SEED_RAG,ocr,sas,1.0,0
+SEED_RAG,ocr,f1,1.0,0
+SEED_RAG,ocr,cost_per_1k_usd,0.0,0
+SEED_RAG,ocr,latency_p50_ms,1.0,0
+SEED_RAG,ocr,latency_p95_ms,1.0,0
+SEED_RAG,ocr,retrieval_precision_at_3,0.6666666666666666,0
+SEED_RAG,ocr,retrieval_recall_at_3,1.0,0
+SEED_RAG,ocr,retrieval_mrr,1.0,0
