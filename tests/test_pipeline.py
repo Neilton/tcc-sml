@@ -97,6 +97,63 @@ def test_run_arm_cascade_records_escalation():
     assert any(r["metric"] == "escalation_rate" and r["value"] == 1.0 for r in rows)
 
 
+def test_run_arm_records_rag_metrics_from_relevant_doc_ids():
+    dataset = [{
+        "prompt": "p",
+        "gold": _VALID_OCR,
+        "relevant_doc_ids": ["ocr_extraction_rules.md"],
+    }]
+
+    def gen(prompt):
+        return {
+            "output": json.dumps(_VALID_OCR),
+            "cost_usd": 0.0,
+            "latency_ms": 2.0,
+            "rag_hits": [{"doc_id": "ocr_extraction_rules.md"}],
+        }
+
+    rows = RA.run_arm("C_RAG", "ocr", dataset, gen_fn=gen, reps=1)
+    assert any(r["metric"] == "retrieval_mrr" and r["value"] == 1.0 for r in rows)
+
+
+def test_parse_csv_list_validates_values():
+    assert RA.parse_csv_list("B,D_RAG", RA.ARMS, label="braco") == ["B", "D_RAG"]
+    import pytest
+    with pytest.raises(ValueError):
+        RA.parse_csv_list("B,Z", RA.ARMS, label="braco")
+
+
+def test_run_experiment_uses_dataset_and_factory(tmp_path):
+    dataset_path = tmp_path / "ocr.jsonl"
+    dataset_path.write_text(
+        json.dumps({"prompt": "p1", "gold": _VALID_OCR}) + "\n"
+        + json.dumps({"prompt": "p2", "gold": _VALID_OCR}) + "\n",
+        encoding="utf-8",
+    )
+    calls = []
+
+    def factory(arm, task, *, tau, rag_k):
+        calls.append((arm, task, tau, rag_k))
+
+        def gen(prompt):
+            return {"output": json.dumps(_VALID_OCR), "cost_usd": 0.0, "latency_ms": 3.0}
+
+        return gen
+
+    rows = RA.run_experiment(
+        arms=["B", "D_RAG"],
+        task="ocr",
+        dataset_path=dataset_path,
+        reps=1,
+        tau=0.7,
+        rag_k=5,
+        generator_factory=factory,
+    )
+    assert calls == [("B", "ocr", 0.7, 5), ("D_RAG", "ocr", 0.7, 5)]
+    assert {r["arm"] for r in rows} == {"B", "D_RAG"}
+    assert any(r["metric"] == "f1" and r["value"] == 1.0 for r in rows)
+
+
 def test_write_and_load_results(tmp_path):
     rows = [{"arm": "A", "task": "seo", "metric": "sas", "value": 1.0, "rep": 0}]
     path = tmp_path / "results.csv"
@@ -110,6 +167,42 @@ def test_write_and_load_results(tmp_path):
 def test_load_config_yaml():
     cfg = RA.load_config(ROOT / "experiments" / "configs" / "D.yaml")
     assert cfg["arm"] == "D" and cfg["generator"] == "cascade"
+
+
+def test_load_rag_config_yaml():
+    cfg = RA.load_config(ROOT / "experiments" / "configs" / "C_RAG.yaml")
+    assert cfg["arm"] == "C_RAG"
+    assert cfg["rag"]["enabled"] is True
+
+
+def test_seed_smoke_uses_versioned_fixtures():
+    rows = RA.run_seed_smoke(["seo", "ocr"], reps=1)
+    metrics = {(r["task"], r["metric"]) for r in rows}
+    assert ("seo", "sas") in metrics
+    assert ("seo", "seo_score") in metrics
+    assert ("ocr", "sas") in metrics
+    assert ("ocr", "f1") in metrics
+    assert all(r["arm"] == "SEED" for r in rows)
+
+
+def test_seed_smoke_rag_records_retrieval_metrics():
+    rows = RA.run_seed_smoke(["seo", "ocr"], reps=1, use_rag=True)
+    metrics = {(r["task"], r["metric"]) for r in rows}
+    assert ("seo", "retrieval_precision_at_3") in metrics
+    assert ("ocr", "retrieval_mrr") in metrics
+    assert all(r["arm"] == "SEED_RAG" for r in rows)
+
+
+def test_with_rag_preserves_generator_result():
+    def gen(prompt):
+        assert "CONTEXTO RAG" in prompt
+        return {"output": json.dumps(_VALID_OCR), "cost_usd": 0.0, "latency_ms": 2.0}
+
+    wrapped = RA.with_rag(gen, k=1)
+    result = wrapped("extraia merchant e total")
+    assert result["output"]
+    assert result["rag_hits"]
+    assert result["rag_context_chars"] > 0
 
 
 # --- F3.1 formatação de dados (treino exige GPU; só a preparação é testada) -----

@@ -1,0 +1,48 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://teste-sml/schemas/voice_command.schema.json",
+	"title": "Voice Command (Tarefa C opcional - voz local)",
+	"description": "Esquema-alvo para comandos de voz transcritos por ASR local e estruturados por SLM.",
+	"type": "object",
+	"additionalProperties": false,
+	"required": ["language", "transcript", "intent", "slots"],
+	"properties": {
+		"language": {
+			"type": "string",
+			"enum": ["pt-BR", "pt-PT", "pt"]
+		},
+		"source_kind": {
+			"type": "string",
+			"enum": ["synthetic_seed", "common_voice", "fleurs", "field_recording"]
+		},
+		"audio_path": {
+			"type": ["string", "null"],
+			"description": "Caminho local do audio quando houver arquivo versionado externamente."
+		},
+		"transcript": {
+			"type": "string",
+			"minLength": 1
+		},
+		"intent": {
+			"type": "string",
+			"enum": [
+				"create_seo_article",
+				"extract_ocr_record",
+				"summarize_document",
+				"search_dataset",
+				"unknown"
+			]
+		},
+		"slots": {
+			"type": "object",
+			"additionalProperties": {
+				"type": ["string", "number", "boolean", "null"]
+			}
+		},
+		"confidence": {
+			"type": "number",
+			"minimum": 0,
+			"maximum": 1
+		}
+	}
+}

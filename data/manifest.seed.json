@@ -1,0 +1,36 @@
+{
+	"manifest_type": "synthetic_seed",
+	"created_at": "2026-07-05",
+	"purpose": "Amostras pequenas e versionaveis para validar schema, prompts e pipeline antes do download dos datasets reais.",
+	"files": [
+		{
+			"path": "data/seo/gold/seo_seed.json",
+			"sha256": "68efcfff68d3c44a4a9e87f26959eb32c0c057acbc6f1e06e4411833f28773fa",
+			"task": "seo",
+			"rows": 1,
+			"source_kind": "synthetic_seed"
+		},
+		{
+			"path": "data/ocr/raw_text/receipt_seed_001.txt",
+			"sha256": "70abe5c8943b248616452453d6c694b66235d8c403c0a4ab3b81dba47e61960f",
+			"task": "ocr",
+			"rows": 1,
+			"source_kind": "synthetic_seed"
+		},
+		{
+			"path": "data/ocr/gold/ocr_seed.json",
+			"sha256": "6e7e64f448c44b201baf022d265c4dcf8b7f5321ec5c0cfb4a390a0b8d0fa3e5",
+			"task": "ocr",
+			"rows": 1,
+			"source_kind": "synthetic_seed"
+		},
+		{
+			"path": "data/voice/gold/voice_commands_seed.json",
+			"sha256": "0c468ea404ee2c46ba85dedb97479bf96d8b8441bf8800a2b672020444530d6d",
+			"task": "voice",
+			"rows": 3,
+			"source_kind": "synthetic_seed"
+		}
+	],
+	"not_for_claims": true
+}

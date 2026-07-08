@@ -1,56 +1,56 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://teste-sml/schemas/ocr_record.schema.json",
-  "title": "OCR Record (Tarefa B — estruturação)",
-  "description": "Esquema-alvo da estruturação de texto bruto de OCR em registro válido. A conformidade define a SAS da Tarefa B; perfil base alinhado a datasets de recibos (SROIE/CORD). Estenda 'fields' por tipo de documento conforme o gold.",
-  "type": "object",
-  "additionalProperties": false,
-  "required": ["doc_type", "merchant", "date", "total"],
-  "properties": {
-    "doc_type": {
-      "type": "string",
-      "minLength": 1,
-      "description": "Tipo do documento (ex.: receipt, invoice, comprovante)."
-    },
-    "merchant": {
-      "type": "string",
-      "minLength": 1,
-      "description": "Estabelecimento/emissor."
-    },
-    "date": {
-      "type": "string",
-      "format": "date",
-      "description": "Data no formato ISO 8601 (AAAA-MM-DD)."
-    },
-    "address": {
-      "type": "string",
-      "description": "Endereço, quando presente no documento."
-    },
-    "currency": {
-      "type": "string",
-      "minLength": 1,
-      "default": "BRL",
-      "description": "Moeda (código ISO 4217 ou símbolo)."
-    },
-    "total": {
-      "type": "number",
-      "minimum": 0,
-      "description": "Valor total do documento."
-    },
-    "items": {
-      "type": "array",
-      "description": "Itens/linhas do documento, quando aplicável.",
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": ["description", "amount"],
-        "properties": {
-          "description": { "type": "string", "minLength": 1 },
-          "quantity": { "type": "number", "minimum": 0 },
-          "unit_price": { "type": "number", "minimum": 0 },
-          "amount": { "type": "number", "minimum": 0 }
-        }
-      }
-    }
-  }
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://teste-sml/schemas/ocr_record.schema.json",
+	"title": "OCR Record (Tarefa B — estruturação)",
+	"description": "Esquema-alvo da estruturação de texto bruto de OCR em registro válido. A conformidade define a SAS da Tarefa B; perfil base alinhado a datasets de recibos (SROIE/CORD). Estenda 'fields' por tipo de documento conforme o gold.",
+	"type": "object",
+	"additionalProperties": false,
+	"required": ["doc_type", "merchant", "date", "total"],
+	"properties": {
+		"doc_type": {
+			"type": "string",
+			"minLength": 1,
+			"description": "Tipo do documento (ex.: receipt, invoice, comprovante)."
+		},
+		"merchant": {
+			"type": "string",
+			"minLength": 1,
+			"description": "Estabelecimento/emissor."
+		},
+		"date": {
+			"type": "string",
+			"format": "date",
+			"description": "Data no formato ISO 8601 (AAAA-MM-DD)."
+		},
+		"address": {
+			"type": "string",
+			"description": "Endereço, quando presente no documento."
+		},
+		"currency": {
+			"type": "string",
+			"minLength": 1,
+			"default": "BRL",
+			"description": "Moeda (código ISO 4217 ou símbolo)."
+		},
+		"total": {
+			"type": "number",
+			"minimum": 0,
+			"description": "Valor total do documento."
+		},
+		"items": {
+			"type": "array",
+			"description": "Itens/linhas do documento, quando aplicável.",
+			"items": {
+				"type": "object",
+				"additionalProperties": false,
+				"required": ["description", "amount"],
+				"properties": {
+					"description": { "type": "string", "minLength": 1 },
+					"quantity": { "type": "number", "minimum": 0 },
+					"unit_price": { "type": "number", "minimum": 0 },
+					"amount": { "type": "number", "minimum": 0 }
+				}
+			}
+		}
+	}
 }

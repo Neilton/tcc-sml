@@ -1,0 +1,16 @@
+# Braço D_RAG — Cascata com RAG local antes do tier 0
+arm: D_RAG
+generator: cascade
+slm_model: qwen3:4b-instruct-2507-q4_K_M
+adapter: adapters/seo-4b
+rag:
+  enabled: true
+  method: local_tfidf
+  knowledge_base: data/rag/knowledge_base
+  top_k: 3
+constrained_decoding: true
+escalation_role: cascade
+tau: 0.5
+min_quality: 0.0
+temperature: 0.0
+reps: 3

@@ -23,6 +23,7 @@ Hipotese central:
 Tarefas avaliadas (ambas com saida estruturada verificavel):
 - Tarefa A - Conteudo SEO: dado um tema, gerar artigo otimizado (front-matter, H1/H2/H3, meta description, densidade de keyword, legibilidade e JSON-LD).
 - Tarefa B - OCR para dados: dado texto bruto de OCR, estruturar em CSV e Markdown validos.
+- Tarefa C opcional - Voz local: audio em portugues -> ASR local pequeno -> transcricao -> SLM local -> comando estruturado. Mantida como extensao, sem substituir as tarefas centrais A/B.
 
 ## 2. Como a arquitetura funciona
 
@@ -172,11 +173,21 @@ teste-sml/
 - F5 Analise - testes estatisticos, TCO/break-even, figuras.
 - F6 Entregavel - framework de decisao + redacao dos capitulos 3 e 4 do TCC.
 
+Comandos atuais:
+
+```bash
+rtk proxy .venv/bin/python experiments/run_all.py --seed-smoke --tasks seo,ocr --reps 1 --rag
+rtk proxy .venv/bin/python experiments/run_all.py --dataset data/ocr/test/ocr.jsonl --tasks ocr --arms B,D_RAG --reps 3 --overwrite
+```
+
+O segundo comando exige dataset real no contrato `{prompt, gold, relevant_doc_ids?}` e grava `results/results.csv`. Para rodar `A` ou escalonamento em `D`, tambem exige `OPENROUTER_API_KEY`; para `B/C/E`, exige Ollama local com os modelos configurados.
+
 ## 7. Documentos do projeto
 
 - paper.md - preprint estilo arXiv (resumo, related work, metodologia, protocolo e referencias verificadas).
 - PLAN.md - estudo detalhado: modelos, tecnicas, orcamento de VRAM e justificativas.
 - claude.md - notas internas de contexto e roadmap do projeto.
+- docs/datasets.md - fontes confiaveis, amostras seed e regra de congelamento dos datasets.
 - ../tcc.md - monografia.
 - ../material-apoio/ - fontes de pesquisa e relatorios de verificacao de citacoes.
 

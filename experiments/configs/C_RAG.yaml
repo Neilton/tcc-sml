@@ -1,0 +1,13 @@
+# Braço C_RAG — SLM + QLoRA + RAG local
+arm: C_RAG
+generator: slm_local
+model: qwen3:4b-instruct-2507-q4_K_M
+adapter: adapters/seo-4b   # e adapters/ocr-4b conforme a tarefa
+rag:
+  enabled: true
+  method: local_tfidf
+  knowledge_base: data/rag/knowledge_base
+  top_k: 3
+constrained_decoding: false
+temperature: 0.0
+reps: 3

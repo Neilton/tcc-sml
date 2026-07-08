@@ -1,0 +1,51 @@
+{
+	"manifest_type": "experimental_dataset_lock",
+	"created_at": "YYYY-MM-DD",
+	"created_by": "Neilton Rocha da Silva",
+	"project": "teste-sml",
+	"notes": "Preencher antes da execucao experimental. Depois de congelado, nao alterar sem criar nova versao.",
+	"decisions": {
+		"seo_teacher_model": "google/gemini-3.5-flash",
+		"llm_ceiling_model": "google/gemini-3.5-flash",
+		"llm_cascade_model": "deepseek/deepseek-v4-flash",
+		"slm_primary_model": "qwen3:4b-instruct-2507-q4_K_M",
+		"slm_scale_model": "qwen3.5:9b",
+		"ocr_engine_main": "tesseract"
+	},
+	"sources": [
+		{
+			"id": "source_id",
+			"task": "seo|ocr|voice",
+			"name": "Nome da fonte",
+			"url": "https://...",
+			"license": "licenca",
+			"accessed_at": "YYYY-MM-DD",
+			"local_path": "data/...",
+			"sha256": "preencher_hash",
+			"included": true,
+			"exclusion_reason": null
+		}
+	],
+	"splits": {
+		"seo": {
+			"train": 0,
+			"val": 0,
+			"test": 0
+		},
+		"ocr": {
+			"train": 0,
+			"val": 0,
+			"test": 0
+		},
+		"voice": {
+			"train": 0,
+			"val": 0,
+			"test": 0
+		}
+	},
+	"privacy": {
+		"contains_personal_data": false,
+		"sensitive_data_policy": "Nao enviar dados sensiveis reais para APIs externas. Usar dados publicos, sinteticos ou anonimizados.",
+		"anonymization_summary": "Descrever se aplicavel."
+	}
+}

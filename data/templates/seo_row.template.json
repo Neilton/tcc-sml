@@ -1,0 +1,44 @@
+{
+	"id": "seo_0001",
+	"split": "train",
+	"source_kind": "distilled",
+	"teacher_model": "google/gemini-3.5-flash",
+	"topic": "tema do artigo",
+	"keywords": ["palavra-chave principal", "palavra-chave secundaria"],
+	"prompt": "Prompt completo enviado ao modelo.",
+	"gold": {
+		"title": "Titulo SEO entre 20 e 70 caracteres",
+		"keywords": ["palavra-chave principal", "palavra-chave secundaria"],
+		"meta_description": "Meta description entre 50 e 155 caracteres.",
+		"key_takeaways": ["item 1", "item 2", "item 3", "item 4"],
+		"headings": [{ "level": 1, "text": "H1" }, { "level": 2, "text": "H2" }],
+		"body": "Corpo em Markdown.",
+		"tables": [
+			{
+				"caption": "Legenda",
+				"source": "Fonte",
+				"rows": [["coluna", "valor"]]
+			},
+			{
+				"caption": "Legenda",
+				"source": "Fonte",
+				"rows": [["coluna", "valor"]]
+			}
+		],
+		"faq": [
+			{ "question": "Pergunta 1?", "answer": "Resposta." },
+			{ "question": "Pergunta 2?", "answer": "Resposta." },
+			{ "question": "Pergunta 3?", "answer": "Resposta." },
+			{ "question": "Pergunta 4?", "answer": "Resposta." },
+			{ "question": "Pergunta 5?", "answer": "Resposta." },
+			{ "question": "Pergunta 6?", "answer": "Resposta." }
+		],
+		"jsonld": [
+			{ "@type": "Article", "headline": "Titulo" },
+			{ "@type": "FAQPage", "name": "FAQ" }
+		]
+	},
+	"seo_score": null,
+	"license": "autoria_propria_ou_licenca",
+	"notes": ""
+}

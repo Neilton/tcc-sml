@@ -328,3 +328,50 @@ def escalation_rate(decisions: Iterable[str]) -> float:
     if not ds:
         return 0.0
     return sum(1 for d in ds if d == "escalate") / len(ds)
+
+
+# ----------------------------------------------------------------------------
+# RAG — métricas de retrieval local
+# ----------------------------------------------------------------------------
+
+
+def precision_at_k(retrieved_ids: Sequence[str], relevant_ids: set[str], k: int) -> float:
+    """Precision@k para retrieval: relevantes recuperados / k.
+
+    Usa denominador `k`, não o número de itens retornados, para penalizar
+    recuperadores que retornam menos evidências que o solicitado.
+    """
+    if k <= 0:
+        raise ValueError("k deve ser > 0")
+    if not relevant_ids:
+        return 0.0
+    top = list(retrieved_ids)[:k]
+    return sum(1 for doc_id in top if doc_id in relevant_ids) / k
+
+
+def recall_at_k(retrieved_ids: Sequence[str], relevant_ids: set[str], k: int) -> float:
+    """Recall@k: relevantes recuperados / relevantes esperados."""
+    if k <= 0:
+        raise ValueError("k deve ser > 0")
+    if not relevant_ids:
+        return 0.0
+    top = list(retrieved_ids)[:k]
+    return sum(1 for doc_id in top if doc_id in relevant_ids) / len(relevant_ids)
+
+
+def reciprocal_rank(retrieved_ids: Sequence[str], relevant_ids: set[str]) -> float:
+    """Reciprocal rank do primeiro documento relevante recuperado."""
+    if not relevant_ids:
+        return 0.0
+    for idx, doc_id in enumerate(retrieved_ids, start=1):
+        if doc_id in relevant_ids:
+            return 1 / idx
+    return 0.0
+
+
+def citation_coverage(output: str, expected_source_ids: set[str]) -> float:
+    """Cobertura simples de citacoes por IDs de fonte presentes na resposta."""
+    if not expected_source_ids:
+        return 0.0
+    text = output or ""
+    return sum(1 for source_id in expected_source_ids if source_id in text) / len(expected_source_ids)

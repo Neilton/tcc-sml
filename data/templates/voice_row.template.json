@@ -1,0 +1,26 @@
+{
+	"id": "voice_0001",
+	"split": "test",
+	"dataset_source": "common_voice|fleurs|field_recording|synthetic_seed",
+	"source_url": "https://...",
+	"license": "licenca",
+	"audio_path": "data/voice/audio/voice_0001.wav",
+	"transcript": "transcricao de referencia",
+	"asr_model": "whisper.cpp-small|faster-whisper-small|outro",
+	"prompt": "Transforme a transcricao em comando estruturado: ...",
+	"gold": {
+		"language": "pt-BR",
+		"source_kind": "common_voice",
+		"audio_path": "data/voice/audio/voice_0001.wav",
+		"transcript": "transcricao de referencia",
+		"intent": "create_seo_article",
+		"slots": {
+			"topic": "tema",
+			"keyword": "palavra-chave"
+		},
+		"confidence": 1.0
+	},
+	"contains_personal_data": false,
+	"anonymization": "nao_aplicavel",
+	"notes": ""
+}
