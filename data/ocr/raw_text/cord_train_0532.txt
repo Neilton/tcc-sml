@@ -1,0 +1,9 @@
+SUBTTL 58 ,000
+Pb 10%
+
+TOTAL 63,800
+BCA DEBIT 63,800
+ee
+_
+
+VR. no,

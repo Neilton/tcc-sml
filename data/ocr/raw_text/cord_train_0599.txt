@@ -1,0 +1,9 @@
+Full Box
+SB 1 HC
+
+Sub Total 98,545
+
+P.Rest 10 %
+
+rots =a
+Cash 6E, 500

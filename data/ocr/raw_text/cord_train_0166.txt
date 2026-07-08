@@ -1,0 +1,8 @@
+hotell
+
+oO 20,000
+
+TT -20,000
+TOTAL -<- Baa
+CASH *50,000
+CHANGE 30,000

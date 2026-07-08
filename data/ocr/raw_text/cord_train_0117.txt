@@ -1,0 +1,12 @@
+H
+i
+i
+
+RID Relaxing Drink 1 ee
+15000 TTY
+
+RTD Rosella Aloevera
+118000 ae
+
+RID Madu Aloevera 1
+5000 76000

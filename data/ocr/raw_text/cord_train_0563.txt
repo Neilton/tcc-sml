@@ -1,0 +1,21 @@
+1 Mocha 47,273
+
+1 Cappucina 36, 364
+1 Ice Tea 0
+1 Ice Tea Lemon 29,091
+
+| Lemon Juice 36,364
+| Croque Mine. 0
+| Mme Beef 87,273
+
+| Caesar Salad 72,727
+1 Canele (Mini) 31,818
+Subtotal 340,909
+
+PBI 34,091
+
+Total == 375,000
+G0 Pay 375,00
+
+Total Item
+Total Qty 7)

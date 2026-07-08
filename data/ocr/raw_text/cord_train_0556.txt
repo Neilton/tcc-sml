@@ -1,0 +1,14 @@
+NFA
+
+KP BRANDING $ 1 | i
+Disc. -|
+HYDROCOCO 250M. 2 6,900 13,800
+Disc. 3,900
+
+Total Iten 2 13,801
+Total Disc. 3,901
+Total Belanja 9,900
+GOPAY WALLET 9,900
+Kerbal ian 0
+
+(1,236)

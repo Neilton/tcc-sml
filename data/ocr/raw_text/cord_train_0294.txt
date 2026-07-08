@@ -1,0 +1,14 @@
+} *
+”
+1 Dumpling 9.000
+1 Jamur Kuping 8.000
+"1 Caisim Kecil 7.000
+"2 Lapchiong
+fh = 12000 24,000
+/ 2 Otak-otak Singapore
+a a » 11000 22.000
+1 Bihun (MLY) 8.000
+) Subtotal 78.000
+fee =O TOTAL 78.000
+
+Go-Pay static QR 78.000

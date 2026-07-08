@@ -1,0 +1,26 @@
+{
+ "id": "voice_0001",
+ "split": "train",
+ "dataset_source": "field_recording",
+ "source_url": null,
+ "license": "autoria_propria",
+ "audio_path": null,
+ "transcript": "gere um artigo de blog sobre cafes especiais com palavra chave torra clara",
+ "asr_model": "faster-whisper-small",
+ "prompt": "Transforme a transcricao em comando estruturado (JSON).",
+ "gold": {
+  "language": "pt-BR",
+  "source_kind": "synthetic_seed",
+  "audio_path": null,
+  "transcript": "gere um artigo de blog sobre cafes especiais com palavra chave torra clara",
+  "intent": "create_seo_article",
+  "slots": {
+   "topic": "cafes especiais",
+   "keyword": "torra clara"
+  },
+  "confidence": 1.0
+ },
+ "contains_personal_data": false,
+ "anonymization": "nao_aplicavel",
+ "notes": "EXEMPLO FICTÍCIO — ilustra apenas o formato esperado, não é dado real do dataset."
+}

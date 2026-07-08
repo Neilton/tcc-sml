@@ -1,0 +1,1929 @@
+[
+ {
+  "id": "cord_val_0000",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0000.txt",
+  "raw_text": "16,500\n13,000\n\n16,000\n\n45 ,900\n50,000\n\n4,500",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "REAL GANACHE",
+    "quantity": 1,
+    "amount": 16500.0
+   },
+   {
+    "description": "EGG TART",
+    "quantity": 1,
+    "amount": 13000.0
+   },
+   {
+    "description": "PIZZA TOAST",
+    "quantity": 1,
+    "amount": 16000.0
+   }
+  ],
+  "total": 45500.0
+ },
+ {
+  "id": "cord_val_0001",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0001.txt",
+  "raw_text": "23.000\n\n50.000\nKembali 27,000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Kopi Susu Kolonel",
+    "quantity": 1,
+    "amount": 23000.0
+   }
+  ],
+  "total": 23000.0
+ },
+ {
+  "id": "cord_val_0003",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0003.txt",
+  "raw_text": "1X M-Caramel Black Tea @28,000\n70%\n\nLess Ice\n\nPB1:\nSubtota]:\nTotal:\nCash:\n\nCHANGE:",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "M-Caramel Black Tea",
+    "amount": 28000.0
+   }
+  ],
+  "total": 28000.0
+ },
+ {
+  "id": "cord_val_0004",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0004.txt",
+  "raw_text": "T :\n\n+ - i\n- > on\nBes\n-\n\nBBQ Chic!\n7, Sedang",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "BBQ Chicken",
+    "quantity": 1,
+    "amount": 41000.0
+   }
+  ],
+  "total": 41000.0
+ },
+ {
+  "id": "cord_val_0006",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0006.txt",
+  "raw_text": "| POTATO SAUSAGE BREAD 19,000\n1 OREO GREEN TEA SPREAD 2,000\n1 WHITE CHOCO BANANA SPREAD 32,000\n\nTOTAL 123,00\nCARD 123,300\n\ndae a\n—\naa ta\nat te ie\noe",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "POTATO SAUSAGE BREAD",
+    "quantity": 1,
+    "amount": 19000.0
+   },
+   {
+    "description": "OREO GREEN TEA SPREAD",
+    "quantity": 1,
+    "amount": 52000.0
+   },
+   {
+    "description": "WHITE CHOCO BANANA SPREAD",
+    "quantity": 1,
+    "amount": 52000.0
+   }
+  ],
+  "total": 123000.0
+ },
+ {
+  "id": "cord_val_0007",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0007.txt",
+  "raw_text": "i cash?\nChariges",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Choco Devil",
+    "quantity": 4,
+    "amount": 63636.0
+   }
+  ],
+  "total": 59500.0
+ },
+ {
+  "id": "cord_val_0008",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0008.txt",
+  "raw_text": "3x 06500\nTALAH UNGU\n\nDISC ITEH\n\nAMOUNT\n\n1X\n\nHIKA KECIL\n\n4.00xITEHs\n\nSUBTOTAL\nTOTAL\nCASH\nCHANGE",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "TALAM UNGU",
+    "amount": 19500.0
+   },
+   {
+    "description": "MIKA KECIL",
+    "amount": 0.0
+   }
+  ],
+  "total": 11700.0
+ },
+ {
+  "id": "cord_val_0009",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0009.txt",
+  "raw_text": "20. 000\n\n20.00\n\nCHANGED\n\ntal",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Tahu Ikan Oma Giok",
+    "quantity": 1,
+    "amount": 20000.0
+   }
+  ],
+  "total": 20000.0
+ },
+ {
+  "id": "cord_val_0011",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0011.txt",
+  "raw_text": "Se'I Sapi Sambal Matah ( R )\n_ Se’ Ss9i Lada Hitam (J) 91\nNasi Putih 2\n\nMilk Shake Coklat\n\nSubtotal\nPB 1 10%\n\nKemba 17",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Se'I Sapi Sambal Matah ( R )",
+    "quantity": 1,
+    "amount": 20000.0
+   },
+   {
+    "description": "Se'I Sapi Lada Hitam (J)",
+    "quantity": 1,
+    "amount": 35000.0
+   },
+   {
+    "description": "Nasi Putih",
+    "quantity": 2,
+    "amount": 10000.0
+   },
+   {
+    "description": "Milk Shake Coklat",
+    "quantity": 1,
+    "amount": 16000.0
+   }
+  ],
+  "total": 89100.0
+ },
+ {
+  "id": "cord_val_0012",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0012.txt",
+  "raw_text": "~~ sane me\n; ne ws\n\n_-_ &\n\noe ee\n— he eee\n~ 2 eee\n\nES KOPT SUSU» 4",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "ES KOPI SUSU",
+    "quantity": 4,
+    "amount": 72000.0
+   }
+  ],
+  "total": 72000.0
+ },
+ {
+  "id": "cord_val_0013",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0013.txt",
+  "raw_text": "o. +e\nt ee\n\n1 MINERAL 600 ML Glos\n\n1 BULGOGI RICE R\n\n33,636\n\nSubtotal 41,364\nTax 4,136\n45,500\n50,000\n-4,500",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "MINERAL 600 ML",
+    "quantity": 1,
+    "amount": 7727.0
+   },
+   {
+    "description": "BULGOGI RICE R",
+    "quantity": 1,
+    "amount": 33636.0
+   }
+  ],
+  "total": 45500.0
+ },
+ {
+  "id": "cord_val_0014",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0014.txt",
+  "raw_text": "_ Arem Arem\n| 2k 812.000\n\n@12.000\n\nSubtotal Rp 36.000\nTax (10.0%) Rp 3.600\n\nRp 39.600",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Arem Arem",
+    "amount": 24000.0
+   },
+   {
+    "description": "Kroket",
+    "amount": 12000.0
+   }
+  ]
+ },
+ {
+  "id": "cord_val_0015",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0015.txt",
+  "raw_text": "i \"8\noe Geom a\nmet hia @\nas on ”\niit FS\ntere a\n] , = one em\ntonne i 2 ee\nTe\n-_\nArem Arem\n2m fji2.000 24.000\nPepenero Pastel\n2m «5.000 30.006\nSubtotal Rp 54.000\nTax (10.0%) Rp 5.400\nTotal Rp 59.400\nCash Rp 100.000\nChange Rp 40.600\nO wm ww",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Arem Arem",
+    "quantity": 2,
+    "amount": 24000.0
+   },
+   {
+    "description": "Pepenero Pastel",
+    "quantity": 2,
+    "amount": 30000.0
+   }
+  ]
+ },
+ {
+  "id": "cord_val_0016",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0016.txt",
+  "raw_text": "on)\n\nWy\n\nO00\n\n20,000\na >o)oa00\n\n100,000\nS\n. Co as 80,000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "TT",
+    "quantity": 1,
+    "amount": 20000.0
+   }
+  ],
+  "total": 20000.0
+ },
+ {
+  "id": "cord_val_0017",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0017.txt",
+  "raw_text": "LEMONADE 4\n1 20,000\n\nUB TOTAL\n\nGRAND TOTAL\n\n80,000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "LEMONADE 16OZ",
+    "quantity": 1,
+    "amount": 20000.0
+   }
+  ],
+  "total": 20000.0
+ },
+ {
+  "id": "cord_val_0019",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0019.txt",
+  "raw_text": "7 FUTAHI 17 GREEN TEA (CLAS 12, a\nEGG TART 13,0\n{ ALN Beau MONSIEUR 7, 000\n\nAL 42,500\n\n50,000\n\n7,500",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "FUTAMI 17 GREEN TEA (CLAS",
+    "quantity": 1,
+    "amount": 12500.0
+   },
+   {
+    "description": "EGG TART",
+    "quantity": 1,
+    "amount": 13000.0
+   },
+   {
+    "description": "GRAIN CROQUE MONSIEUR",
+    "quantity": 1,
+    "amount": 17000.0
+   }
+  ],
+  "total": 42500.0
+ },
+ {
+  "id": "cord_val_0020",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0020.txt",
+  "raw_text": "10, 000\n5, 000\n\n15, 000\n1, 500",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "JAMUR",
+    "quantity": 2,
+    "amount": 10000.0
+   },
+   {
+    "description": "TAHU",
+    "quantity": 1,
+    "amount": 5000.0
+   }
+  ],
+  "total": 16500.0
+ },
+ {
+  "id": "cord_val_0021",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0021.txt",
+  "raw_text": "1 Mango Lemon Tea Rp29 ,090\n1 Sliders Set Rp113,636\n1 Chicken Vege Rice Bow] Rp86 ,363\n1 Discount BCA 15% -Rp34 363",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Mango Lemon Tea",
+    "quantity": 1
+   },
+   {
+    "description": "Sliders Set",
+    "quantity": 1
+   },
+   {
+    "description": "Chicken Vege Rice Bowl",
+    "quantity": 1
+   },
+   {
+    "description": "Discount BCA 15%",
+    "quantity": 1
+   }
+  ]
+ },
+ {
+  "id": "cord_val_0022",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0022.txt",
+  "raw_text": "TOTAL\n\nBCA Card",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "RedVelvet Nutella",
+    "quantity": 1,
+    "amount": 280000.0
+   }
+  ],
+  "total": 308000.0
+ },
+ {
+  "id": "cord_val_0023",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0023.txt",
+  "raw_text": "ai: 2 ISIC Iie teste ieieteseseakge\n\n16,182\n1,818\n20,000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "BUBBLE GUM",
+    "quantity": 1,
+    "amount": 18182.0
+   }
+  ],
+  "total": 20000.0
+ },
+ {
+  "id": "cord_val_0024",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0024.txt",
+  "raw_text": "y PAIN AY CHOCOLATE ~~ 44,000\n\n4 CHOCO CUSTARD PASTRY 12,000\n\n4 MILK PASTRY ROLL 9 ,000\n\nHEESE INSIDE BREAD 13,500\n\nBs 15,000\n\nae 00\n\n~TOTA 80 ,500\n\nCASH 100 , 000\n\nCHANGE 19,500\nSan",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "PAIN AU CHOCOLATE",
+    "quantity": 1,
+    "amount": 11000.0
+   },
+   {
+    "description": "CHOCO CUSTARD PASTRY",
+    "quantity": 1,
+    "amount": 12000.0
+   },
+   {
+    "description": "MILK PASTRY ROLL",
+    "quantity": 1,
+    "amount": 9000.0
+   },
+   {
+    "description": "REAL CHEESE INSIDE BREAD",
+    "quantity": 1,
+    "amount": 13500.0
+   },
+   {
+    "description": "SAUSAGE BREAD",
+    "quantity": 1,
+    "amount": 15000.0
+   },
+   {
+    "description": "HAM CHEESE FLAT BREAD",
+    "quantity": 1,
+    "amount": 20000.0
+   }
+  ],
+  "total": 80500.0
+ },
+ {
+  "id": "cord_val_0028",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0028.txt",
+  "raw_text": "ELEPHANT READ BEAN\ni 12,000 12,000\nchapsal twister donnut\n| 10,000 10,000\n\nge",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "ELEPHANT READ BEAN",
+    "quantity": 1,
+    "amount": 12000.0
+   },
+   {
+    "description": "chapsal twister donnut",
+    "quantity": 1,
+    "amount": 10000.0
+   }
+  ],
+  "total": 22000.0
+ },
+ {
+  "id": "cord_val_0029",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0029.txt",
+  "raw_text": "Tid\n\nFREER SA ree neteiaeeisht fd Aiba tice tt SAO Rltapameremenng\n\nSal 5 ;\nsae Beras 1 40000\nSub Total 30000\nDiscount (0 %)\n\nTunai 50000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Sabun Beras",
+    "quantity": 1,
+    "amount": 30000.0
+   }
+  ]
+ },
+ {
+  "id": "cord_val_0030",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0030.txt",
+  "raw_text": "= a\n— ee ee er oe ee ee a ee\n—— - © as -mnunmnuawrnuanwa= ==\n\n= ‘@ t@ —- .,\n\n—— ts =e a cm —_\n\n— _— oe ee\n\nOE ST US RK eet ae ee er ee cee ees Oe es ee ee ee ee\nOF SE SE aes ES SE A SS RD OT OE ONS ONES OLE SEY URS SNS SENS ES\n\n1 REDBEAN BRED 9,000\n1 FRANKFRUT SHUSA3E ROLL 12,000\n\n——\n\nae oes res oe eee ee CT\n—— ee =",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "REDBEAN BRE/D",
+    "quantity": 1,
+    "amount": 9000.0
+   },
+   {
+    "description": "FRANKFRUT S/USAGE ROLL",
+    "quantity": 1,
+    "amount": 12000.0
+   }
+  ],
+  "total": 21000.0
+ },
+ {
+  "id": "cord_val_0031",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0031.txt",
+  "raw_text": "TOTAL 24,000\n_ CHANGE 0",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "PREMIUM TOAST PAN BREAD",
+    "quantity": 1,
+    "amount": 24000.0
+   }
+  ],
+  "total": 24000.0
+ },
+ {
+  "id": "cord_val_0032",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0032.txt",
+  "raw_text": "o ‘ ah...\n\n® ieee Coe\n1 Nasi (MLY) 6.000\nSubtotal 6.000\nTOTAL 6.000\nGo-Pay static OR 6.000\n\nSe ee |\n~~ 6F",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Nasi (MLY)",
+    "quantity": 1,
+    "amount": 6000.0
+   }
+  ],
+  "total": 6000.0
+ },
+ {
+  "id": "cord_val_0033",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0033.txt",
+  "raw_text": "1 GRAINS PAN BREAD ,\n1 est HIBISCUS LYCHEE TEA 3, 000\n\n57,500",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "GRAINS PAN BREAD",
+    "quantity": 1,
+    "amount": 20500.0
+   },
+   {
+    "description": "ICED HIBISCUS LYCHEE TEA",
+    "quantity": 1,
+    "amount": 37000.0
+   }
+  ],
+  "total": 57500.0
+ },
+ {
+  "id": "cord_val_0034",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0034.txt",
+  "raw_text": "GRILLED BABY POTATO (R 50,500\n\n1\n\n1 TRUFFLE CREAM 76, 000\n\n1 CARBONARA 70,500\n\n: ORIGINAL BREWED TEA 46, 000\nSUBTTL 243, 000\nSUC CHG 6% 14,580\nPBI 10% 25,758\n\nTOTAL 283, 338\nVISA 283,338\n5962",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "GRILLED BABY POTATO (R",
+    "quantity": 1,
+    "amount": 50500.0
+   },
+   {
+    "description": "TRUFFLE CREAM",
+    "quantity": 1,
+    "amount": 76000.0
+   },
+   {
+    "description": "CARBONARA",
+    "quantity": 1,
+    "amount": 70500.0
+   },
+   {
+    "description": "ORIGINAL BREWED TEA",
+    "quantity": 2,
+    "amount": 46000.0
+   }
+  ],
+  "total": 283338.0
+ },
+ {
+  "id": "cord_val_0035",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0035.txt",
+  "raw_text": "BLACK PEPPER MEATBALL\nQUARTO FORMANGGI PASTA\nGREEN TEA WITH CRUMBLE\nORIGINAL BREWED TEA\nBITL\n\nSVC CHG 6%\nPB1 10%",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "BLACK PEPPER MEATBALL",
+    "quantity": 1,
+    "amount": 76500.0
+   },
+   {
+    "description": "QUARTO FORMANGGI PASTA",
+    "quantity": 1,
+    "amount": 82500.0
+   },
+   {
+    "description": "GREEN TEA WITH CRUMBLE",
+    "quantity": 1,
+    "amount": 56000.0
+   },
+   {
+    "description": "ORIGINAL BREWED TEA",
+    "quantity": 2,
+    "amount": 46000.0
+   }
+  ],
+  "total": 304326.0
+ },
+ {
+  "id": "cord_val_0038",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0038.txt",
+  "raw_text": "‘ 420,000\nrT \\ 20,000\n\n-2ojoaad\n“100,000\n-80,000\n\nTOTAL\nCASH\n™ CHANGE",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "TT",
+    "quantity": 1,
+    "amount": 20000.0
+   }
+  ],
+  "total": 20000.0
+ },
+ {
+  "id": "cord_val_0039",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0039.txt",
+  "raw_text": "parky it 23,000\n\nSBL GR ATI/AMPLA 20 ,000\nNESTLE 330 ML 8,000\n5 OXI TEMS\nSUBTOTAL 89,000\nTAX 10% 8,900\n\nTOTAL\n\n: ee mw ee ee ee ee\nSe ee ee eS Es eee",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "PKT TELOR/PERKEDEL",
+    "amount": 26000.0
+   },
+   {
+    "description": "TERONG",
+    "amount": 12000.0
+   },
+   {
+    "description": "PARU",
+    "amount": 23000.0
+   },
+   {
+    "description": "SBL GR ATI/AMPLA",
+    "amount": 20000.0
+   },
+   {
+    "description": "NESTLE 330 ML",
+    "amount": 8000.0
+   }
+  ],
+  "total": 97900.0
+ },
+ {
+  "id": "cord_val_0040",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0040.txt",
+  "raw_text": "Gojek Chicken\n\nChilli Sauce H\nGojek Chicken\nSoy Sauce F\nGojek French\nFries\n\nSub Total\nService\nTax\n\nDiscount\n\n345,000\n0\n34,500",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Gojek Chicken Chilli Sauce H",
+    "quantity": 1,
+    "amount": 95000.0
+   },
+   {
+    "description": "Gojek Chicken Soy Sauce F",
+    "quantity": 1,
+    "amount": 180000.0
+   },
+   {
+    "description": "Gojek French Fries",
+    "quantity": 1,
+    "amount": 70000.0
+   }
+  ],
+  "total": 379500.0
+ },
+ {
+  "id": "cord_val_0041",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0041.txt",
+  "raw_text": "7\né\n4 0248780773\n\nFable\n\n(OG JAPCHAE = 1_~—s«160,000\nGONG GIBAB 7 105,000\nCHULPAN CHEESE 1 230,000\nDAK GALBI\nCREAM TEOKPOKI 1 95,000\nEL KEUN 1 120,000\nHWANGTAE\nSUNDUBU(TUKBEG!)\n\nCHAM KKOT SAL 2 620,000\nU SAM GYEOP 2 390,000\nU Saud { [IN] ] [ptr ra oo\nus\nICE ean oy 23 ;\nICEIBLACK COFFE y Q\nSubTotal 2,000,000\n140,000\nigre BS\nDiscount :\nFOTAL 2,352,460\nCard 2,352,460\n\nCHANGE 0",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "SOGOGI JAPCHAE",
+    "quantity": 1,
+    "amount": 150000.0
+   },
+   {
+    "description": "GONG GIBAB",
+    "quantity": 7,
+    "amount": 105000.0
+   },
+   {
+    "description": "CHULPAN CHEESE DAK GALBI",
+    "quantity": 1,
+    "amount": 230000.0
+   },
+   {
+    "description": "CREAM TEOK PO KI",
+    "quantity": 1,
+    "amount": 95000.0
+   },
+   {
+    "description": "EL KEUN HWANGTAE",
+    "quantity": 1,
+    "amount": 120000.0
+   },
+   {
+    "description": "SUNDUBU(TUKBEGI) CHAM KKOT SAL",
+    "quantity": 2,
+    "amount": 620000.0
+   },
+   {
+    "description": "U SAM GYEOP",
+    "quantity": 2,
+    "amount": 290000.0
+   },
+   {
+    "description": "U SEOL",
+    "quantity": 2,
+    "amount": 390000.0
+   },
+   {
+    "description": "U SAM GYEOP",
+    "quantity": 1,
+    "amount": 0.0
+   },
+   {
+    "description": "ICE COFFE MIX",
+    "quantity": 3,
+    "amount": 0.0
+   },
+   {
+    "description": "ICE BLACK COFFE",
+    "quantity": 1,
+    "amount": 0.0
+   }
+  ],
+  "total": 2352460.0
+ },
+ {
+  "id": "cord_val_0042",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0042.txt",
+  "raw_text": "STIX CINNAMON\n1 19,000\nCINNAMON SUGAR\n1 17,000\nTRIPPLE CHEESE\n1 17,000\n\nSUB TOTAL\n\nGRAND TOTAL",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "STIX CINNAMON",
+    "quantity": 1,
+    "amount": 19000.0
+   },
+   {
+    "description": "CINNAMON SUGAR",
+    "quantity": 1,
+    "amount": 17000.0
+   },
+   {
+    "description": "TRIPPLE CHEESE",
+    "quantity": 1,
+    "amount": 17000.0
+   }
+  ],
+  "total": 53000.0
+ },
+ {
+  "id": "cord_val_0043",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0043.txt",
+  "raw_text": "tS\n<x\noy\ntu\nreat\nco\n<x\nmy\nii\n=\na,\n\nROTI. UNYIL",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "ROTI UNYIL",
+    "quantity": 170,
+    "amount": 272000.0
+   },
+   {
+    "description": "PAPER BAG BESAR",
+    "quantity": 1,
+    "amount": 6000.0
+   }
+  ],
+  "total": 278000.0
+ },
+ {
+  "id": "cord_val_0046",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0046.txt",
+  "raw_text": "* on ———eeE7_—_\n\nMARBLE. CASTELA oe\n1 22,000 22,000\n10 AL 22,000\n\n CuANGE  ay\n\n7",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "MARBLE CASTELA",
+    "quantity": 1,
+    "amount": 22000.0
+   }
+  ],
+  "total": 22000.0
+ },
+ {
+  "id": "cord_val_0047",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0047.txt",
+  "raw_text": "a\n2,000 |\n\nwevecessossssse*\nSeaweed Chicken\n\n- Sedang\n\nb\n\nChange .8,000 '\n|\n\n~~",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Seaweed Chicken",
+    "quantity": 1,
+    "amount": 42000.0
+   }
+  ],
+  "total": 42000.0
+ },
+ {
+  "id": "cord_val_0048",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0048.txt",
+  "raw_text": "SB 1: OR\nChokocha Flt\nBbq Bento\n\nSub Total\nP.Rest 10 %\nTotal\n\nCash\n\nKembal |\n\n3 Items,",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "SB 1 OR",
+    "quantity": 1,
+    "amount": 28636.0
+   },
+   {
+    "description": "Chokocha Flt",
+    "quantity": 1,
+    "amount": 13636.0
+   },
+   {
+    "description": "Bbq Bento",
+    "quantity": 1,
+    "amount": 13636.0
+   }
+  ],
+  "total": 61500.0
+ },
+ {
+  "id": "cord_val_0049",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0049.txt",
+  "raw_text": "1x 52.000\n\nNasi CaipurBali\n1x 22.000\nLetion\n\nSubT Tt.\n\n—:\n\nTAX\n\nCASH\n\n52. 000\n\n22.000\n\n74. 000\na\n\n7.400\n\n61. 400",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Nasi CampurBali",
+    "amount": 52000.0
+   },
+   {
+    "description": "Lemon",
+    "amount": 22000.0
+   }
+  ]
+ },
+ {
+  "id": "cord_val_0051",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0051.txt",
+  "raw_text": "118 Round fagyu (19°)\n1 Wagyu Rice Box",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Round Wagyu (1gr)",
+    "quantity": 118,
+    "amount": 47200.0
+   },
+   {
+    "description": "Wagyu Rice Box",
+    "quantity": 1,
+    "amount": 10000.0
+   }
+  ],
+  "total": 57200.0
+ },
+ {
+  "id": "cord_val_0052",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0052.txt",
+  "raw_text": "2 KENTHIR 2\n2 KOL GORENG\n2 TEH MANIS",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "KENTHIR 2",
+    "quantity": 2,
+    "amount": 42000.0
+   },
+   {
+    "description": "KOL GORENG",
+    "quantity": 2,
+    "amount": 6000.0
+   },
+   {
+    "description": "TEH MANIS",
+    "quantity": 2,
+    "amount": 8000.0
+   }
+  ],
+  "total": 56000.0
+ },
+ {
+  "id": "cord_val_0053",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0053.txt",
+  "raw_text": "1 Large 1 4 UU\n1 *RhUM 0\n1 Pastry Keju 20.000\n1 *Plastik kKcl 0\n\ni\n|\n\nBayar\n\n9.000\n\nKembali",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Large 1",
+    "quantity": 1,
+    "amount": 11000.0
+   },
+   {
+    "description": "Pastry Keju",
+    "quantity": 1,
+    "amount": 20000.0
+   }
+  ],
+  "total": 31000.0
+ },
+ {
+  "id": "cord_val_0055",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0055.txt",
+  "raw_text": "Cha Keaw L... x2\nCha Keaw L... x2\nBCA PAY... (100%)",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Cha Keaw L...",
+    "amount": 60000.0
+   },
+   {
+    "description": "Cha Keaw L...",
+    "amount": 60000.0
+   }
+  ],
+  "total": 60000.0
+ },
+ {
+  "id": "cord_val_0056",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0056.txt",
+  "raw_text": "te Tae\nThai Iced T..x1\nSubtotal a\nTotal i\nCash ea\nchange 20.000\nfo)",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Thai Iced T. .x1",
+    "amount": 20000.0
+   }
+  ],
+  "total": 20000.0
+ },
+ {
+  "id": "cord_val_0057",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0057.txt",
+  "raw_text": "i! 85,000\nf a SALMON 85.500\n\n: 77,000\n247,500\n14,850\n/ 26,735",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "SEAFOOD MARINARA",
+    "quantity": 1,
+    "amount": 85000.0
+   },
+   {
+    "description": "CREAMY MARINARA SALMON",
+    "quantity": 1,
+    "amount": 85500.0
+   },
+   {
+    "description": "LYCHEE ICE TEA",
+    "quantity": 2,
+    "amount": 77000.0
+   }
+  ],
+  "total": 288585.0
+ },
+ {
+  "id": "cord_val_0058",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0058.txt",
+  "raw_text": "1 Viet Milk Coffee\n+Hot\niH\n\nSubtotal\nTe",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Viet Milk Coffee",
+    "quantity": 1,
+    "amount": 25000.0
+   }
+  ],
+  "total": 25000.0
+ },
+ {
+  "id": "cord_val_0060",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0060.txt",
+  "raw_text": "ee\n\n§\n\n|v om\nTOTAL\nVISA CARD",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "VANILLA CHOCO HEART CAKE",
+    "quantity": 1,
+    "amount": 180000.0
+   }
+  ],
+  "total": 180000.0
+ },
+ {
+  "id": "cord_val_0061",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0061.txt",
+  "raw_text": "i.\nHeer erree ee &\n-\n- w\n2 oe .\n\nPaddle Pop Ch co Magma =\n1 3,000 3,000\nsub Total «=—si(ié‘é~é*T«* RO\nPajak Resto (10%) ess\nTotal Bayar 8 250\nWang Bayar | 10,000\nbettite 46% +t\nFree Kembali in 50\nTatal Kemba| ian 1,800\n\n— — a a ee\nee ee ee es oe ee ees Ores te ees es cen can gees ve cone we mem wee Ae Fee HE\n\nes ee meee eee swe mee cen mn Senet OY aD NRE Se, ee weg eee res int 0m ee rm rent wae arm cen wen",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Populaire Chocolate",
+    "quantity": 1,
+    "amount": 4500.0
+   },
+   {
+    "description": "Paddle Pop Choco Magma",
+    "quantity": 1,
+    "amount": 3000.0
+   }
+  ],
+  "total": 8250.0
+ },
+ {
+  "id": "cord_val_0062",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0062.txt",
+  "raw_text": "AIo ‘OGG! Ut YH0G\n\n1 FrenchiFr ies CA ie\n2 hii ieese) Burger 36, 364\n\n1 Milo 9, 091\n\nSUBTOTAL fi 56 )364\nPBI fi 6, 636\n\nAtt! Bay 62. G00\n\n‘ASH 100,000\nCie py... 38.000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "French Fries",
+    "quantity": 1,
+    "amount": 10909.0
+   },
+   {
+    "description": "Cheese Burger",
+    "quantity": 2,
+    "amount": 36364.0
+   },
+   {
+    "description": "Milo",
+    "quantity": 1,
+    "amount": 9091.0
+   }
+  ],
+  "total": 62000.0
+ },
+ {
+  "id": "cord_val_0063",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0063.txt",
+  "raw_text": "TST CAMPUR 1 43,834\nAWPMINERAL BOT i 2,000\nTOTAL -\n\nce\n\nTAK 16.00 % i : 4,144\n84, GX)",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "ISI CAMPUR",
+    "quantity": 1,
+    "amount": 43636.0
+   },
+   {
+    "description": "A.MINERAL BOTOL",
+    "quantity": 1,
+    "amount": 8000.0
+   }
+  ],
+  "total": 56800.0
+ },
+ {
+  "id": "cord_val_0064",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0064.txt",
+  "raw_text": "CHANGE 80,000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "WHOLE WHEAT PAN BREAD",
+    "quantity": 1,
+    "amount": 20000.0
+   }
+  ],
+  "total": 20000.0
+ },
+ {
+  "id": "cord_val_0065",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0065.txt",
+  "raw_text": "lV:\n\n#\ns.\n\nIN\n\nSs\n\nSAP\n\nNAV\n\n2\n)\n\n=\n\ndovereeeenedasmaperscnceem soapees ames\n\ndaceannesushosepeeuns Seanmnoaenpeesnncennphennnsseneneenenaunnannahhintbeaanenasninerener yryynaannanesaets\n\nVv\n\n.\n\n“y\nx\nbe\na\n>.\n|\nx\nmt.\n*. a\nPan\n“aX\neas*\n\nop temp gee\n\né\n\na \" Oo)\n\nTeed bow 84\n\nmeee’ A i i 2° t ‘\ni ij ih. Pe wt\noe :\nba oe ee st 2% oe 7% tay\nTAK 10.00 964\ni Ph i? tt LAS i he,\n\nAND TOTAL 34.400\nTUNAL £0,100\na HO)\n\n\\ a\nNs 7\n\neee tease he eet at tonne aed fom been to on\nSonera ne ke pina tng ante nd paeihae he hatin\n\noat a",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "BASO TAHU",
+    "quantity": 1,
+    "amount": 43636.0
+   },
+   {
+    "description": "NASI PUTIH",
+    "quantity": 1,
+    "amount": 6000.0
+   }
+  ],
+  "total": 54600.0
+ },
+ {
+  "id": "cord_val_0066",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0066.txt",
+  "raw_text": "‘es eae\n\na] oisdnien\n“a i oe (eet\n\nHere eee\n\nAIR MINERAL -7,000\n\nTL 7 ie) )\n\nCASH -7,000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "AIR MINERAL",
+    "amount": 7000.0
+   }
+  ],
+  "total": 7000.0
+ },
+ {
+  "id": "cord_val_0067",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0067.txt",
+  "raw_text": "LIPTOH",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "PAKET BER2",
+    "quantity": 1,
+    "amount": 69091.0
+   }
+  ],
+  "total": 76000.0
+ },
+ {
+  "id": "cord_val_0068",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0068.txt",
+  "raw_text": "2X ° 13, 000\nHoney Mandarin + 26,000\n\nTOTAL #26, O00\n\nCASH »30, 000\nCHANGE",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Honey Mandarin",
+    "amount": 26000.0
+   }
+  ],
+  "total": 26000.0
+ },
+ {
+  "id": "cord_val_0070",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0070.txt",
+  "raw_text": "teas £40\n\ne = -\n\n6 tee att\n\n; To 49,000\newe 19,000\n\nMidi! a 15,000\nSET TT AL 103,000\n\nService\n_ PRL",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "KaraageCurryTeishoku",
+    "quantity": 1,
+    "amount": 69000.0
+   },
+   {
+    "description": "Lemon Plate",
+    "quantity": 1,
+    "amount": 19000.0
+   },
+   {
+    "description": "Ocha Hot",
+    "quantity": 1,
+    "amount": 15000.0
+   }
+  ],
+  "total": 121798.0
+ },
+ {
+  "id": "cord_val_0071",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0071.txt",
+  "raw_text": "“\ncanttiets Mer ter\nAd\n\nAT\noo\n\n/*\n1 Dum Pum Thai Coffee\n» 1 Ice\n\nZe subtotal\nTOTAL\n\nCash\nchange Pue\nte",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Dum Dum Thai Coffee",
+    "quantity": 1,
+    "amount": 19000.0
+   }
+  ],
+  "total": 20000.0
+ },
+ {
+  "id": "cord_val_0074",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0074.txt",
+  "raw_text": "THAT TCED TEA\n1 @20 000\nSUB-TOTAL\n\nCASH\nCHANGED\n\nfRuWTOTHL «=\n\n20.000\n\n20.000\n\nm0\n\n20.000\n0",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "THAI ICED TEA",
+    "quantity": 1,
+    "amount": 20000.0
+   }
+  ],
+  "total": 20000.0
+ },
+ {
+  "id": "cord_val_0075",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0075.txt",
+  "raw_text": "rie\neine\n2 KFC Winger HC 40,000\n] Ori Bento 13,636\n] Mango Float 5,909\n] F.Wngr GES-HC 0\n1 CHARGE TA $09\nSub Total 60, 454\n—\np.Rest 10 % 6,046\nTotal 66,500\nCash 100, 000\nian) | ee\n« >.\n. Items: hon 4 a ’\n- * i e,",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "KFC Winger HC",
+    "quantity": 2,
+    "amount": 40000.0
+   },
+   {
+    "description": "Ori Bento",
+    "quantity": 1,
+    "amount": 13636.0
+   },
+   {
+    "description": "Mango Float",
+    "quantity": 1,
+    "amount": 5909.0
+   },
+   {
+    "description": "F.Wngr GES-HC",
+    "quantity": 1,
+    "amount": 0.0
+   },
+   {
+    "description": "CHARGE TA",
+    "quantity": 1,
+    "amount": 909.0
+   }
+  ],
+  "total": 66500.0
+ },
+ {
+  "id": "cord_val_0076",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0076.txt",
+  "raw_text": "Enting? Dua Bandeng Ori\n01069 ~=Ss« 1: @ 31.000 en\nTAHU BAKSO Grg Ayam VC [biji 68.000\n\n07165 10 § 6.800\nSq se SSSTSSSnSS Een sess SSS SSS SSS SSS\n\nQTY 11. ITEMS = 2\nTOTAL ‘",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Enting2 Dua Bandeng Ori",
+    "quantity": 1,
+    "amount": 31000.0
+   },
+   {
+    "description": "TAHU BAKSO Grg Ayam VC [biji",
+    "quantity": 10,
+    "amount": 68000.0
+   }
+  ],
+  "total": 99000.0
+ },
+ {
+  "id": "cord_val_0077",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0077.txt",
+  "raw_text": "*/\n\nBag\nPS Carrie\nSubtota!:\n\nTota) Tax Included\n\nTotal:\n\nCustomer Paid Cash\nCustomer Change:",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Cheese Tart"
+   }
+  ]
+ },
+ {
+  "id": "cord_val_0078",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0078.txt",
+  "raw_text": "MERE O Ree ee ee ee REE RE EEE AE ER EE SE EERE\n\n( Water\nI war Dingin\nSoto Betawi\nNF PUTIH",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Mineral Water",
+    "quantity": 2,
+    "amount": 18000.0
+   },
+   {
+    "description": "Teh Tawar Dingin",
+    "quantity": 1,
+    "amount": 11000.0
+   },
+   {
+    "description": "Soto Betawi",
+    "quantity": 2,
+    "amount": 116000.0
+   },
+   {
+    "description": "NASI PUTIH",
+    "quantity": 1,
+    "amount": 9000.0
+   }
+  ],
+  "total": 177870.0
+ },
+ {
+  "id": "cord_val_0079",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0079.txt",
+  "raw_text": "1 Grab Stick\n1 Bakso Lobster 10.000\n\n1 Sawi Putin 7,000\n1 Jamur Enoki 8.000\n1 Jamur Kuping 8.000\n\n| 2 Maling\ni 12000 24.000\n~ 1 Nasi (MLY) 6.000\n= Subtotal 72.000\n: 72.000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Crab Stick",
+    "quantity": 1,
+    "amount": 9000.0
+   },
+   {
+    "description": "Bakso Lobster",
+    "quantity": 1,
+    "amount": 10000.0
+   },
+   {
+    "description": "Sawi Putih",
+    "quantity": 1,
+    "amount": 7000.0
+   },
+   {
+    "description": "Jamur Enoki",
+    "quantity": 1,
+    "amount": 8000.0
+   },
+   {
+    "description": "Jamur Kuping",
+    "quantity": 1,
+    "amount": 8000.0
+   },
+   {
+    "description": "Maling",
+    "quantity": 2,
+    "amount": 24000.0
+   },
+   {
+    "description": "Nasi (MLY)",
+    "quantity": 1,
+    "amount": 6000.0
+   }
+  ],
+  "total": 72000.0
+ },
+ {
+  "id": "cord_val_0080",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0080.txt",
+  "raw_text": "il Sate Padang 25-000\n1 Total 25.000\nCash 25 000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Sate Padang",
+    "quantity": 1,
+    "amount": 25000.0
+   }
+  ],
+  "total": 25000.0
+ },
+ {
+  "id": "cord_val_0081",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0081.txt",
+  "raw_text": "+a,\n—————~  ~fr ” | ow od",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "SURIMI",
+    "quantity": 1,
+    "amount": 29091.0
+   },
+   {
+    "description": "CREAMY CHK CLS FTC",
+    "quantity": 1,
+    "amount": 42727.0
+   },
+   {
+    "description": "MIX 4FUN CHOCOLATE",
+    "quantity": 1,
+    "amount": 19091.0
+   },
+   {
+    "description": "GREEN ITSODA PITCHER",
+    "quantity": 1,
+    "amount": 60909.0
+   },
+   {
+    "description": "SC/R GRILLED STEAK",
+    "quantity": 1,
+    "amount": 99091.0
+   }
+  ],
+  "total": 276000.0
+ },
+ {
+  "id": "cord_val_0083",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0083.txt",
+  "raw_text": "Subtotal:\nTotal:\nCash:\n\nCHANGE:\n\n17,000\n17,000\n17,000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "S-Milk tea",
+    "amount": 17000.0
+   }
+  ],
+  "total": 17000.0
+ },
+ {
+  "id": "cord_val_0085",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0085.txt",
+  "raw_text": "Peanut & Cheese\n\nAO CO Oe eens See Geet cee mE SEED GOED Ghee aces et\n\nSubTotal:\nPRI:",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Peanut & Cheese",
+    "quantity": 1,
+    "amount": 13636.0
+   }
+  ],
+  "total": 15000.0
+ },
+ {
+  "id": "cord_val_0086",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0086.txt",
+  "raw_text": "LEMONADE 220Z\n26,000\n\n1 26,000\nSoo _ 26,000\nGRAND TOTAL 26,000\nOVO 0176 26,000\nCHANGE DUE 0",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "LEMONADE22OZ",
+    "quantity": 1,
+    "amount": 26000.0
+   }
+  ],
+  "total": 26000.0
+ },
+ {
+  "id": "cord_val_0088",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0088.txt",
+  "raw_text": "tame | fe\n\ni BREAN # CHEESE JEL\n\n1 TUNA DEL\n\n1 CRABSTICK FUSTLLI DEL\n\n1 LEMON TEA HANSAT DEL\n\n1 BLACKCURRANT DFL\n\n1 SC/P THOUSAND 15 HEL\n\ni SCSC/P BRO BEEF BEL\n\n1 CR/P BEEF HAYO BEL\n\n1 SUNRISE ITALIAN SODA\n\n1 SUNRISE ITALIAN SODA\nSUBTOTAL 154,545\n\nTAX 15,455\n\net te et te at\n\nTOTAL 170,000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "PAKET BER4 UP3",
+    "quantity": 1,
+    "amount": 154545.0
+   }
+  ],
+  "total": 170000.0
+ },
+ {
+  "id": "cord_val_0090",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0090.txt",
+  "raw_text": "«\nREGULAR o> 2 3500C.00 70000. 00\na\n\nTotal Due 70000, 00\nOFFLINE. PROMO 70000. 00\n\nChange 0.00",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "REGULAR",
+    "quantity": 2,
+    "amount": 70000.0
+   }
+  ],
+  "total": 70000.0
+ },
+ {
+  "id": "cord_val_0092",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0092.txt",
+  "raw_text": "{ aa\nEi\n\nI\n{: MW\n\n<FC Winger HC 20,900\nSHARGE Tis 303\n\nSub Total ya pre) Oe\nP Pest 10 %\nTota!\nCasin\n\nKemoei| |",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "<FC Winger HC",
+    "quantity": 1,
+    "amount": 20000.0
+   },
+   {
+    "description": "CHARGE TA",
+    "quantity": 1,
+    "amount": 909.0
+   }
+  ],
+  "total": 23000.0
+ },
+ {
+  "id": "cord_val_0093",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0093.txt",
+  "raw_text": "{ PARET BER4 138.182 x\n\n{ BREAD N CHEESE pep\n\n1 BREAD N CHEESE pe,\n\n4 CRARSTICK FUSILLT pep\n1 LINE SQUASH ne,\n\n4 LINE SQUASH pe,\n\n1 P/P. SPICY Tliya DEL\n\n4 P/P THUOSAND Tgp DEL\n4 P/P BEEF CORN\n\n£ SUNRISE TraLtaMeSOP6\n4 LIPTON ce TEA BEL -\n\nTax 15.40\n\ntoTaL 1723000\n\nSesssSzsc--.\n\n, e\name ®\n°",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "PAKET BER4",
+    "quantity": 1,
+    "amount": 138182.0
+   },
+   {
+    "description": "50% CHICKEN ROYAL",
+    "quantity": 1,
+    "amount": 18182.0
+   }
+  ],
+  "total": 172000.0
+ },
+ {
+  "id": "cord_val_0094",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0094.txt",
+  "raw_text": "cea aly\nye oe aa\n\nbastante\n\n66 er :\n\n4 Emily $ Shrimp scampi\n\nFettucin€é\ngue TOTAL a\npISCOUNT\nSERVICE\nOTHERS\nROUNDING\n\nGRAND TOTAL\nTADA EGIFT\nCHANGES\n\n“a, 7 “ae",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Emily's Shrimp Scampi Fettucine",
+    "quantity": 1,
+    "amount": 69000.0
+   }
+  ],
+  "total": 80100.0
+ },
+ {
+  "id": "cord_val_0095",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0095.txt",
+  "raw_text": "1 SAYAP 13,63\n\n1 PAHA BAWAH 13,636\nSubtotal 20ers\nP Resto 104 2,700\n\n2 Total\n\nTendered\n\nKembali",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "SAYAP",
+    "quantity": 1,
+    "amount": 13636.0
+   },
+   {
+    "description": "PAHA BAWAH",
+    "quantity": 1,
+    "amount": 13636.0
+   }
+  ],
+  "total": 30000.0
+ },
+ {
+  "id": "cord_val_0097",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0097.txt",
+  "raw_text": "CASH 30.000\n7 — CHANGED ean\n\n\\ Lemon Tea (L)",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Lemon Tea (L)",
+    "quantity": 1,
+    "amount": 25000.0
+   }
+  ],
+  "total": 25000.0
+ },
+ {
+  "id": "cord_val_0099",
+  "split": "val",
+  "dataset_source": "cord-v2",
+  "source_url": "https://huggingface.co/datasets/naver-clova-ix/cord-v2",
+  "license": "CC-BY-4.0",
+  "ocr_engine": "tesseract",
+  "raw_text_path": "data/ocr/raw_text/cord_val_0099.txt",
+  "raw_text": "Giant Squid x1 Rp. 39.000\nC.Finishing - Cut Rp. 0\n\nB.Spicy Level - Extreme Hot Rp. 0\n\nA.Flavour - Salt & Pepper Rp. 0\n\nSubtotal Rp. 39.000\nTotal Rp. 39.000\nCash Rp. 50.000\nChange\n\nRp. 11.000",
+  "doc_type": "receipt",
+  "currency": "IDR",
+  "items": [
+   {
+    "description": "Giant Squid"
+   }
+  ]
+ }
+]

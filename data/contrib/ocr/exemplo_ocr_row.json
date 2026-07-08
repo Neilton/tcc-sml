@@ -1,0 +1,36 @@
+{
+ "id": "ocr_0001",
+ "split": "train",
+ "dataset_source": "own_anon",
+ "source_url": null,
+ "license": "autoria_propria",
+ "ocr_engine": "tesseract",
+ "raw_text_path": "data/contrib/ocr/exemplo_recibo.txt",
+ "raw_text": "MERCADO SAO JOAO\nRUA DAS FLORES 120\nSAO CARLOS SP\nCNPJ 00.000.000/0001-00\n\nCUPOM FISCAL\nDATA 2026-06-12\n\nARROZ 5KG            28,90\nFEIJAO 1KG            8,40\nCAFE 500G            16,70\n\nTOTAL R$             54,00\nPAGAMENTO PIX",
+ "prompt": "Estruture este texto de OCR em JSON.",
+ "gold": {
+  "doc_type": "receipt",
+  "merchant": "MERCADO SAO JOAO",
+  "date": "2026-06-12",
+  "address": "RUA DAS FLORES 120, SAO CARLOS SP",
+  "currency": "BRL",
+  "total": 54.0,
+  "items": [
+   {
+    "description": "ARROZ 5KG",
+    "amount": 28.9
+   },
+   {
+    "description": "FEIJAO 1KG",
+    "amount": 8.4
+   },
+   {
+    "description": "CAFE 500G",
+    "amount": 16.7
+   }
+  ]
+ },
+ "contains_personal_data": false,
+ "anonymization": "dados_ficticios",
+ "notes": "EXEMPLO FICTÍCIO — ilustra apenas o formato esperado, não é dado real do dataset."
+}

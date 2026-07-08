@@ -5,7 +5,7 @@
 	"description": "Esquema-alvo da estruturação de texto bruto de OCR em registro válido. A conformidade define a SAS da Tarefa B; perfil base alinhado a datasets de recibos (SROIE/CORD). Estenda 'fields' por tipo de documento conforme o gold.",
 	"type": "object",
 	"additionalProperties": false,
-	"required": ["doc_type", "merchant", "date", "total"],
+	"required": ["doc_type", "total"],
 	"properties": {
 		"doc_type": {
 			"type": "string",
