@@ -1,0 +1,37 @@
+{
+  "title": "Basic Economics",
+  "meta_description": "Síntese do livro Basic Economics de Thomas Sowell, apresentando os princípios da economia sem jargões matemáticos.",
+  "key_takeaways": [
+    "A economia estuda a alocação de recursos escassos com usos alternativos.",
+    "Preços de mercado transmitem informações essenciais e guiam o comportamento.",
+    "Políticas devem ser julgadas por seus resultados práticos, não por suas intenções teóricas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Alocação de Recursos"
+    }
+  ],
+  "body": "# Basic Economics\n\nSowell desmistifica conceitos econômicos complexos utilizando linguagem acessível e exemplos reais...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Basic Economics",
+      "author": {
+        "@type": "Person",
+        "name": "Thomas Sowell"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Basic_Economics",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico simples de oferta e demanda"
+  ]
+}

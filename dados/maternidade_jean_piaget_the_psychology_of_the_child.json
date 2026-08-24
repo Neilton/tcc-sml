@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: The Psychology of the Child - Jean Piaget",
+  "meta_description": "As fases do desenvolvimento cognitivo desde o nascimento até a adolescência.",
+  "key_takeaways": [
+    "Conceito central de Jean Piaget.",
+    "As fases do desenvolvimento cognitivo desde o nascimento até a adolescência.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Psychology of the Child"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Jean Piaget**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('As fases do desenvolvimento cognitivo desde o nascimento até a adolescência.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Psychology of the Child",
+      "author": {
+        "@type": "Person",
+        "name": "Jean Piaget"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/ThePsychologyoftheChild",
+      "attribution": "Jean Piaget"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

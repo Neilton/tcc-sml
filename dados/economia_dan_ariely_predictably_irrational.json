@@ -1,0 +1,37 @@
+{
+  "title": "Predictably Irrational",
+  "meta_description": "Síntese do livro de Dan Ariely que demonstra as forças ocultas que influenciam nossas decisões diárias e por que somos previsivelmente irracionais.",
+  "key_takeaways": [
+    "Nossas decisões muitas vezes são irracionais, mas de forma estruturada e previsível.",
+    "O conceito de 'grátis' altera desproporcionalmente o comportamento dos consumidores.",
+    "As normas sociais e as normas de mercado operam sob regras completamente diferentes e não devem ser misturadas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "As Forças Ocultas que Moldam Nossas Decisões"
+    }
+  ],
+  "body": "# Predictably Irrational\n\nAriely demonstra por meio de vários experimentos como as pessoas frequentemente falham em agir de maneira racional no seu melhor interesse econômico...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Predictably Irrational",
+      "author": {
+        "@type": "Person",
+        "name": "Dan Ariely"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Predictably_Irrational",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilusão de ótica simbolizando a irracionalidade nas decisões"
+  ]
+}

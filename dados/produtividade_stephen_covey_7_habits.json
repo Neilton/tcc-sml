@@ -1,0 +1,54 @@
+{
+  "title": "Os 7 Hábitos das Pessoas Altamente Eficazes",
+  "meta_description": "Conheça os 7 hábitos de Stephen Covey que transformam a eficácia pessoal e interpessoal, baseados em princípios de caráter.",
+  "key_takeaways": [
+    "O sucesso verdadeiro vem do caráter, não de técnicas superficiais.",
+    "Vitórias particulares precedem vitórias públicas.",
+    "A proatividade é a base de todos os outros hábitos."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os 7 Hábitos"
+    },
+    {
+      "level": 2,
+      "text": "Vitória Particular"
+    },
+    {
+      "level": 2,
+      "text": "Vitória Pública"
+    },
+    {
+      "level": 2,
+      "text": "Renovação"
+    }
+  ],
+  "body": "# Os 7 Hábitos das Pessoas Altamente Eficazes\n\nStephen Covey propõe uma abordagem centrada em princípios para resolver problemas pessoais e profissionais. Ele divide o crescimento em três fases: dependência, independência e interdependência.\n\n## Vitória Particular (Independência)\n1. **Seja proativo:** Assuma a responsabilidade por sua vida.\n2. **Comece com um fim em mente:** Defina seus valores e objetivos a longo prazo.\n3. **Primeiro o mais importante:** Priorize atividades importantes e não urgentes.\n\n## Vitória Pública (Interdependência)\n4. **Pense ganha-ganha:** Busque benefício mútuo nas interações.\n5. **Procure primeiro compreender, depois ser compreendido:** Pratique a escuta empática.\n6. **Sinergize:** Valorize as diferenças e trabalhe em equipe para alcançar resultados maiores.\n\n## Renovação\n7. **Afine o instrumento:** Cuide continuamente das suas dimensões física, mental, social/emocional e espiritual.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que Covey quer dizer com 'afinar o instrumento'?",
+      "answer": "Trata-se do hábito da auto-renovação constante. Significa dedicar tempo para cuidar de si mesmo nas áreas física, mental, social e espiritual, garantindo a capacidade de longo prazo de aplicar os outros hábitos."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Os 7 Hábitos das Pessoas Altamente Eficazes",
+      "author": {
+        "@type": "Person",
+        "name": "Stephen Covey"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.franklincovey.com/the-7-habits/",
+      "attribution": "Stephen Covey"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Árvore representando o crescimento pessoal das raízes aos frutos"
+  ]
+}

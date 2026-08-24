@@ -1,0 +1,42 @@
+{
+  "title": "O Livro que Bate o Mercado e a Fórmula Mágica",
+  "meta_description": "Entenda a 'Fórmula Mágica' de Joel Greenblatt para investir sistematicamente em empresas boas e baratas.",
+  "key_takeaways": [
+    "Compre empresas boas: alto Retorno sobre o Capital (ROIC).",
+    "Compre a preços baratos: alto Earnings Yield (Lucro / Valor da Empresa).",
+    "Aplique a fórmula de maneira sistemática e tenha paciência por anos."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Fórmula Mágica Desmistificada"
+    }
+  ],
+  "body": "Joel Greenblatt tenta simplificar a complexidade de Wall Street criando uma estratégia quantitativa acessível. Em 'O Pequeno Livro Que Bate o Mercado', ele apresenta a 'Fórmula Mágica'. A ideia é ranquear empresas com base em apenas dois fatores principais: Retorno sobre o Capital (indicando a qualidade do negócio) e Earnings Yield (indicando se a ação está barata). Ao comprar as melhores empresas que cruzam essas duas métricas, o investidor adquire boas empresas a preços de pechincha. O segredo, porém, é a disciplina comportamental para não abandonar a fórmula quando ela subperforma em curto prazo.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Quais são as duas métricas da Fórmula Mágica?",
+      "answer": "Retorno sobre o Capital (ROIC) para qualidade, e Earnings Yield (Rendimento do Lucro) para preço."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Fórmula Mágica",
+      "author": {
+        "@type": "Person",
+        "name": "Joel Greenblatt"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.magicformulainvesting.com/",
+      "attribution": "Joel Greenblatt"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Planilha ou ranking combinando duas métricas"
+  ]
+}

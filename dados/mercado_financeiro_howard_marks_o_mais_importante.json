@@ -1,0 +1,42 @@
+{
+  "title": "Howard Marks e o Pensamento de Segundo Nível",
+  "meta_description": "Compreenda os ciclos de mercado e o controle de risco através dos ensinamentos de Howard Marks da Oaktree Capital.",
+  "key_takeaways": [
+    "O mercado é cíclico; nada vai subir para sempre e nada vai cair a zero.",
+    "O 'Pensamento de Segundo Nível' é necessário para superar o mercado.",
+    "O maior risco não é a volatilidade, mas a perda permanente de capital."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Mais Importante para o Investidor"
+    }
+  ],
+  "body": "Howard Marks argumenta que investir com sucesso requer ir além do óbvio. Ele chama isso de 'pensamento de segundo nível' — um raciocínio profundo que considera o que o mercado já precificou e o que ele pode estar ignorando. Marks é famoso por seu entendimento apurado do risco e dos ciclos econômicos. Para ele, o risco é subjetivo, oculto e não quantificável a priori; a percepção generalizada de que não há risco é o momento mais perigoso no mercado.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é pensamento de segundo nível?",
+      "answer": "É ir além das conclusões imediatas, pensando em probabilidades, no consenso de mercado e como a realidade difere da expectativa."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Mais Importante para o Investidor",
+      "author": {
+        "@type": "Person",
+        "name": "Howard Marks"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.oaktreecapital.com/insights/memos",
+      "attribution": "Howard Marks"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico de onda demonstrando os ciclos do mercado de crédito"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "attempt_id": "B-smoke-success-001", "run_id": "cord-pilot-smoke-20260812", "timestamp_utc": "2026-08-12T15:13:16Z", "timestamp_source": "payload_file_mtime",
+  "payload": "payload.json", "payload_sha256": "eb35ed279b40b18e57e293808d5b685b76c3bfde000f8c70705c672a46561f7a", "exit_code": 0,
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2", "sample_sha256": "53a1dc5563fbd0db8e09d2a9bb75473b3a16fa9b4d5a15cc32e7a1f6b06ffad5",
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2", "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "normalizer_sha256": "see_manifest_materializer_hash", "config": {"base_snapshot": "24b9da6f9f8fddac102e2240fa0d073f98c65b75", "adapter": null, "do_sample": false, "max_new_tokens": 512, "use_cache": true},
+  "status": "success", "error": null
+}
+

@@ -1,0 +1,37 @@
+{
+  "title": "Thinking, Fast and Slow",
+  "meta_description": "Síntese da obra de Daniel Kahneman sobre os sistemas de pensamento rápido e devagar.",
+  "key_takeaways": [
+    "Existem dois sistemas de pensamento.",
+    "O Sistema 1 é rápido e emocional.",
+    "O Sistema 2 é devagar e lógico."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os Dois Sistemas"
+    }
+  ],
+  "body": "# Thinking, Fast and Slow\n\nNesta obra, Kahneman explica que a mente possui dois sistemas distintos operando em paralelo...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Thinking, Fast and Slow",
+      "author": {
+        "@type": "Person",
+        "name": "Daniel Kahneman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilustração do cérebro dividida em duas partes"
+  ]
+}

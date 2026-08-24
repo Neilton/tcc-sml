@@ -1,0 +1,32 @@
+{
+  "api_key_recorded": false,
+  "arm": "L",
+  "completed_at_utc": "2026-08-22T15:52:45.968068+00:00",
+  "external_egress": true,
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "max_tokens": 512,
+  "model": "openai/gpt-5-nano",
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+  "result_sha256": "00c8087b245bda9a5b749d9566b86a5afd7dc4d76f6dee6aa2fe92e53e01d887",
+  "run_id": "2026-08-22-openrouter-gpt5nano-smoke-n5",
+  "sample": {
+    "document_ids": [
+      "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "cord-v1:validation:87:c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+      "cord-v1:validation:84:9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+      "cord-v1:validation:15:20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+      "cord-v1:validation:49:b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5"
+    ],
+    "flow": "imagem→Qwen3-VL multimodal",
+    "not_evidence_for": "OCR textual→SLM",
+    "pilot_status": "exploratory_preliminary",
+    "seed": 20260816,
+    "selection_algorithm": "sha256(str(seed)+document_id), ascending",
+    "size": 5,
+    "split": "validation"
+  },
+  "sample_sha256": "53a1dc5563fbd0db8e09d2a9bb75473b3a16fa9b4d5a15cc32e7a1f6b06ffad5",
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-22T15:52:13.081798+00:00",
+  "status": "complete"
+}

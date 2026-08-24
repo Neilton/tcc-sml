@@ -1,0 +1,37 @@
+{
+  "title": "Nudge",
+  "meta_description": "Síntese da obra de Richard Thaler e Cass Sunstein sobre arquitetura de escolhas e economia comportamental.",
+  "key_takeaways": [
+    "Pequenos empurrões (nudges) podem alterar o comportamento.",
+    "A arquitetura de escolhas influencia decisões sem restringir a liberdade.",
+    "Paternalismo libertário é o conceito central."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Arquitetura de Escolhas"
+    }
+  ],
+  "body": "# Nudge\n\nThaler e Sunstein exploram como influenciar o comportamento das pessoas para melhorar a saúde, riqueza e felicidade...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Nudge",
+      "author": {
+        "@type": "Person",
+        "name": "Richard Thaler"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nudge_(book)",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Pessoa escolhendo frutas ao invés de doces"
+  ]
+}

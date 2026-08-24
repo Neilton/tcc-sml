@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Deep Work - Cal Newport",
+  "meta_description": "Como alcançar foco extremo em um mundo distraído, separando trabalho profundo de trabalho raso.",
+  "key_takeaways": [
+    "Conceito central de Cal Newport.",
+    "Como alcançar foco extremo em um mundo distraído, separando trabalho profundo de trabalho raso.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Deep Work"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Cal Newport**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('Como alcançar foco extremo em um mundo distraído, separando trabalho profundo de trabalho raso.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Deep Work",
+      "author": {
+        "@type": "Person",
+        "name": "Cal Newport"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/DeepWork",
+      "attribution": "Cal Newport"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

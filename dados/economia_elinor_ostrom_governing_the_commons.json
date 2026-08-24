@@ -1,0 +1,37 @@
+{
+  "title": "Governing the Commons",
+  "meta_description": "Síntese da pesquisa de Elinor Ostrom sobre a gestão sustentável de recursos comuns sem necessidade de privatização ou controle estatal.",
+  "key_takeaways": [
+    "A 'tragédia dos comuns' não é inevitável.",
+    "Comunidades locais frequentemente desenvolvem regras e instituições eficientes para gerir recursos compartilhados.",
+    "Existem princípios de design claros para instituições comunitárias bem-sucedidas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Além do Estado e do Mercado"
+    }
+  ],
+  "body": "# Governing the Commons\n\nOstrom desafia a sabedoria convencional mostrando que as comunidades podem organizar governanças locais robustas para preservar recursos comuns...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Governing the Commons",
+      "author": {
+        "@type": "Person",
+        "name": "Elinor Ostrom"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Governing_the_Commons",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Pessoas em volta de uma mesa, comemorando e trabalhando juntas"
+  ]
+}

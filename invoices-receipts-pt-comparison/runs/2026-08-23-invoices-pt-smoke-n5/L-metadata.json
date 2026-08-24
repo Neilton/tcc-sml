@@ -1,0 +1,23 @@
+{
+  "api_key_recorded": false,
+  "arm": "L",
+  "completed_at_utc": "2026-08-23T14:43:42.503391+00:00",
+  "generation": {
+    "do_sample": false,
+    "repair_attempts": 0
+  },
+  "manifest_sha256": "1fdef64efa4c6bbf5c15a34df57371921010827d3e91466957cb3223f8fd6174",
+  "max_tokens": 512,
+  "model": "google/gemini-3.7-flash",
+  "n_documents": 5,
+  "prompt_sha256": "90d8e2042322f712ef50cc476061c60e8564fd9221aeb4dc039d524cf3ee8641",
+  "result_sha256": "78a095bd8170fd9380b7c612557731ea20a1a354cd90957c4263c34550b0aeb3",
+  "runtime": {
+    "external_egress": true,
+    "provider": "OpenRouter"
+  },
+  "schema_sha256": "5d55d3c8da80c281cd21f0e1f7c9ef07d454233f73ab12eea580aad846a90c74",
+  "selection_sha256": "6f4e5419c6e1883598c536fbdfbe4a42b8cbc845a7fa72ba79673b117af5b919",
+  "started_at_utc": "2026-08-23T14:43:16.835223+00:00",
+  "status": "complete"
+}

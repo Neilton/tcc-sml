@@ -1,0 +1,42 @@
+{
+  "title": "Domain-Oriented Microservice Architecture (DOMA)",
+  "meta_description": "Como a Uber evoluiu de microsserviços caóticos para a Arquitetura Orientada a Domínio (DOMA), agrupando serviços relacionados em gateways de domínio.",
+  "key_takeaways": [
+    "Microsserviços em excesso sem limites claros geram complexidade operacional extrema.",
+    "DOMA introduz o conceito de 'Domínios' e 'Camadas' para impor restrições de comunicação.",
+    "Gateways são usados como uma interface única para cada domínio.",
+    "Extensões (Extensions) permitem que outras equipes adicionem lógica a um domínio sem modificar seu núcleo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Evolução para DOMA na Uber"
+    },
+    {
+      "level": 2,
+      "text": "Trade-offs da Padronização"
+    }
+  ],
+  "body": "## Evolução para DOMA na Uber\n\nA Uber passou de um monólito para milhares de microsserviços. O resultado foi um 'Grafo de chamadas' incontrolável. Para resolver isso, eles introduziram a Domain-Oriented Microservice Architecture (DOMA). Essa arquitetura agrupa serviços lógicos em Domínios e proíbe que serviços de um domínio inferior chamem serviços de domínios superiores, impondo um fluxo direcional e reduzindo dependências cíclicas.\n\n## Trade-offs da Padronização\n\nAdotar DOMA significa adicionar latência de rede extra (devido ao roteamento via Gateways de Domínio) e maior overhead inicial de design. No entanto, o ganho em observabilidade e a redução do raio de explosão (blast radius) durante falhas compensam amplamente esses custos em escala planetária.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "DOMA na Uber",
+      "author": {
+        "@type": "Person",
+        "name": "Uber Engineering"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://eng.uber.com/microservice-architecture/",
+      "attribution": "Uber Engineering"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Grafo de microsserviços da Uber antes e depois do DOMA"
+  ]
+}

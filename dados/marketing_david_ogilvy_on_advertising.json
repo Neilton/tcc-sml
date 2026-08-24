@@ -1,0 +1,51 @@
+{
+  "title": "Ogilvy on Advertising",
+  "meta_description": "Timeless advertising wisdom and copywriting secrets from the father of advertising, David Ogilvy.",
+  "key_takeaways": [
+    "If it doesn't sell, it isn't creative.",
+    "The headline is the most important element of any ad (80% of the value).",
+    "Treat the consumer with respect; the consumer isn't a moron, she is your wife."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Purpose of Advertising"
+    },
+    {
+      "level": 2,
+      "text": "The Power of the Headline"
+    },
+    {
+      "level": 2,
+      "text": "Research and Testing"
+    }
+  ],
+  "body": "In *Ogilvy on Advertising*, David Ogilvy shares the principles that built his advertising empire. He was a fierce advocate for research and direct response metrics. For Ogilvy, advertising is not an art form; it is a medium of information designed to sell. He stressed the paramount importance of the headline, famously stating that when you have written your headline, you have spent eighty cents out of your dollar. His approach relies heavily on providing factual, compelling information rather than abstract creativity.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What was David Ogilvy's main philosophy?",
+      "answer": "Advertising must sell, and to do so, it must be based on research, strong headlines, and respect for the consumer's intelligence."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Ogilvy on Advertising",
+      "author": {
+        "@type": "Person",
+        "name": "David Ogilvy"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ogilvy.com/",
+      "attribution": "Ogilvy Agency"
+    }
+  ],
+  "image_alt_suggestions": [
+    "David Ogilvy working at his desk",
+    "Classic Ogilvy Rolls-Royce advertisement"
+  ]
+}

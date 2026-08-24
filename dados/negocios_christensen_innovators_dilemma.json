@@ -1,0 +1,41 @@
+{
+  "title": "O Dilema da Inovação",
+  "meta_description": "Explicação do conceito de inovação disruptiva de Clayton Christensen e por que empresas líderes falham ao enfrentar novas tecnologias.",
+  "key_takeaways": [
+    "Inovações sustentadoras melhoram produtos existentes para clientes exigentes.",
+    "Inovações disruptivas criam novos mercados com produtos mais simples e baratos, eventualmente superando as tecnologias estabelecidas.",
+    "A boa gestão (ouvir os clientes atuais) é paradoxalmente a razão pela qual líderes de mercado perdem a próxima onda de inovação."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Inovação Sustentadora vs. Disruptiva"
+    },
+    {
+      "level": 1,
+      "text": "O Dilema dos Gestores"
+    }
+  ],
+  "body": "Christensen introduz a teoria da Inovação Disruptiva, mostrando que as mesmas práticas que levam ao sucesso corporativo podem se tornar a causa do fracasso diante de mudanças tecnológicas.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Dilema da Inovação",
+      "author": {
+        "@type": "Person",
+        "name": "Clayton Christensen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/christensen",
+      "attribution": "Clayton Christensen Institute"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico de inovação disruptiva superando tecnologia atual"
+  ]
+}

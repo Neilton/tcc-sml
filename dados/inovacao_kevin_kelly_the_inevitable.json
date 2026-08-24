@@ -1,0 +1,51 @@
+{
+  "title": "O Inevitável: Entendendo as 12 Forças Tecnológicas que Formarão o Nosso Futuro",
+  "meta_description": "Kevin Kelly explora doze tendências tecnológicas profundas que ditarão a inovação nas próximas décadas, mudando a forma como trabalhamos e vivemos.",
+  "key_takeaways": [
+    "Forças como o compartilhamento, filtragem e cognificação (IA) são inevitáveis e moldarão a sociedade.",
+    "A transição de produtos para serviços continua a acelerar.",
+    "A inteligência artificial será uma utilidade acessível a todos, como a eletricidade."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "As 12 Forças do Futuro"
+    },
+    {
+      "level": 2,
+      "text": "Cognificando o Mundo"
+    },
+    {
+      "level": 2,
+      "text": "O Acesso Sobre a Posse"
+    }
+  ],
+  "body": "## As 12 Forças do Futuro\n\nKevin Kelly, cofundador da revista Wired, argumenta que o futuro será impulsionado por 12 forças inevitáveis, independentes de quais produtos específicos triunfarão.\n\n## Cognificando o Mundo\n\nA aplicação de Inteligência Artificial a objetos inanimados e processos cotidianos (cognificação) será uma das maiores revoluções da história humana.\n\n## O Acesso Sobre a Posse\n\nEstamos migrando para um mundo onde o acesso a bens e serviços (streaming, aluguel, assinaturas) é mais valorizado do que a posse física dos mesmos.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é cognificação?",
+      "answer": "Cognificação é o processo de adicionar inteligência artificial e conectividade a objetos e sistemas que antes eram 'burros'."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Inevitável: Entendendo as 12 Forças Tecnológicas",
+      "author": {
+        "@type": "Person",
+        "name": "Kevin Kelly"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/the-inevitable",
+      "attribution": "Viking Press"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilustração de forças tecnológicas convergindo",
+    "Interface de usuário do futuro"
+  ]
+}

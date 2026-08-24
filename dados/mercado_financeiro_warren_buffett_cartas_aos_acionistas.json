@@ -1,0 +1,42 @@
+{
+  "title": "Warren Buffett e as Cartas aos Acionistas da Berkshire Hathaway",
+  "meta_description": "As lições atemporais de Warren Buffett sobre alocação de capital, fossos econômicos e pensamento de longo prazo.",
+  "key_takeaways": [
+    "Compre negócios excelentes a preços justos, e não negócios justos a preços excelentes.",
+    "Fossos econômicos (vantagens competitivas duráveis) são essenciais para o sucesso a longo prazo.",
+    "A gestão deve ser honesta e focada em alocação eficiente de capital."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Filosofia da Berkshire Hathaway"
+    }
+  ],
+  "body": "Nas cartas anuais da Berkshire Hathaway, Warren Buffett destila sua sabedoria sobre negócios e investimentos. Ele foca na aquisição de empresas com fortes fossos econômicos — vantagens competitivas que as protegem da concorrência. Buffett prefere a inatividade ao hiperativismo, mantendo ações para sempre, desde que a vantagem competitiva da empresa permaneça intacta. Outro pilar fundamental é a confiança em gestores competentes e íntegros, permitindo que operem os negócios de forma descentralizada.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é um fosso econômico?",
+      "answer": "É a vantagem competitiva de longo prazo que permite a uma empresa gerar retornos acima da média e se proteger da concorrência."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Lições de Warren Buffett",
+      "author": {
+        "@type": "Person",
+        "name": "Warren Buffett"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.berkshirehathaway.com/letters/letters.html",
+      "attribution": "Warren Buffett"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Castelo com um fosso de água representando vantagem competitiva"
+  ]
+}

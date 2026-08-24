@@ -1,0 +1,42 @@
+{
+  "title": "Como Mudar Sua Mente: A Renascença Psicodélica",
+  "meta_description": "Michael Pollan explora a ciência por trás das substâncias psicodélicas e como elas estão revolucionando o tratamento de problemas mentais e do vício.",
+  "key_takeaways": [
+    "Psicodélicos (como psilocibina e LSD) suprimem temporariamente a Default Mode Network (Rede de Modo Padrão), diminuindo o ego.",
+    "Essas substâncias oferecem o equivalente a anos de psicoterapia em poucas sessões quando guiadas clinicamente.",
+    "São eficazes no tratamento de depressão resistente, ansiedade existencial e vícios complexos (como o tabagismo)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Rede de Modo Padrão (DMN)"
+    },
+    {
+      "level": 2,
+      "text": "A Experiência Mística e a Cura"
+    }
+  ],
+  "body": "# A Rede de Modo Padrão (DMN)\n\nO cérebro tem uma rede responsável pela ruminação, passado e futuro, que constitui o nosso 'ego'. Pollan explica que cérebros deprimidos têm uma DMN hiperativa.\n\n## A Experiência Mística e a Cura\nOs psicodélicos diminuem o fluxo sanguíneo para a DMN, permitindo que novas conexões neurais se formem (neuroplasticidade). Os pacientes frequentemente relatam uma profunda experiência de conectividade com o mundo, o que reprograma padrões de pensamento tóxicos e fixos.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Como Mudar Sua Mente",
+      "author": {
+        "@type": "Person",
+        "name": "Michael Pollan"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://michaelpollan.com/",
+      "attribution": "Michael Pollan, How to Change Your Mind"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Varredura cerebral sob Psilocibina vs Placebo",
+    "Esquema da Rede de Modo Padrão"
+  ]
+}

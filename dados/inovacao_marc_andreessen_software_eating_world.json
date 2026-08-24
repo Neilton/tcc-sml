@@ -1,0 +1,51 @@
+{
+  "title": "Por que o Software Está Engolindo o Mundo",
+  "meta_description": "No seu famoso ensaio, Marc Andreessen argumenta que todas as indústrias tradicionais serão inevitavelmente transformadas e dominadas por empresas de software.",
+  "key_takeaways": [
+    "O custo de criar e entregar software caiu drasticamente com a internet e a nuvem.",
+    "Empresas líderes em indústrias outrora físicas (livros, filmes, recrutamento, telefonia) agora são empresas de software.",
+    "Toda empresa hoje precisa se ver como uma empresa de software para sobreviver."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Ascensão Silenciosa do Software"
+    },
+    {
+      "level": 2,
+      "text": "O Caso das Indústrias Tradicionais"
+    },
+    {
+      "level": 2,
+      "text": "A Transformação Futura"
+    }
+  ],
+  "body": "## A Ascensão Silenciosa do Software\n\nEm 2011, Andreessen publicou seu ensaio seminal explicando que estamos no meio de uma dramática mudança tecnológica e econômica em que empresas de software estão tomando vastas fatias da economia.\n\n## O Caso das Indústrias Tradicionais\n\nBorders (livrarias físicas) foi dominada pela Amazon. Blockbuster foi derrotada pela Netflix (ambas essencialmente empresas de software na forma como operam). O fenômeno repete-se em telecomunicações (Skype), agricultura, defesa e saúde.\n\n## A Transformação Futura\n\nNos próximos anos, as batalhas entre empresas legadas de um lado, e empresas baseadas em software do outro, se intensificarão. O resultado favorecerá quase sempre os nativos digitais que codificam sua vantagem competitiva.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'o software está engolindo o mundo'?",
+      "answer": "Significa que todas as indústrias e setores estão migrando para plataformas online, e a principal força de criação de valor e diferenciação passa a ser o software."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Por que o Software Está Engolindo o Mundo",
+      "author": {
+        "@type": "Person",
+        "name": "Marc Andreessen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/software-eating-world",
+      "attribution": "The Wall Street Journal"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico de empresas tradicionais vs digitais",
+    "Código engolindo objetos físicos (ilustração abstrata)"
+  ]
+}

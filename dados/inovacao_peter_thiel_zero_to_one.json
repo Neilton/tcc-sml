@@ -1,0 +1,51 @@
+{
+  "title": "De Zero a Um: Como Inventar o Futuro",
+  "meta_description": "Peter Thiel compartilha insights sobre como startups podem criar o futuro construindo monopólios através da inovação vertical e tecnológica.",
+  "key_takeaways": [
+    "A verdadeira inovação vai de 0 a 1 (criar algo inteiramente novo), não de 1 a n (copiar algo que já funciona).",
+    "Monopólios baseados em inovação são bons para a sociedade porque impulsionam o progresso.",
+    "A tecnologia é o principal motor do progresso de 'Zero a Um'."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Criando o Novo"
+    },
+    {
+      "level": 2,
+      "text": "A Mentira da Competição Perfeita"
+    },
+    {
+      "level": 2,
+      "text": "A Importância da Tecnologia Proprietária"
+    }
+  ],
+  "body": "## Criando o Novo\n\nPara Thiel, a inovação genuína significa fazer algo que ninguém mais fez. É o salto de zero a um, em oposição à globalização, que apenas replica o que já existe (um para n).\n\n## A Mentira da Competição Perfeita\n\nA competição destrói lucros. Empresas verdadeiramente inovadoras buscam criar monopólios temporários resolvendo um problema único de maneira excepcional, dominando um nicho específico antes de expandir.\n\n## A Importância da Tecnologia Proprietária\n\nPara criar um monopólio, uma empresa deve ter uma tecnologia proprietária que seja pelo menos 10 vezes melhor que o substituto mais próximo, garantindo uma vantagem competitiva quase insuperável.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'Zero a Um'?",
+      "answer": "Significa criar algo inteiramente novo, uma inovação vertical, em vez de apenas fazer melhorias incrementais ou copiar modelos existentes."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "De Zero a Um: Como Inventar o Futuro",
+      "author": {
+        "@type": "Person",
+        "name": "Peter Thiel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/zero-to-one",
+      "attribution": "Crown Business"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico mostrando inovação horizontal vs vertical",
+    "Ilustração de uma startup monopolizando um nicho"
+  ]
+}

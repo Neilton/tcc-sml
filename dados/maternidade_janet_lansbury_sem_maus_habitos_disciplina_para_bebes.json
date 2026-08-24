@@ -1,0 +1,51 @@
+{
+  "title": "Sem Maus Hábitos: Disciplina para Bebês",
+  "meta_description": "Como Janet Lansbury aplica a abordagem RIE para lidar com birras e limites em crianças pequenas, mantendo o respeito e a clareza.",
+  "key_takeaways": [
+    "A disciplina não é punição, mas sim orientação amorosa de pais que agem como 'líderes confiantes'.",
+    "As emoções intensas e birras das crianças devem ser aceitas e acolhidas, mas o comportamento agressivo deve ser gentilmente bloqueado.",
+    "A importância de usar uma voz normal e falar na primeira pessoa ao invés de usar vozes infantilizadas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Liderança Confiante"
+    },
+    {
+      "level": 2,
+      "text": "Bloqueando o Comportamento, Aceitando a Emoção"
+    },
+    {
+      "level": 2,
+      "text": "A Comunicação Clara e Respeitosa"
+    }
+  ],
+  "body": "# Sem Maus Hábitos\n\nJanet Lansbury, educadora RIE, desmistifica a ideia de que bebês e crianças pequenas são manipuladores. Ela ensina os cuidadores a estabelecerem limites firmes sem perder a compostura. Ao invés de reagir emocionalmente a uma birra, o adulto deve atuar como um líder calmo, bloqueando fisicamente comportamentos inseguros enquanto verbaliza empatia pelo sentimento da criança.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que fazer quando a criança bate?",
+      "answer": "Segure a mão da criança gentilmente e diga: 'Eu não vou deixar você bater em mim. Estou vendo que você está muito irritado.' Bloqueie a ação, mas permita a emoção."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Sem Maus Hábitos: Disciplina para Bebês",
+      "author": {
+        "@type": "Person",
+        "name": "Janet Lansbury"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.janetlansbury.com/",
+      "attribution": "Janet Lansbury - Elevating Child Care"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mãe segurando suavemente a mão da criança para evitar que ela bata, com expressão calma",
+    "Pais mantendo a calma enquanto a criança chora"
+  ]
+}

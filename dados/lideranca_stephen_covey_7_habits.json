@@ -1,0 +1,46 @@
+{
+  "title": "Os 7 Hábitos das Pessoas Altamente Eficazes",
+  "meta_description": "Stephen Covey apresenta uma abordagem centrada em princípios para resolver problemas pessoais e profissionais através de 7 hábitos fundamentais.",
+  "key_takeaways": [
+    "Seja proativo: assuma a responsabilidade por sua vida.",
+    "Comece com o fim em mente: defina seus valores e objetivos.",
+    "Procure primeiro compreender, depois ser compreendido: a base da comunicação eficaz."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Passagem da Dependência para a Interdependência"
+    },
+    {
+      "level": 2,
+      "text": "Os Três Hábitos da Vitória Pública"
+    }
+  ],
+  "body": "Covey ensina que o caráter é a base do sucesso duradouro. Os 7 hábitos formam um contínuo de maturidade, levando a pessoa da dependência para a independência e, finalmente, para a interdependência — o estágio mais alto da colaboração em equipe.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'Afiar a Serra'?",
+      "answer": "É o 7º hábito, focado na renovação contínua nas quatro dimensões da natureza humana: física, espiritual, mental e social/emocional."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Os 7 Hábitos",
+      "author": {
+        "@type": "Person",
+        "name": "Stephen Covey"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.franklincovey.com/",
+      "attribution": "FranklinCovey"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A árvore dos 7 hábitos, mostrando raízes e frutos"
+  ]
+}

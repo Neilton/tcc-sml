@@ -1,0 +1,20 @@
+{
+  "H_vs_L": {
+    "both_correct": 53,
+    "both_incorrect": 47,
+    "first_only_correct": 0,
+    "second_only_correct": 0
+  },
+  "H_vs_S": {
+    "both_correct": 28,
+    "both_incorrect": 43,
+    "first_only_correct": 25,
+    "second_only_correct": 4
+  },
+  "S_vs_L": {
+    "both_correct": 28,
+    "both_incorrect": 43,
+    "first_only_correct": 4,
+    "second_only_correct": 25
+  }
+}

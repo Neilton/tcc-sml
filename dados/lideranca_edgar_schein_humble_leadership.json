@@ -1,0 +1,46 @@
+{
+  "title": "Humble Leadership (Liderança Humilde)",
+  "meta_description": "Edgar Schein propõe um novo modelo de liderança baseado em relacionamentos pessoais, abertura e confiança, chamado Liderança de Nível 2.",
+  "key_takeaways": [
+    "Os modelos tradicionais de liderança heroica estão obsoletos no mundo complexo de hoje.",
+    "Liderança de Nível 2 envolve tratar os membros da equipe como pessoas, construindo confiança mútua.",
+    "A humildade aqui é a humildade de 'aqui-e-agora', onde o líder admite que precisa dos outros para ter sucesso."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Liderança Humilde de Nível 2"
+    },
+    {
+      "level": 2,
+      "text": "Construindo Relações e Confiança"
+    }
+  ],
+  "body": "Schein argumenta que a dinâmica das organizações modernas requer interdependência. O líder não tem mais todas as respostas. A Liderança Humilde foca em construir relações interpessoais genuínas, onde a franqueza e a segurança psicológica permitem a resolução de problemas complexos.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual a diferença entre a Liderança Nível 1 e Nível 2 para Schein?",
+      "answer": "O Nível 1 é puramente transacional e impessoal (foco no papel). O Nível 2 baseia-se na personalização, onde os indivíduos se veem como pessoas inteiras."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Humble Leadership",
+      "author": {
+        "@type": "Person",
+        "name": "Edgar Schein"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.scheininstitute.com/",
+      "attribution": "Schein Institute"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Líder sentando-se ao lado da equipe, indicando hierarquia horizontal"
+  ]
+}

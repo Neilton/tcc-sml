@@ -1,0 +1,37 @@
+{
+  "title": "Capitalism and Freedom",
+  "meta_description": "Síntese da obra de Milton Friedman sobre a relação entre capitalismo de livre mercado e liberdade política.",
+  "key_takeaways": [
+    "A liberdade econômica é essencial para a liberdade política.",
+    "O papel do governo deve ser limitado e descentralizado.",
+    "Mercados livres promovem a eficiência e a prosperidade geral."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Liberdade Econômica e Política"
+    }
+  ],
+  "body": "# Capitalism and Freedom\n\nFriedman argumenta que o mercado livre é uma condição necessária para a liberdade política...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Capitalism and Freedom",
+      "author": {
+        "@type": "Person",
+        "name": "Milton Friedman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Capitalism_and_Freedom",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Balança representando liberdade política e econômica"
+  ]
+}

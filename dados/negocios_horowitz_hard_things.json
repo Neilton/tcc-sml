@@ -1,0 +1,41 @@
+{
+  "title": "O Lado Difícil das Situações Difíceis",
+  "meta_description": "Conselhos pragmáticos de Ben Horowitz sobre como construir e gerenciar uma startup em momentos de crise e decisões difíceis.",
+  "key_takeaways": [
+    "Não existe uma fórmula perfeita para o sucesso; liderança envolve lidar com o caos e tomar decisões sem boas opções.",
+    "O CEO de tempo de paz e o CEO de tempo de guerra exigem estilos de gestão completamente diferentes.",
+    "Cuidar das pessoas, dos produtos e dos lucros — exatamente nessa ordem."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Luta (The Struggle)"
+    },
+    {
+      "level": 1,
+      "text": "CEO em Tempo de Paz vs. Guerra"
+    }
+  ],
+  "body": "Ben Horowitz oferece uma visão brutalmente honesta sobre o empreendedorismo, abordando tópicos que os livros de gestão tradicionais evitam, como demitir amigos, gerenciar crises e manter o controle mental quando tudo dá errado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Lado Difícil das Situações Difíceis",
+      "author": {
+        "@type": "Person",
+        "name": "Ben Horowitz"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/horowitz",
+      "attribution": "Andreessen Horowitz"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilustração de um CEO gerenciando crises"
+  ]
+}

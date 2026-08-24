@@ -1,0 +1,9 @@
+accelerate>=1.10
+huggingface-hub>=0.36
+jsonschema>=4.25
+pillow>=11.3
+pyarrow>=21.0
+pytest>=9.0
+torch>=2.10
+transformers>=5.10
+

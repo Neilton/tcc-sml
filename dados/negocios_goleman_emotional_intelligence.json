@@ -1,0 +1,41 @@
+{
+  "title": "Inteligência Emocional",
+  "meta_description": "Como a Inteligência Emocional (QE), de acordo com Daniel Goleman, é mais importante que o QI para o sucesso na liderança e nos negócios.",
+  "key_takeaways": [
+    "O autoconhecimento e a autogestão são pilares da inteligência emocional.",
+    "Empatia e habilidades sociais determinam a eficácia da liderança em ambientes corporativos.",
+    "Líderes com alto QE criam um ambiente de trabalho mais produtivo e resiliente."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os 5 Componentes da Inteligência Emocional"
+    },
+    {
+      "level": 1,
+      "text": "O Impacto na Liderança"
+    }
+  ],
+  "body": "Daniel Goleman popularizou o conceito de Inteligência Emocional (QE), demonstrando que o domínio das emoções e a empatia são preditores de sucesso profissional e eficácia de liderança superiores às habilidades cognitivas puras.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Inteligência Emocional",
+      "author": {
+        "@type": "Person",
+        "name": "Daniel Goleman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/goleman",
+      "attribution": "Daniel Goleman Institute"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Os pilares da Inteligência Emocional"
+  ]
+}

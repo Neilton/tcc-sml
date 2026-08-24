@@ -1,0 +1,43 @@
+{
+  "title": "What we've learned building cloud agents",
+  "meta_description": "Insights from Cursor on the evolution of cloud agents, discussing the architectural tradeoffs of dedicated VMs, environment setup, and orchestration.",
+  "key_takeaways": [
+    "Cloud agents running on dedicated VMs provide better isolation and independent network access.",
+    "There is a tradeoff between the overhead of environment setup and the reliability/performance of the agent.",
+    "A high-quality development environment is crucial for maximizing agent capabilities, requiring robust orchestration."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Architecture of Cloud Agents"
+    },
+    {
+      "level": 2,
+      "text": "Dedicated VMs vs. Shared Environments"
+    },
+    {
+      "level": 2,
+      "text": "Environment Setup Overhead"
+    }
+  ],
+  "body": "# The Architecture of Cloud Agents\n\nThe evolution of cloud agents has necessitated a shift in how execution environments are architected. Cursor's experience highlights the move towards more robust, isolated infrastructures.\n\n## Dedicated VMs vs. Shared Environments\n\nThe primary architectural tradeoff discussed is the shift to dedicated virtual machines (VMs) for running cloud agents. While shared environments or lightweight containers might offer faster startup times and lower resource consumption, dedicated VMs provide necessary isolation and independent network access. This tradeoff prioritizes reliability and security over absolute speed and density.\n\n## Environment Setup Overhead\n\nAnother key architectural consideration is the setup of the development environment. A high-quality environment is essential for agent performance. However, there is a distinct tradeoff between the comprehensiveness of the environment setup and the latency of initialization. Architecting an orchestration layer that can rapidly provision these environments without sacrificing quality is a significant engineering challenge.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "What we've learned building cloud agents",
+      "author": {
+        "@type": "Person",
+        "name": "Cursor Blog"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cursor.com/blog/building-cloud-agents",
+      "attribution": "Cursor Blog"
+    }
+  ],
+  "image_alt_suggestions": []
+}

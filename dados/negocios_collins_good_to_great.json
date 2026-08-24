@@ -1,0 +1,42 @@
+{
+  "title": "Feitas para Durar / Empresas Feitas para Vencer (Good to Great)",
+  "meta_description": "Como empresas boas se tornam excelentes, baseado nos conceitos de Jim Collins como a Liderança Nível 5 e o Conceito do Porco-Espinho.",
+  "key_takeaways": [
+    "Liderança Nível 5: mistura de humildade pessoal com intensa vontade profissional.",
+    "Primeiro Quem, Depois o Quê: colocar as pessoas certas nos lugares certos antes de definir a visão.",
+    "O Conceito do Porco-Espinho: focar no que você pode ser o melhor do mundo, o que move o seu motor econômico e pelo que você é apaixonado."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Liderança Nível 5"
+    },
+    {
+      "level": 1,
+      "text": "O Conceito do Porco-Espinho"
+    }
+  ],
+  "body": "Jim Collins analisa o que diferencia empresas que dão o salto de boas para excelentes das que não conseguem, identificando características comuns na cultura e na liderança.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Feitas para Vencer",
+      "author": {
+        "@type": "Person",
+        "name": "Jim Collins"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/collins",
+      "attribution": "Jim Collins Site"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico de crescimento de empresas",
+    "Os três círculos do Porco-Espinho"
+  ]
+}

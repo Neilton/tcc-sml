@@ -1,0 +1,41 @@
+{
+  "title": "Os 7 Hábitos das Pessoas Altamente Eficazes",
+  "meta_description": "Princípios atemporais de Stephen Covey para liderança pessoal e eficácia interpessoal no mundo dos negócios e na vida.",
+  "key_takeaways": [
+    "A mudança verdadeira ocorre de dentro para fora (mudança de paradigma).",
+    "A eficácia é o equilíbrio entre a produção de resultados (P) e a capacidade de produção (CP).",
+    "A transição da dependência para a interdependência exige domínio pessoal e cooperação mútua (Ganha-Ganha)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Vitória Particular (Independência)"
+    },
+    {
+      "level": 1,
+      "text": "Vitória Pública (Interdependência)"
+    }
+  ],
+  "body": "Stephen Covey apresenta uma abordagem baseada em princípios para a resolução de problemas pessoais e profissionais, focando na integridade, justiça e dignidade humana como fundamentos da eficácia sustentável.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Os 7 Hábitos das Pessoas Altamente Eficazes",
+      "author": {
+        "@type": "Person",
+        "name": "Stephen Covey"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/covey",
+      "attribution": "FranklinCovey"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A Árvore dos 7 Hábitos"
+  ]
+}

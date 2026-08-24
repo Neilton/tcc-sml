@@ -1,0 +1,51 @@
+{
+  "title": "SPIN Selling",
+  "meta_description": "Neil Rackham's groundbreaking research-based approach to B2B sales using the SPIN framework.",
+  "key_takeaways": [
+    "Traditional closing techniques do not work in large, complex B2B sales.",
+    "Use the SPIN framework: Situation, Problem, Implication, Need-payoff.",
+    "Focus on developing explicit needs rather than just uncovering implied needs."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Failure of Traditional Closing"
+    },
+    {
+      "level": 2,
+      "text": "The SPIN Framework Explained"
+    },
+    {
+      "level": 2,
+      "text": "Implied vs. Explicit Needs"
+    }
+  ],
+  "body": "Based on a massive 12-year research project, Neil Rackham's *SPIN Selling* upended the sales industry. He discovered that aggressive closing techniques, which work in small retail sales, actively harm large B2B sales. Instead, successful reps use the SPIN sequence. They ask Situation questions to understand the context, Problem questions to uncover difficulties, Implication questions to make the problem feel urgent and costly, and finally Need-payoff questions that get the buyer to explain the value of the solution.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What does SPIN stand for in sales?",
+      "answer": "Situation, Problem, Implication, and Need-payoff questions."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "SPIN Selling",
+      "author": {
+        "@type": "Person",
+        "name": "Neil Rackham"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/SPIN_Selling",
+      "attribution": "SPIN Selling Book"
+    }
+  ],
+  "image_alt_suggestions": [
+    "The SPIN selling question sequence",
+    "A B2B sales meeting"
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "arm": "C",
+  "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+  "flow": "imagem→Qwen3-VL multimodal",
+  "load_seconds": 6.456439115998364,
+  "memory": [
+    {
+      "monotonic_seconds": 18696.728449984,
+      "nvml_used_bytes": 3305111552,
+      "stage": "before_load",
+      "torch_allocated_bytes": 0,
+      "torch_max_allocated_bytes": 0,
+      "torch_max_reserved_bytes": 0,
+      "torch_reserved_bytes": 0
+    },
+    {
+      "monotonic_seconds": 18711.425925366,
+      "nvml_used_bytes": 8114929664,
+      "stage": "after_load",
+      "torch_allocated_bytes": 4469298688,
+      "torch_max_allocated_bytes": 4626585088,
+      "torch_max_reserved_bytes": 4628414464,
+      "torch_reserved_bytes": 4628414464
+    },
+    {
+      "monotonic_seconds": 18728.493660382,
+      "nvml_used_bytes": 8509194240,
+      "stage": "after_generation:cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "torch_allocated_bytes": 4482948096,
+      "torch_max_allocated_bytes": 4821680640,
+      "torch_max_reserved_bytes": 5020581888,
+      "torch_reserved_bytes": 5020581888
+    },
+    {
+      "monotonic_seconds": 18735.204542632,
+      "nvml_used_bytes": 8792309760,
+      "stage": "after_generation:cord-v1:validation:87:c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+      "torch_allocated_bytes": 4496922624,
+      "torch_max_allocated_bytes": 5006934528,
+      "torch_max_reserved_bytes": 5299503104,
+      "torch_reserved_bytes": 5299503104
+    },
+    {
+      "monotonic_seconds": 18751.822237277,
+      "nvml_used_bytes": 9151971328,
+      "stage": "after_generation:cord-v1:validation:84:9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+      "torch_allocated_bytes": 4518176256,
+      "torch_max_allocated_bytes": 5273278976,
+      "torch_max_reserved_bytes": 5651824640,
+      "torch_reserved_bytes": 5651824640
+    },
+    {
+      "monotonic_seconds": 18762.639885858,
+      "nvml_used_bytes": 9142534144,
+      "stage": "after_generation:cord-v1:validation:15:20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+      "torch_allocated_bytes": 4509960192,
+      "torch_max_allocated_bytes": 5273278976,
+      "torch_max_reserved_bytes": 5651824640,
+      "torch_reserved_bytes": 5651824640
+    },
+    {
+      "monotonic_seconds": 18773.346026224,
+      "nvml_used_bytes": 9142534144,
+      "stage": "after_generation:cord-v1:validation:49:b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+      "torch_allocated_bytes": 4509960192,
+      "torch_max_allocated_bytes": 5273278976,
+      "torch_max_reserved_bytes": 5651824640,
+      "torch_reserved_bytes": 5651824640
+    },
+    {
+      "monotonic_seconds": 18773.700762996,
+      "nvml_used_bytes": 8005877760,
+      "stage": "after_release",
+      "torch_allocated_bytes": 4509960192,
+      "torch_max_allocated_bytes": 5273278976,
+      "torch_max_reserved_bytes": 5651824640,
+      "torch_reserved_bytes": 4515168256
+    }
+  ],
+  "not_evidence_for": "OCR textual→SLM",
+  "pilot_status": "exploratory_preliminary",
+  "predictions": [
+    {
+      "arm": "C",
+      "device_audit": {
+        "buffer_devices": {
+          "cuda:0": 3
+        },
+        "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+        "hf_device_map": {},
+        "parameter_devices": {
+          "cuda:0": 1409
+        },
+        "passed": true,
+        "tensor_devices": {
+          "attention_mask": "cuda:0",
+          "image_grid_thw": "cuda:0",
+          "input_ids": "cuda:0",
+          "mm_token_type_ids": "cuda:0",
+          "pixel_values": "cuda:0"
+        }
+      },
+      "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "error": null,
+      "generation_seconds": 16.95170415800021,
+      "included_in_denominator": true,
+      "memory_during_generation": {
+        "monotonic_seconds": 18727.299987681,
+        "nvml_used_bytes": 8514437120,
+        "sample_count": 118,
+        "stage": "during_generation",
+        "torch_allocated_bytes": 4685313024,
+        "torch_max_allocated_bytes": 4821680640,
+        "torch_max_reserved_bytes": 5020581888,
+        "torch_reserved_bytes": 5020581888
+      },
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "26,000",
+            "description": "CHOCOLATE ECLAIR",
+            "quantity": "2"
+          }
+        ],
+        "total": "26,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "26,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "26,000"
+              },
+              "description": "CHOCOLATE ECLAIR",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "26,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "26,000"
+          },
+          "total_present": true
+        },
+        "image_sha256": "8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018"
+      },
+      "raw_output": "{\"total\": \"26,000\", \"items\": [{\"description\": \"CHOCOLATE ECLAIR\", \"quantity\": \"2\", \"amount\": \"26,000\"}]}",
+      "status": "success"
+    },
+    {
+      "arm": "C",
+      "device_audit": {
+        "buffer_devices": {
+          "cuda:0": 3
+        },
+        "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+        "hf_device_map": {},
+        "parameter_devices": {
+          "cuda:0": 1409
+        },
+        "passed": true,
+        "tensor_devices": {
+          "attention_mask": "cuda:0",
+          "image_grid_thw": "cuda:0",
+          "input_ids": "cuda:0",
+          "mm_token_type_ids": "cuda:0",
+          "pixel_values": "cuda:0"
+        }
+      },
+      "document_id": "cord-v1:validation:87:c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+      "error": null,
+      "generation_seconds": 6.580327020001278,
+      "included_in_denominator": true,
+      "memory_during_generation": {
+        "monotonic_seconds": 18731.801294111,
+        "nvml_used_bytes": 8794406912,
+        "sample_count": 52,
+        "stage": "during_generation",
+        "torch_allocated_bytes": 4788400640,
+        "torch_max_allocated_bytes": 5006934528,
+        "torch_max_reserved_bytes": 5299503104,
+        "torch_reserved_bytes": 5299503104
+      },
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "29,000",
+            "description": "M-Passion Fruit Mac",
+            "quantity": "1X"
+          }
+        ],
+        "total": "29,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "29,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "29,000"
+              },
+              "description": "M-Passion Fruit Mac",
+              "quantity": "1X"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "29,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "29,000"
+          },
+          "total_present": true
+        },
+        "image_sha256": "c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e"
+      },
+      "raw_output": "{\"total\": \"29,000\", \"items\": [{\"description\": \"M-Passion Fruit Mac\", \"quantity\": \"1X\", \"amount\": \"29,000\"}]}",
+      "status": "success"
+    },
+    {
+      "arm": "C",
+      "device_audit": {
+        "buffer_devices": {
+          "cuda:0": 3
+        },
+        "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+        "hf_device_map": {},
+        "parameter_devices": {
+          "cuda:0": 1409
+        },
+        "passed": true,
+        "tensor_devices": {
+          "attention_mask": "cuda:0",
+          "image_grid_thw": "cuda:0",
+          "input_ids": "cuda:0",
+          "mm_token_type_ids": "cuda:0",
+          "pixel_values": "cuda:0"
+        }
+      },
+      "document_id": "cord-v1:validation:84:9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+      "error": null,
+      "generation_seconds": 16.482258251999156,
+      "included_in_denominator": true,
+      "memory_during_generation": {
+        "monotonic_seconds": 18746.383090184,
+        "nvml_used_bytes": 9153019904,
+        "sample_count": 127,
+        "stage": "during_generation",
+        "torch_allocated_bytes": 4980512256,
+        "torch_max_allocated_bytes": 5273278976,
+        "torch_max_reserved_bytes": 5651824640,
+        "torch_reserved_bytes": 5651824640
+      },
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "24,000",
+            "description": "HAZELNUT CHOCO MT ( R )",
+            "quantity": "1 x"
+          },
+          {
+            "amount": "4,000",
+            "description": "PEARL ( R )",
+            "quantity": "1 x"
+          },
+          {
+            "amount": "24,000",
+            "description": "HAZELNUT CHOCO MT ( R )",
+            "quantity": "1 x"
+          }
+        ],
+        "total": "52,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "24,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "24,000"
+              },
+              "description": "HAZELNUT CHOCO MT (R)",
+              "quantity": "1 x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "24,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "24,000"
+              },
+              "description": "HAZELNUT CHOCO MT (R)",
+              "quantity": "1 x"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "52,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "52,000"
+          },
+          "total_present": true
+        },
+        "image_sha256": "9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1"
+      },
+      "raw_output": "{\"total\": \"52,000\", \"items\": [{\"description\": \"HAZELNUT CHOCO MT ( R )\", \"quantity\": \"1 x\", \"amount\": \"24,000\"}, {\"description\": \"PEARL ( R )\", \"quantity\": \"1 x\", \"amount\": \"4,000\"}, {\"description\": \"HAZELNUT CHOCO MT ( R )\", \"quantity\": \"1 x\", \"amount\": \"24,000\"}]}",
+      "status": "success"
+    },
+    {
+      "arm": "C",
+      "device_audit": {
+        "buffer_devices": {
+          "cuda:0": 3
+        },
+        "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+        "hf_device_map": {},
+        "parameter_devices": {
+          "cuda:0": 1409
+        },
+        "passed": true,
+        "tensor_devices": {
+          "attention_mask": "cuda:0",
+          "image_grid_thw": "cuda:0",
+          "input_ids": "cuda:0",
+          "mm_token_type_ids": "cuda:0",
+          "pixel_values": "cuda:0"
+        }
+      },
+      "document_id": "cord-v1:validation:15:20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+      "error": null,
+      "generation_seconds": 10.672786174000066,
+      "included_in_denominator": true,
+      "memory_during_generation": {
+        "monotonic_seconds": 18751.945756892,
+        "nvml_used_bytes": 9151971328,
+        "sample_count": 81,
+        "stage": "during_generation",
+        "torch_allocated_bytes": 4509960192,
+        "torch_max_allocated_bytes": 5273278976,
+        "torch_max_reserved_bytes": 5651824640,
+        "torch_reserved_bytes": 5651824640
+      },
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "24.000",
+            "description": "Arem Arem",
+            "quantity": "2"
+          },
+          {
+            "amount": "30.000",
+            "description": "Pepenero Pastel",
+            "quantity": "2"
+          }
+        ],
+        "total": "Rp 59.400"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "24.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "24.000"
+              },
+              "description": "Arem Arem",
+              "quantity": "2"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "30.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "30.000"
+              },
+              "description": "Pepenero Pastel",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "59.400",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "59.400"
+          },
+          "total_present": true
+        },
+        "image_sha256": "20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f"
+      },
+      "raw_output": "{\"total\": \"Rp 59.400\", \"items\": [{\"description\": \"Arem Arem\", \"quantity\": \"2\", \"amount\": \"24.000\"}, {\"description\": \"Pepenero Pastel\", \"quantity\": \"2\", \"amount\": \"30.000\"}]}",
+      "status": "success"
+    },
+    {
+      "arm": "C",
+      "device_audit": {
+        "buffer_devices": {
+          "cuda:0": 3
+        },
+        "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+        "hf_device_map": {},
+        "parameter_devices": {
+          "cuda:0": 1409
+        },
+        "passed": true,
+        "tensor_devices": {
+          "attention_mask": "cuda:0",
+          "image_grid_thw": "cuda:0",
+          "input_ids": "cuda:0",
+          "mm_token_type_ids": "cuda:0",
+          "pixel_values": "cuda:0"
+        }
+      },
+      "document_id": "cord-v1:validation:49:b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+      "error": null,
+      "generation_seconds": 10.584141196999553,
+      "included_in_denominator": true,
+      "memory_during_generation": {
+        "monotonic_seconds": 18763.298275482,
+        "nvml_used_bytes": 9142534144,
+        "sample_count": 81,
+        "stage": "during_generation",
+        "torch_allocated_bytes": 4809683968,
+        "torch_max_allocated_bytes": 5273278976,
+        "torch_max_reserved_bytes": 5651824640,
+        "torch_reserved_bytes": 5651824640
+      },
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "52.000",
+            "description": "Nasi CampurBali",
+            "quantity": "1x"
+          },
+          {
+            "amount": "22.000",
+            "description": "Lemon",
+            "quantity": "1x"
+          }
+        ],
+        "total": "81.400"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "52.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "52.000"
+              },
+              "description": "Nasi CampurBali",
+              "quantity": "1x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "22.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "22.000"
+              },
+              "description": "Lemon",
+              "quantity": "1x"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": false,
+            "normalization_error": "missing",
+            "normalized_value": null,
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": null
+          },
+          "total_present": false
+        },
+        "image_sha256": "b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5"
+      },
+      "raw_output": "{\"total\": \"81.400\", \"items\": [{\"description\": \"Nasi CampurBali\", \"quantity\": \"1x\", \"amount\": \"52.000\"}, {\"description\": \"Lemon\", \"quantity\": \"1x\", \"amount\": \"22.000\"}]}",
+      "status": "success"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "arm": "QF",
+  "backend": "transformers",
+  "completed_at_utc": "2026-08-23T09:49:24.319689+00:00",
+  "generation": {
+    "do_sample": false,
+    "enable_thinking": false,
+    "max_new_tokens": 512,
+    "repair_attempts": 0
+  },
+  "image_preprocessing": {
+    "mode": "none"
+  },
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "metrics_sha256": "af88e4059d07a0e9cae02f720317a447d1a967e19388dd9f30ba205999db7393",
+  "model": {
+    "model_id": "baidu/Qianfan-OCR",
+    "model_path": "/home/neilton/dev/tcc-sml/qianfan-ocr-comparison/models/Qianfan-OCR",
+    "precision": "BF16"
+  },
+  "offline_inference": true,
+  "prompt_path": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/prompts/extract_total_items_v1.txt",
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+  "result_sha256": "428baf17eb60f6d3b49c0ad13199dae45dd439117ce0bb23a49d92480097dca3",
+  "run_id": "2026-08-23-qianfan-ocr-cord-smoke-n5-bf16",
+  "sample_sha256": "53a1dc5563fbd0db8e09d2a9bb75473b3a16fa9b4d5a15cc32e7a1f6b06ffad5",
+  "sample_source": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/runs/2026-08-23-cord-qwen3vl8b-base-diagnostic-n5/validation-sample.json",
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-23T09:48:55.514421+00:00",
+  "status": "complete"
+}

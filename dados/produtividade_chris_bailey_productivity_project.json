@@ -1,0 +1,47 @@
+{
+  "title": "O Projeto Produtividade",
+  "meta_description": "Siga o experimento de um ano de Chris Bailey e aprenda a gerenciar tempo, energia e atenção para alcançar a produtividade real.",
+  "key_takeaways": [
+    "Produtividade não é sobre quanto você produz, mas sobre o que você realiza de intencional.",
+    "Tempo, Energia e Atenção são a santíssima trindade da produtividade; todos precisam ser gerenciados.",
+    "Determine suas 3 principais intenções diárias (A Regra de 3)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Ano de Experimentos"
+    },
+    {
+      "level": 2,
+      "text": "Gestão Holística"
+    }
+  ],
+  "body": "# O Ano de Experimentos\n\nChris Bailey passou um ano experimentando todas as técnicas de produtividade possíveis: desde trabalhar 90 horas semanais até meditar 35 horas por semana, usar smartphones por apenas uma hora ao dia e monitorar minuciosamente seu ritmo biológico. O livro destila os resultados empíricos mais valiosos.\n\n## Gestão Holística\nBailey concluiu que a gestão de tempo está morta sem a gestão de energia e atenção.\n- **Tempo**: Defina limites (como a Regra de 3: ao final do dia, quais três coisas você quer ter realizado?).\n- **Atenção**: Cuidado com o espaço mental. Tarefas de baixo impacto ocupam o mesmo espaço cognitivo que as essenciais se não forem externalizadas.\n- **Energia**: Descubra seu Horário Biológico de Pico (Biological Prime Time) e agende suas tarefas de maior impacto nesses momentos cruciais de alta energia.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é a 'Regra de 3'?",
+      "answer": "É projetar mentalmente o final do seu dia, semana ou ano, e definir as 3 coisas fundamentais que você quer ter alcançado. Isso traz hiperfoco e intencionalidade."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Projeto Produtividade",
+      "author": {
+        "@type": "Person",
+        "name": "Chris Bailey"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://alifeofproductivity.com/",
+      "attribution": "Chris Bailey"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Venn Diagram mostrando a intersecção de Tempo, Energia e Atenção",
+    "Bloco de notas com três tarefas principais listadas"
+  ]
+}

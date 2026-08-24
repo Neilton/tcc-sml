@@ -1,0 +1,52 @@
+{
+  "title": "Os Quatro Passos para a Epifania (The Four Steps to the Epiphany)",
+  "meta_description": "O manual definitivo de Steve Blank que lançou as bases do Customer Development (Desenvolvimento de Clientes) para startups de sucesso.",
+  "key_takeaways": [
+    "Startups não são versões menores de grandes empresas; elas procuram por um modelo de negócios, enquanto grandes executam um modelo já conhecido.",
+    "O processo de Desenvolvimento de Clientes deve ocorrer em paralelo com o desenvolvimento do produto.",
+    "Saia do prédio (Get out of the building): não há fatos dentro do escritório, apenas opiniões.",
+    "Os quatro passos: Descoberta de Clientes, Validação de Clientes, Criação de Clientes, e Construção da Empresa."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Customer Development vs Product Development"
+    },
+    {
+      "level": 2,
+      "text": "Saia do Prédio"
+    },
+    {
+      "level": 2,
+      "text": "Os 4 Passos"
+    }
+  ],
+  "body": "# Customer Development vs Product Development\n\nSteve Blank introduziu a ideia revolucionária de que startups falham não por não conseguirem desenvolver um produto, mas pela falta de clientes. O processo de 'Customer Development' foca em encontrar sistematicamente quem são os clientes e o que eles querem comprar.\n\n## Saia do Prédio\n\nA regra de ouro de Blank é 'Get out of the building'. Respostas sobre o mercado e sobre o problema do cliente não estão no quadro branco da sala de reunião. Os fundadores devem estar em contato constante com clientes desde o dia 1.\n\n## Os 4 Passos\n\n1) Descoberta de Clientes (entender as necessidades e problemas). 2) Validação de Clientes (desenvolver um modelo de vendas repetível). 3) Criação de Clientes (gerar demanda final). 4) Construção da Empresa (fazer a transição de startup para uma empresa formal).",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'sair do prédio'?",
+      "answer": "Sair do prédio significa que os fundadores devem conversar diretamente com potenciais clientes no mundo real, ao invés de especular internamente."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Os Quatro Passos para a Epifania (The Four Steps to the Epiphany)",
+      "author": {
+        "@type": "Person",
+        "name": "Steve Blank"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://steveblank.com/",
+      "attribution": "Steve Blank - The Four Steps to the Epiphany"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagrama do processo de Customer Development",
+    "Fundador conversando com cliente"
+  ]
+}

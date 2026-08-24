@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Getting Things Done - David Allen",
+  "meta_description": "A arte da produtividade sem estresse, esvaziando a mente para focar na execução.",
+  "key_takeaways": [
+    "Conceito central de David Allen.",
+    "A arte da produtividade sem estresse, esvaziando a mente para focar na execução.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Getting Things Done"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **David Allen**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('A arte da produtividade sem estresse, esvaziando a mente para focar na execução.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Getting Things Done",
+      "author": {
+        "@type": "Person",
+        "name": "David Allen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/GettingThingsDone",
+      "attribution": "David Allen"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Máquina, Plataforma, Multidão: Otimizando o Futuro da Inovação",
+  "meta_description": "Andrew McAfee (e Erik Brynjolfsson) discutem o rebalanceamento de forças fundamentais nas empresas: mentes vs máquinas, produtos vs plataformas e núcleo vs multidão.",
+  "key_takeaways": [
+    "O equilíbrio entre julgamento humano (mente) e inteligência artificial (máquina) está mudando rapidamente em favor das máquinas.",
+    "Modelos de negócios baseados em plataformas estão superando modelos tradicionais lineares.",
+    "A inovação frequentemente vem de grandes grupos distribuídos (multidão), não de especialistas isolados (núcleo)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os Três Grandes Rebalanceamentos"
+    },
+    {
+      "level": 2,
+      "text": "Mente e Máquina"
+    },
+    {
+      "level": 2,
+      "text": "Produto e Plataforma"
+    }
+  ],
+  "body": "## Os Três Grandes Rebalanceamentos\n\nAs empresas do século XXI devem navegar por três mudanças tectônicas de como a inovação é gerada e o valor é capturado. O mundo dos negócios está se afastando de estruturas antiquadas e abraçando novas dinâmicas.\n\n## Mente e Máquina\n\nGraças ao aprendizado de máquina, tarefas complexas que antes exigiam intuição e reconhecimento de padrões humanos agora são feitas melhor e mais rápido por algoritmos.\n\n## Produto e Plataforma\n\nProdutos e serviços estáticos perdem valor diante de ecossistemas (plataformas) que conectam criadores e consumidores, capturando efeitos de rede exponenciais (ex: Uber, Airbnb, App Store).",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é o núcleo vs. a multidão?",
+      "answer": "O núcleo representa o conhecimento e expertise centralizados de uma empresa. A multidão é a vasta inteligência descentralizada e a energia do mundo exterior, acessível via internet."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Máquina, Plataforma, Multidão: Otimizando o Futuro da Inovação",
+      "author": {
+        "@type": "Person",
+        "name": "Andrew McAfee"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/machine-platform-crowd",
+      "attribution": "W. W. Norton & Company"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Balança com um cérebro humano de um lado e um chip de IA do outro",
+    "Modelo de plataforma conectando produtores e consumidores"
+  ]
+}

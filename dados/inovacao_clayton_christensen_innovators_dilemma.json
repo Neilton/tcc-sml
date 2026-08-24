@@ -1,0 +1,51 @@
+{
+  "title": "O Dilema da Inovação: Quando Novas Tecnologias Causam a Falha de Grandes Empresas",
+  "meta_description": "Descubra como a inovação disruptiva segundo Clayton Christensen explica por que empresas líderes de mercado falham ao não adotarem novas tecnologias.",
+  "key_takeaways": [
+    "Empresas bem-sucedidas frequentemente falham porque continuam a focar nos clientes atuais e ignoram inovações disruptivas.",
+    "Inovações disruptivas começam em mercados menores com margens menores, tornando-se inicialmente pouco atraentes para as grandes empresas.",
+    "A criação de unidades independentes pode ajudar grandes empresas a buscar inovações disruptivas sem a pressão do negócio principal."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Introdução à Inovação Disruptiva"
+    },
+    {
+      "level": 2,
+      "text": "Por que Boas Práticas de Gestão Podem Levar ao Fracasso"
+    },
+    {
+      "level": 2,
+      "text": "O Surgimento de Tecnologias Disruptivas"
+    }
+  ],
+  "body": "## Introdução à Inovação Disruptiva\n\nNo livro 'O Dilema da Inovação', Clayton Christensen introduz o conceito de inovação disruptiva. Esta teoria explica um fenômeno peculiar: empresas que fazem tudo certo, escutam seus clientes e investem em novas tecnologias ainda podem perder a liderança no mercado.\n\n## Por que Boas Práticas de Gestão Podem Levar ao Fracasso\n\nO foco obsessivo em ouvir os clientes atuais e melhorar produtos existentes (inovação sustentadora) pode criar pontos cegos. Quando uma tecnologia disruptiva surge, ela geralmente não atende às necessidades dos clientes mais exigentes e rentáveis da empresa líder.\n\n## O Surgimento de Tecnologias Disruptivas\n\nTecnologias disruptivas frequentemente entram no mercado oferecendo algo mais barato, simples, menor ou mais conveniente. Com o tempo, essas tecnologias melhoram até o ponto em que satisfazem as necessidades do mercado principal, substituindo as empresas estabelecidas.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é inovação disruptiva?",
+      "answer": "É uma inovação que cria um novo mercado e rede de valor, eventualmente rompendo um mercado existente e deslocando empresas líderes."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Dilema da Inovação: Quando Novas Tecnologias Causam a Falha de Grandes Empresas",
+      "author": {
+        "@type": "Person",
+        "name": "Clayton Christensen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/innovators-dilemma",
+      "attribution": "Harvard Business Review Press"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico mostrando inovação sustentadora vs disruptiva",
+    "Capa do livro O Dilema da Inovação"
+  ]
+}

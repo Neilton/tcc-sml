@@ -1,0 +1,51 @@
+{
+  "title": "Influence: The Psychology of Persuasion",
+  "meta_description": "Master the 6 principles of persuasion defined by Robert Cialdini to improve marketing conversions and sales.",
+  "key_takeaways": [
+    "People use mental shortcuts to make decisions.",
+    "The 6 principles are: Reciprocity, Commitment, Social Proof, Authority, Liking, Scarcity.",
+    "Ethical use of these principles can significantly boost marketing ROI."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Weapons of Influence"
+    },
+    {
+      "level": 2,
+      "text": "Social Proof and Authority"
+    },
+    {
+      "level": 2,
+      "text": "Scarcity and Urgency"
+    }
+  ],
+  "body": "Robert Cialdini's *Influence* outlines the psychological triggers that cause people to say 'yes'. For marketers, understanding these principles is crucial. Offering something of value upfront triggers *Reciprocity*. Showing testimonials uses *Social Proof*. Highlighting expertise leverages *Authority*. Creating limited-time offers invokes *Scarcity*. By weaving these psychological triggers into ad copy, landing pages, and email campaigns, marketers can ethically guide consumers toward favorable actions without relying on aggressive sales tactics.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is the principle of Scarcity?",
+      "answer": "People assign more value to opportunities when they are less available."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Influence: The Psychology of Persuasion",
+      "author": {
+        "@type": "Person",
+        "name": "Robert Cialdini"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.influenceatwork.com/",
+      "attribution": "Influence at Work"
+    }
+  ],
+  "image_alt_suggestions": [
+    "The 6 principles of influence graphic",
+    "A limited time offer timer illustration"
+  ]
+}

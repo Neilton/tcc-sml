@@ -1,0 +1,47 @@
+{
+  "title": "Trabalhe 4 Horas por Semana (The 4-Hour Workweek)",
+  "meta_description": "Tim Ferriss revela como escapar da rotina das 9 às 5, delegar tarefas e viver em qualquer lugar através do design de estilo de vida e do princípio de Pareto.",
+  "key_takeaways": [
+    "D (Definição): O novo rico foca em tempo livre e mobilidade, não apenas em dinheiro.",
+    "E (Eliminação): Use o Princípio de Pareto (80/20) para focar apenas no que traz resultado e a Lei de Parkinson para fazer mais rápido.",
+    "A (Automação): Delegue tarefas repetitivas e crie fontes de renda passiva.",
+    "L (Libertação): Trabalhe remotamente e escape do escritório."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Sistema DEAL"
+    },
+    {
+      "level": 2,
+      "text": "O Fim do Gerenciamento de Tempo Tradicional"
+    }
+  ],
+  "body": "# Trabalhe 4 Horas por Semana\n\nTim Ferriss desafia o plano de vida tradicional de trabalhar duro por 40 anos para aproveitar a aposentadoria. Ele introduz o conceito de *Lifestyle Design* (Design de Estilo de Vida), ensinando como criar tempo e mobilidade agora.\n\n## O Sistema DEAL\nFerriss estrutura o livro em quatro passos: **D**efinição (redefinir o sucesso), **E**liminação (focar no essencial e ignorar o resto), **A**utomação (criar sistemas e delegar) e **L**ibertação (mobilidade geográfica).\n\n## O Fim do Gerenciamento de Tempo Tradicional\nFerriss argumenta contra estar simplesmente 'ocupado'. Ele aconselha a aplicação radical da Lei de Parkinson (o trabalho se expande para preencher o tempo disponível) com prazos curtos, e da Regra 80/20 para eliminar tarefas, e-mails e clientes que drenam energia sem gerar retorno proporcional.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "A ideia é literalmente trabalhar só 4 horas por semana?",
+      "answer": "Nem sempre. O objetivo não é a ociosidade, mas sim o controle total sobre o que você faz, onde e quando. Trabalhar 4 horas naquilo que você precisa fazer para financiar a vida que deseja."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Trabalhe 4 Horas por Semana (The 4-Hour Workweek)",
+      "author": {
+        "@type": "Person",
+        "name": "Tim Ferriss"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://tim.blog/",
+      "attribution": "Tim Ferriss"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Pessoa com um notebook relaxando em uma rede em uma praia"
+  ]
+}

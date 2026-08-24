@@ -1,0 +1,52 @@
+{
+  "title": "A Startup Enxuta (The Lean Startup)",
+  "meta_description": "Síntese dos princípios de Eric Ries sobre como criar negócios inovadores usando a metodologia da Startup Enxuta, validação de hipóteses e ciclo construir-medir-aprender.",
+  "key_takeaways": [
+    "O objetivo de uma startup é descobrir o que construir de forma rápida e sustentável.",
+    "O ciclo Construir-Medir-Aprender (Build-Measure-Learn) é fundamental para inovação contínua.",
+    "Produto Mínimo Viável (MVP) ajuda a testar hipóteses com o mínimo de esforço.",
+    "Pivô ou Perseverar: usar aprendizado validado para decidir se muda a estratégia ou mantém o curso."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Introdução à Startup Enxuta"
+    },
+    {
+      "level": 2,
+      "text": "O Ciclo Construir-Medir-Aprender"
+    },
+    {
+      "level": 2,
+      "text": "MVP e Aprendizado Validado"
+    }
+  ],
+  "body": "# Introdução à Startup Enxuta\n\nA metodologia proposta por Eric Ries transformou a forma como empreendedores pensam a criação de novos produtos. Em vez de criar planos de negócios complexos, Ries propõe a validação contínua.\n\n## O Ciclo Construir-Medir-Aprender\n\nEste é o motor da Startup Enxuta. Consiste em transformar ideias em produtos, medir a resposta dos clientes e então aprender se deve pivotar ou perseverar. O objetivo é minimizar o tempo total de cada ciclo.\n\n## MVP e Aprendizado Validado\n\nO Produto Mínimo Viável (MVP) não é sobre criar um produto ruim, mas sim o produto mais rápido e barato que permita iniciar o ciclo de aprendizado. O foco absoluto deve estar no aprendizado validado, usando dados reais de clientes reais para tomar decisões de produto.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é um MVP?",
+      "answer": "Produto Mínimo Viável, a versão de um novo produto que permite coletar o máximo de aprendizado validado com o mínimo esforço."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Startup Enxuta (The Lean Startup)",
+      "author": {
+        "@type": "Person",
+        "name": "Eric Ries"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "http://theleanstartup.com/",
+      "attribution": "The Lean Startup - Eric Ries"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ciclo Construir-Medir-Aprender ilustrado",
+    "Capa do livro The Lean Startup"
+  ]
+}

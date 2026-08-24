@@ -1,0 +1,51 @@
+{
+  "title": "A Revolução do Blockchain: Como a Tecnologia por trás do Bitcoin Está Mudando o Dinheiro, os Negócios e o Mundo",
+  "meta_description": "Don e Alex Tapscott explicam o potencial transformador do blockchain para criar confiança digital, eliminar intermediários e descentralizar a economia.",
+  "key_takeaways": [
+    "Blockchain é um ledger distribuído, transparente e seguro que elimina a necessidade de terceiros de confiança (bancos, governos).",
+    "O impacto vai muito além das criptomoedas, alcançando contratos inteligentes, identidade digital e cadeia de suprimentos.",
+    "Promove a transição de uma internet de informação para uma internet de valor."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Internet de Valor"
+    },
+    {
+      "level": 2,
+      "text": "Sete Princípios de Design do Blockchain"
+    },
+    {
+      "level": 2,
+      "text": "Descentralização e Transparência"
+    }
+  ],
+  "body": "## A Internet de Valor\n\nEnquanto a primeira geração da internet facilitou a troca rápida de informações, a segunda geração (baseada em blockchain) facilita a troca segura e peer-to-peer de valor (dinheiro, títulos, arte, votos).\n\n## Sete Princípios de Design do Blockchain\n\nOs autores delineiam princípios como integridade na rede, poder distribuído, valor como incentivo, segurança algorítmica, privacidade, preservação de direitos e inclusão.\n\n## Descentralização e Transparência\n\nA promessa do blockchain é transferir poder das instituições centralizadas para redes colaborativas. Isso permite a criação de novos modelos de negócios onde os criadores de valor retêm os lucros.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual a diferença entre Bitcoin e Blockchain?",
+      "answer": "Blockchain é a tecnologia subjacente, um banco de dados distribuído seguro. Bitcoin é apenas uma aplicação (uma moeda digital) que roda sobre essa tecnologia."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Revolução do Blockchain",
+      "author": {
+        "@type": "Person",
+        "name": "Don Tapscott"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/blockchain-revolution",
+      "attribution": "Portfolio"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilustração de uma rede descentralizada",
+    "Blocos de dados encadeados e criptografados"
+  ]
+}

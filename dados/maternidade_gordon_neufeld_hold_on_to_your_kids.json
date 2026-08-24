@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Hold On to Your Kids - Gordon Neufeld",
+  "meta_description": "Por que os pais precisam importar mais do que os colegas de escola.",
+  "key_takeaways": [
+    "Conceito central de Gordon Neufeld.",
+    "Por que os pais precisam importar mais do que os colegas de escola.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Hold On to Your Kids"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Gordon Neufeld**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('Por que os pais precisam importar mais do que os colegas de escola.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Hold On to Your Kids",
+      "author": {
+        "@type": "Person",
+        "name": "Gordon Neufeld"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/HoldOntoYourKids",
+      "attribution": "Gordon Neufeld"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

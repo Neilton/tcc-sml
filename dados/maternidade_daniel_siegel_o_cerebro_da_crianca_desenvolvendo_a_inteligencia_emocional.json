@@ -1,0 +1,51 @@
+{
+  "title": "O Cérebro da Criança: Desenvolvendo a Inteligência Emocional",
+  "meta_description": "Resumo da obra de Daniel Siegel sobre o desenvolvimento neurobiológico da criança e como integrar os diferentes hemisférios cerebrais.",
+  "key_takeaways": [
+    "O cérebro da criança está em constante desenvolvimento e integração (cérebro do andar de cima vs. andar de baixo).",
+    "É preciso 'conectar para redirecionar': acolher a emoção do cérebro direito antes de apelar à lógica do cérebro esquerdo.",
+    "Experiências moldam a estrutura cerebral através da neuroplasticidade."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Neurobiologia Interpessoal"
+    },
+    {
+      "level": 2,
+      "text": "Os Dois Andares do Cérebro"
+    },
+    {
+      "level": 2,
+      "text": "Integração e Saúde Mental"
+    }
+  ],
+  "body": "# O Cérebro da Criança\n\nO psiquiatra Daniel Siegel traz a neurociência para a parentalidade, explicando como o cérebro em desenvolvimento da criança reaciona ao estresse e às conexões. Ele divide o cérebro em 'andar de cima' (racional) e 'andar de baixo' (reativo, instintivo). A chave para lidar com birras é ajudar a criança a integrar o lado emocional com o racional, usando a conexão antes de impor limites lógicos.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Como lidar com uma birra intensa segundo Siegel?",
+      "answer": "Primeiro conecte-se emocionalmente, abaixando-se e oferecendo conforto. Apenas quando a criança estiver calma, ative o cérebro racional para refletir sobre o comportamento."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Cérebro da Criança: Desenvolvendo a Inteligência Emocional",
+      "author": {
+        "@type": "Person",
+        "name": "Daniel Siegel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://drdansiegel.com/",
+      "attribution": "Dr. Dan Siegel - The Whole-Brain Child"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilustração do cérebro mostrando os hemisférios esquerdo e direito",
+    "Pai abraçando uma criança que chora para acalmá-la antes de conversar"
+  ]
+}

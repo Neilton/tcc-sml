@@ -1,0 +1,51 @@
+{
+  "title": "A Natureza da Tecnologia: O Que Ela É e Como Evolui",
+  "meta_description": "W. Brian Arthur desvenda como a tecnologia evolui combinando tecnologias anteriores, construindo-se como um organismo vivo.",
+  "key_takeaways": [
+    "Tecnologias não surgem do nada, elas são combinações de tecnologias já existentes.",
+    "Fenômenos naturais (eletricidade, refração da luz) são capturados e postos a serviço do homem.",
+    "A inovação é um processo de evolução combinatória."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Princípio Combinatório"
+    },
+    {
+      "level": 2,
+      "text": "A Exploração de Fenômenos Base"
+    },
+    {
+      "level": 2,
+      "text": "Autopoiese Tecnológica"
+    }
+  ],
+  "body": "## O Princípio Combinatório\n\nArthur argumenta que inventar não é um ato de gênio solitário que conjura algo do éter. É combinar componentes pré-existentes. O avião foi a combinação do motor de combustão interna com asas aerodinâmicas.\n\n## A Exploração de Fenômenos Base\n\nToda tecnologia profunda é uma orquestração de fenômenos naturais explorados. A tecnologia moderna baseia-se em fenômenos quantitativos, biológicos e químicos.\n\n## Autopoiese Tecnológica\n\nA tecnologia cria a si mesma a partir de si mesma. A partir de tecnologias simples, derivam-se tecnologias mais complexas, gerando uma rede interconectada, viva e evolutiva da economia tecnológica.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é evolução combinatória?",
+      "answer": "A evolução combinatória é o conceito de que as tecnologias criam e fornecem os blocos de construção essenciais (tecnologias prévias) que formam as próximas invenções."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Natureza da Tecnologia",
+      "author": {
+        "@type": "Person",
+        "name": "W. Brian Arthur"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/nature-of-technology",
+      "attribution": "Free Press"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Um fractal mostrando complexidade tecnológica crescente",
+    "O motor a jato quebrado em seus componentes base"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Freakonomics",
+  "meta_description": "Síntese do livro Freakonomics que explora o lado oculto de tudo e como os incentivos moldam o comportamento humano.",
+  "key_takeaways": [
+    "A economia é fundamentalmente o estudo de incentivos - como as pessoas conseguem o que querem.",
+    "A sabedoria convencional frequentemente está errada e precisa ser testada empiricamente.",
+    "Os incentivos morais, sociais e econômicos governam nossas ações cotidianas, muitas vezes de formas não intuitivas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Lado Oculto de Tudo"
+    }
+  ],
+  "body": "# Freakonomics\n\nLevitt e Dubner combinam a teoria econômica com dados incomuns para investigar problemas cotidianos e desvendar mistérios sociais...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Freakonomics",
+      "author": {
+        "@type": "Person",
+        "name": "Steven Levitt & Stephen Dubner"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Freakonomics",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Maçã e laranja com etiquetas de preços trocadas"
+  ]
+}

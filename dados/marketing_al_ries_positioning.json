@@ -1,0 +1,51 @@
+{
+  "title": "Positioning: The Battle for Your Mind",
+  "meta_description": "The classic marketing text by Al Ries and Jack Trout on how to carve out a unique space in the consumer's mind.",
+  "key_takeaways": [
+    "Positioning is not what you do to a product; it's what you do to the mind of the prospect.",
+    "It's better to be first in a new category than better in an existing one.",
+    "The mind simplifies by categorizing; you must own a specific word or concept."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Battle for the Mind"
+    },
+    {
+      "level": 2,
+      "text": "The Importance of Being First"
+    },
+    {
+      "level": 2,
+      "text": "Repositioning the Competition"
+    }
+  ],
+  "body": "*Positioning*, by Al Ries and Jack Trout, revolutionized advertising by shifting the focus from the product itself to how the product is perceived. In an overcommunicated society, the only way to stand out is to occupy a specific, distinct 'position' in the consumer's mind. The authors argue that being first in a category is incredibly powerful. If you can't be first, you must invent a new category where you can be first. The goal is to own a single word or concept (e.g., Volvo owns 'safety').",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What does positioning mean in marketing?",
+      "answer": "It is the process of establishing a distinct and memorable identity for a brand in the minds of consumers."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Positioning: The Battle for Your Mind",
+      "author": {
+        "@type": "Person",
+        "name": "Al Ries"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ries.com/",
+      "attribution": "Ries & Ries"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A diagram showing brand positioning in the mind",
+    "A vintage cover of the Positioning book"
+  ]
+}

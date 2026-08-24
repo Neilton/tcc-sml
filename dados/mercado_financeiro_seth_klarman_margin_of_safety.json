@@ -1,0 +1,42 @@
+{
+  "title": "Margin of Safety: A Aversão ao Risco no Value Investing",
+  "meta_description": "As lições de Seth Klarman sobre investimento focado na aversão ao risco, valor intrínseco e paciência absoluta.",
+  "key_takeaways": [
+    "O objetivo primário do investidor deve ser a preservação do capital.",
+    "Não existe investimento seguro, o que torna a margem de segurança obrigatória.",
+    "Invista em ativos negligenciados, obscuros ou complexos onde outros têm medo de entrar."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Foco na Preservação do Capital"
+    }
+  ],
+  "body": "Seth Klarman é o reverenciado gestor do fundo Baupost Group e autor do raríssimo livro 'Margin of Safety'. Enquanto a maioria dos investidores foca no retorno potencial, Klarman ensina a focar no risco de perda potencial (aversão ao risco). O valor de mercado muitas vezes desvia significativamente do valor fundamental do negócio, permitindo a compra com uma forte Margem de Segurança. Ele defende que é necessário manter alta parcela do portfólio em caixa quando não há oportunidades baratas, resistindo à pressão institucional para estar sempre comprado.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Por que o livro 'Margin of Safety' é tão procurado?",
+      "answer": "Seth Klarman interrompeu a publicação do livro após a primeira edição em 1991, transformando-o num clássico cult e muito caro no mercado de segunda mão."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Margin of Safety",
+      "author": {
+        "@type": "Person",
+        "name": "Seth Klarman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Margin_of_Safety_(book)",
+      "attribution": "Seth Klarman"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Cofre de segurança ilustrando preservação de capital"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "The Black Swan",
+  "meta_description": "Síntese do livro de Nassim Taleb sobre o impacto de eventos altamente improváveis e imprevisíveis na economia e na vida.",
+  "key_takeaways": [
+    "Cisnes Negros são eventos de grande impacto, incalculáveis e que só são explicados em retrospectiva.",
+    "A ilusão de previsibilidade leva a falhas sistêmicas em modelos financeiros e econômicos.",
+    "Devemos construir sistemas 'antifrágeis' ou pelo menos robustos aos Cisnes Negros negativos."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Impacto do Altamente Improvável"
+    }
+  ],
+  "body": "# The Black Swan\n\nTaleb explora nossa cegueira em relação à aleatoriedade e nossa tendência de buscar padrões confortáveis onde eles não existem...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Black Swan",
+      "author": {
+        "@type": "Person",
+        "name": "Nassim Nicholas Taleb"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Black_Swan:_The_Impact_of_the_Highly_Improbable",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Cisne negro nadando em um lago cercado de cisnes brancos"
+  ]
+}

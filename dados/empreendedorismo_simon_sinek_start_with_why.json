@@ -1,0 +1,52 @@
+{
+  "title": "Comece Pelo Porquê (Start With Why)",
+  "meta_description": "O conceito do Golden Circle de Simon Sinek, que explica como líderes e startups inspiradores comunicam seu propósito antes do produto.",
+  "key_takeaways": [
+    "As pessoas não compram o que você faz, elas compram o porquê você faz.",
+    "O Círculo Dourado tem três camadas: Por quê, Como e O que.",
+    "Grandes líderes inspiram à ação comunicando de dentro (Por quê) para fora (O que).",
+    "O 'Porquê' fala com a parte límbica do cérebro, responsável pelas decisões e lealdade."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Círculo Dourado"
+    },
+    {
+      "level": 2,
+      "text": "Por que o 'Porquê' Importa"
+    },
+    {
+      "level": 2,
+      "text": "Autenticidade e Confiança"
+    }
+  ],
+  "body": "# O Círculo Dourado\n\nSimon Sinek identificou que os maiores líderes, como Steve Jobs e Martin Luther King Jr., comunicam-se da mesma forma. Enquanto a maioria das empresas diz 'O que' fazem (ex: computadores excelentes) e 'Como' (ex: fáceis de usar), os vencedores começam pelo 'Porquê' (ex: desafiamos o status quo).\n\n## Por que o 'Porquê' Importa\n\nDo ponto de vista biológico, o cérebro neocórtex processa fatos lógicos ('O que'), mas a parte límbica toma decisões baseadas em sentimentos e confiança, e é acessada pelo 'Porquê'. Se uma startup consegue engajar o sistema de crenças do cliente, o cliente defenderá a marca fervorosamente.\n\n## Autenticidade e Confiança\n\nPara que o 'Porquê' funcione, a empresa precisa ter disciplina no seu 'Como' e consistência no 'O que'. Somente a verdadeira autenticidade inspira lealdade em longo prazo. Startups movidas apenas pelo lucro frequentemente falham em construir um legado.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é o Círculo Dourado?",
+      "answer": "Um modelo visual criado por Simon Sinek com três anéis concêntricos: o Por quê no centro (propósito), rodeado pelo Como (processos) e O que (produto) na borda."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Comece Pelo Porquê (Start With Why)",
+      "author": {
+        "@type": "Person",
+        "name": "Simon Sinek"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://simonsinek.com/books/start-with-why/",
+      "attribution": "Start with Why - Simon Sinek"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilustração do Círculo Dourado (Golden Circle)",
+    "Simon Sinek em uma palestra TED"
+  ]
+}

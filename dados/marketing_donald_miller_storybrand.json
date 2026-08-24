@@ -1,0 +1,51 @@
+{
+  "title": "Building a StoryBrand: Clarify Your Message So Customers Will Listen",
+  "meta_description": "Donald Miller's framework for clarifying your marketing message using the power of storytelling.",
+  "key_takeaways": [
+    "The customer is the hero of the story, not your brand.",
+    "Your brand should play the role of the guide.",
+    "Clarify your message by identifying the hero's problem and offering a clear plan."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Customer is the Hero"
+    },
+    {
+      "level": 2,
+      "text": "The SB7 Framework"
+    },
+    {
+      "level": 2,
+      "text": "Calling to Action"
+    }
+  ],
+  "body": "In *Building a StoryBrand*, Donald Miller addresses the problem of confusing marketing messages. He suggests using the classic storytelling framework to structure brand communication. The most crucial paradigm shift is recognizing that the customer is the Hero of the story, and the business is simply the Guide (like Yoda to Luke Skywalker). The SB7 framework helps businesses articulate the hero's problem, present a plan, and call them to action, resulting in a message that is clear, engaging, and highly effective.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is the StoryBrand framework?",
+      "answer": "A 7-part framework that clarifies marketing messages by placing the customer as the hero and the brand as the guide."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Building a StoryBrand: Clarify Your Message So Customers Will Listen",
+      "author": {
+        "@type": "Person",
+        "name": "Donald Miller"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://storybrand.com/",
+      "attribution": "StoryBrand"
+    }
+  ],
+  "image_alt_suggestions": [
+    "The StoryBrand 7-part framework",
+    "A hero and a guide illustration"
+  ]
+}

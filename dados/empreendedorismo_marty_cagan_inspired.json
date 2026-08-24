@@ -1,0 +1,52 @@
+{
+  "title": "Inspirado: Como Criar Produtos de Tecnologia que os Clientes Amam (Inspired)",
+  "meta_description": "O guia definitivo de Marty Cagan sobre gerenciamento de produtos, abordando como criar equipes de produto empoderadas para entregar valor real.",
+  "key_takeaways": [
+    "Descubra o produto certo antes de construí-lo perfeitamente.",
+    "Existem quatro grandes riscos: Valor, Usabilidade, Viabilidade (Engenharia) e Viabilidade de Negócios.",
+    "Times empoderados (Empowered Teams) recebem problemas a resolver, não roadmaps para implementar.",
+    "O papel do Gerente de Produto não é gerenciar o projeto, mas descobrir o produto."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Descoberta de Produto"
+    },
+    {
+      "level": 2,
+      "text": "Os 4 Grandes Riscos"
+    },
+    {
+      "level": 2,
+      "text": "Times Empoderados"
+    }
+  ],
+  "body": "# A Descoberta de Produto\n\nMarty Cagan argumenta que construir o produto toma mais tempo e é mais caro do que descobrir o que construir. A função do Product Manager é usar a descoberta (Product Discovery) para garantir que as ideias falhas morram antes de gastar recursos de engenharia.\n\n## Os 4 Grandes Riscos\n\nAntes de codificar, o time de produto deve lidar com: 1. Valor (o cliente comprará?), 2. Usabilidade (ele conseguirá usar?), 3. Engenharia (podemos construir isso?), e 4. Negócio (faz sentido financeiramente para nós?).\n\n## Times Empoderados\n\nA falha trágica das empresas mais antigas é usar os engenheiros apenas como 'fábricas de código'. As melhores empresas criam equipes de produto onde o designer, o engenheiro e o product manager trabalham juntos no problema, não na solução previamente definida pelos executivos.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual a diferença entre Product Manager e Project Manager?",
+      "answer": "Project Managers cuidam do cronograma e entrega de um escopo. Product Managers cuidam de descobrir se o produto realmente gera valor e resolve o problema do usuário e do negócio."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Inspirado: Como Criar Produtos que os Clientes Amam",
+      "author": {
+        "@type": "Person",
+        "name": "Marty Cagan"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://svpg.com/inspired-how-to-create-tech-products-customers-love/",
+      "attribution": "Inspired - Marty Cagan"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Os pilares de Product Management: Negócios, UX, Tech",
+    "Capa do Livro Inspired"
+  ]
+}

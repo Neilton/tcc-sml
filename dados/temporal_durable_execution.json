@@ -1,0 +1,42 @@
+{
+  "title": "Durable Execution: The Next Evolution of Compute",
+  "meta_description": "Aprofundamento no conceito de Execução Durável (Durable Execution) e como plataformas como Temporal evitam falhas em workflows de longa duração.",
+  "key_takeaways": [
+    "Durable Execution garante que o código execute até o fim, mesmo se o servidor falhar no meio do processo.",
+    "O estado das variáveis locais da função é persistido implicitamente.",
+    "Substitui filas complexas, state machines ad-hoc e tabelas de status de banco de dados.",
+    "Event Sourcing é usado sob o capô para reconstruir o estado após um crash."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Adeus, State Machines"
+    },
+    {
+      "level": 2,
+      "text": "O Trade-off do Event Sourcing"
+    }
+  ],
+  "body": "## Adeus, State Machines\n\nSistemas distribuídos geralmente dependem de complexas State Machines ou mensagens em filas (Kafka/RabbitMQ) para coordenar transações entre serviços. A Execução Durável abstrai isso: o desenvolvedor escreve código procedural síncrono (com sleeps ou try/catch) e o framework persiste as transições transparentemente.\n\n## O Trade-off do Event Sourcing\n\nPara que o Temporal retome a execução de onde parou, ele faz 'replay' de todos os eventos registrados. Isso obriga que o código do Workflow seja estritamente determinístico (não usar `random()` ou chamadas de API externas diretamente no fluxo principal sem encapsulamento de Atividade). O custo computacional do replay é o preço pago pela resiliência absurda.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Durable Execution",
+      "author": {
+        "@type": "Person",
+        "name": "Temporal Blog"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://temporal.io/blog",
+      "attribution": "Temporal Blog"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico mostrando Event Sourcing reconstituindo estado da memória"
+  ]
+}

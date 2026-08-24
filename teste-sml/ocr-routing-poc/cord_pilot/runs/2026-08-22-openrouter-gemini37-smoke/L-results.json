@@ -1,0 +1,135 @@
+{
+  "arm": "L",
+  "external_egress": true,
+  "flow": "imagem→OpenRouter→Gemini 3.7 Flash multimodal",
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "metrics": {
+    "document_complete": {
+      "correct": 1,
+      "denominator": 1,
+      "rate": 1.0
+    },
+    "failure": {
+      "count": 0,
+      "denominator": 1,
+      "rate": 0.0
+    },
+    "generation_latency_seconds": {
+      "max": 4.778029999999999,
+      "median": 4.778029999999999,
+      "min": 4.778029999999999
+    },
+    "item_amount_string_em": {
+      "applicable": 1,
+      "correct": 1,
+      "rate": 1.0
+    },
+    "item_description_em": {
+      "applicable": 1,
+      "correct": 1,
+      "rate": 1.0
+    },
+    "item_quantity_em": {
+      "applicable": 1,
+      "correct": 1,
+      "rate": 1.0
+    },
+    "n_documents": 1,
+    "per_document": [
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+        "generation_seconds": 4.778029999999999,
+        "ordered_list_em": true,
+        "status": "success"
+      }
+    ],
+    "total_hallucination": {
+      "count": 0,
+      "non_applicable": 0,
+      "rate": null
+    },
+    "total_string_em": {
+      "applicable": 1,
+      "correct": 1,
+      "rate": 1.0
+    }
+  },
+  "model": "google/gemini-3.7-flash",
+  "not_evidence_for": "equivalência final SLM/LLM ou generalização fora do CORD-v1",
+  "pilot_status": "exploratory_preliminary",
+  "predictions": [
+    {
+      "api": {
+        "cost_usd": 0.0006896249999999999,
+        "model": "google/gemini-3.7-flash",
+        "tokens": {
+          "in": 1439,
+          "out": 80
+        },
+        "tpot_ms": 3.58,
+        "ttft_ms": 4495.35
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "error": null,
+      "generation_seconds": 4.778029999999999,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "26,000",
+            "description": "CHOCOLATE ECLAIR",
+            "quantity": "2"
+          }
+        ],
+        "total": "26,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "26,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "26,000"
+              },
+              "description": "CHOCOLATE ECLAIR",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "26,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "26,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=50:ground_truth",
+        "image_sha256": "8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 50,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"26,000\",\"items\":[{\"description\":\"CHOCOLATE ECLAIR\",\"quantity\":\"2\",\"amount\":\"26,000\"}]}",
+      "status": "success"
+    }
+  ],
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+  "run_id": "2026-08-22-openrouter-gemini37-smoke",
+  "run_status": "complete",
+  "sample_sha256": "312905c9e5cba46169b80f1bfeb3f4703b2abb25f2743ae49d3d3f29af23f7b4",
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-22T13:30:30.967762+00:00"
+}

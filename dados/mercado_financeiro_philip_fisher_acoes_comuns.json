@@ -1,0 +1,42 @@
+{
+  "title": "Ações Comuns, Lucros Extraordinários",
+  "meta_description": "Aprenda a abordagem de Philip Fisher para avaliar ações de crescimento qualitativamente usando o método de 'scuttlebutt' (investigação de campo).",
+  "key_takeaways": [
+    "Foque em empresas com excelente potencial de crescimento de vendas e lucros no longo prazo.",
+    "Qualidade da gestão e inovação contínua (P&D) são cruciais.",
+    "Use a técnica de 'Scuttlebutt': converse com fornecedores, clientes e concorrentes para entender a empresa."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Abordagem do Crescimento Qualitativo"
+    }
+  ],
+  "body": "Philip Fisher foi pioneiro na escola de investimento em crescimento (Growth Investing). Em 'Ações Comuns, Lucros Extraordinários', ele introduz 15 pontos para buscar em uma ação. Fisher se distanciou da análise puramente quantitativa de Graham e introduziu a avaliação qualitativa: qual é a qualidade da gestão? A empresa tem uma margem de lucro excelente? Eles fazem pesquisa e desenvolvimento eficazes? O método 'scuttlebutt' de Fisher — obter informações conversando com o ecossistema da empresa — influenciou fortemente Warren Buffett.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é 'Scuttlebutt'?",
+      "answer": "É o processo de investigar uma empresa conversando com clientes, fornecedores, ex-funcionários e concorrentes para obter uma visão além dos relatórios financeiros."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Ações Comuns, Lucros Extraordinários",
+      "author": {
+        "@type": "Person",
+        "name": "Philip Fisher"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Common_Stocks_and_Uncommon_Profits",
+      "attribution": "Philip Fisher"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Lupa sobre relatórios indicando pesquisa detalhada"
+  ]
+}

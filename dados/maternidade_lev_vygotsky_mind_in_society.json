@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Mind in Society - Lev Vygotsky",
+  "meta_description": "A zona de desenvolvimento proximal e o impacto da cultura e interação social no aprendizado.",
+  "key_takeaways": [
+    "Conceito central de Lev Vygotsky.",
+    "A zona de desenvolvimento proximal e o impacto da cultura e interação social no aprendizado.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Mind in Society"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Lev Vygotsky**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('A zona de desenvolvimento proximal e o impacto da cultura e interação social no aprendizado.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Mind in Society",
+      "author": {
+        "@type": "Person",
+        "name": "Lev Vygotsky"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/MindinSociety",
+      "attribution": "Lev Vygotsky"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

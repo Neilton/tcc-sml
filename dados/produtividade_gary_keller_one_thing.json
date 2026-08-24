@@ -1,0 +1,47 @@
+{
+  "title": "A Única Coisa (The ONE Thing)",
+  "meta_description": "Alcance resultados extraordinários estreitando o seu foco. Descubra como a pergunta focadora de Gary Keller pode revolucionar sua produtividade.",
+  "key_takeaways": [
+    "Multitarefa é uma mentira; o foco em uma única prioridade gera resultados superlativos.",
+    "O princípio de Pareto (80/20) deve ser levado ao extremo: encontre o 1%.",
+    "O sucesso é sequencial, não simultâneo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Pergunta Focadora"
+    },
+    {
+      "level": 2,
+      "text": "Dominando a Distração"
+    }
+  ],
+  "body": "# A Pergunta Focadora\n\nA essência do livro de Gary Keller e Jay Papasan resume-se a uma pergunta poderosa: **'Qual é a Única Coisa que posso fazer de modo que, ao fazê-la, o restante se torne mais fácil ou desnecessário?'**\n\n## Dominando a Distração\nO livro desconstrói mitos que sabotam nosso sucesso:\n- **O Mito da Igualdade**: Nem tudo tem a mesma importância.\n- **O Mito da Multitarefa**: Fazer várias coisas não é eficiência, é alternância de atenção com custo cognitivo.\n- **O Mito da Disciplina Férrea**: Você não precisa de disciplina para tudo, apenas o suficiente para estabelecer o hábito da 'Única Coisa'.\n\nBloqueie seu tempo (Time Blocking) para trabalhar na sua Única Coisa logo no início do dia, protegendo pelo menos 4 horas ininterruptas para criar impacto massivo.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Como aplicar a Única Coisa em diferentes áreas da vida?",
+      "answer": "Você pode fazer a pergunta focadora para áreas específicas: Qual é a Única Coisa que posso fazer hoje pela minha saúde? E pelo meu negócio? E pela minha família?"
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Única Coisa (The ONE Thing)",
+      "author": {
+        "@type": "Person",
+        "name": "Gary Keller"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://the1thing.com/",
+      "attribution": "KellerINK"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Efeito dominó onde um pequeno dominó derruba peças sucessivamente maiores",
+    "Alvo com uma única flecha atingindo o centro exato"
+  ]
+}

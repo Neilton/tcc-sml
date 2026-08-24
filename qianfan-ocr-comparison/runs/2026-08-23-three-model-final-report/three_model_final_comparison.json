@@ -1,0 +1,174 @@
+{
+  "artifact_hashes": {
+    "Gemini-3.7-Flash": "745c69cd3741c79f8e46bdf1aba9a45725d232d00671b7740bb120f7b864242e",
+    "Qianfan-OCR": "b77947423ba3608d1197782fd73b4988633d20c48c72423d4f754353699af091",
+    "Qwen3-VL-4B-DoRA": "755a7a0d7208b9337a990bc1121e392eae858d983d18619304214ecedb6b8e49"
+  },
+  "created_at_utc": "2026-08-23T14:01:57.913236+00:00",
+  "models": {
+    "Gemini-3.7-Flash": {
+      "document_complete": {
+        "correct": 53,
+        "denominator": 100,
+        "rate": 0.53
+      },
+      "failure": {
+        "count": 2,
+        "denominator": 100,
+        "rate": 0.02
+      },
+      "generation_latency_seconds": {
+        "max": 14.24459,
+        "mean": 5.1529171,
+        "median": 4.7053650000000005,
+        "min": 3.2412199999999998,
+        "p95_nearest_rank": 7.4264399999999995
+      },
+      "item_amount_string_em": {
+        "applicable": 246,
+        "correct": 228,
+        "rate": 0.926829268292683
+      },
+      "item_description_em": {
+        "applicable": 251,
+        "correct": 211,
+        "rate": 0.8406374501992032
+      },
+      "item_quantity_em": {
+        "applicable": 220,
+        "correct": 197,
+        "rate": 0.8954545454545455
+      },
+      "total_hallucination": {
+        "count": 4,
+        "non_applicable": 5,
+        "rate": 0.8
+      },
+      "total_string_em": {
+        "applicable": 95,
+        "correct": 82,
+        "rate": 0.8631578947368421
+      }
+    },
+    "Qianfan-OCR": {
+      "document_complete": {
+        "correct": 42,
+        "denominator": 100,
+        "rate": 0.42
+      },
+      "failure": {
+        "count": 0,
+        "denominator": 100,
+        "rate": 0.0
+      },
+      "generation_latency_seconds": {
+        "max": 15.801107445993694,
+        "mean": 5.088315559449548,
+        "median": 4.116047317002085,
+        "min": 2.41550972800178,
+        "p95_nearest_rank": 12.102499653003179
+      },
+      "item_amount_string_em": {
+        "applicable": 246,
+        "correct": 193,
+        "rate": 0.7845528455284553
+      },
+      "item_description_em": {
+        "applicable": 251,
+        "correct": 190,
+        "rate": 0.7569721115537849
+      },
+      "item_quantity_em": {
+        "applicable": 220,
+        "correct": 198,
+        "rate": 0.9
+      },
+      "total_hallucination": {
+        "count": 5,
+        "non_applicable": 5,
+        "rate": 1.0
+      },
+      "total_string_em": {
+        "applicable": 95,
+        "correct": 78,
+        "rate": 0.8210526315789474
+      }
+    },
+    "Qwen3-VL-4B-DoRA": {
+      "document_complete": {
+        "correct": 32,
+        "denominator": 100,
+        "rate": 0.32
+      },
+      "failure": {
+        "count": 0,
+        "denominator": 100,
+        "rate": 0.0
+      },
+      "generation_latency_seconds": {
+        "max": 183.81231048400514,
+        "mean": 40.83509285526001,
+        "median": 31.694487464497797,
+        "min": 15.488065031997394,
+        "p95_nearest_rank": 95.76800576598907
+      },
+      "item_amount_string_em": {
+        "applicable": 246,
+        "correct": 201,
+        "rate": 0.8170731707317073
+      },
+      "item_description_em": {
+        "applicable": 251,
+        "correct": 169,
+        "rate": 0.6733067729083665
+      },
+      "item_quantity_em": {
+        "applicable": 220,
+        "correct": 195,
+        "rate": 0.8863636363636364
+      },
+      "total_hallucination": {
+        "count": 5,
+        "non_applicable": 5,
+        "rate": 1.0
+      },
+      "total_string_em": {
+        "applicable": 95,
+        "correct": 77,
+        "rate": 0.8105263157894737
+      }
+    }
+  },
+  "n_documents": 100,
+  "primary_comparisons": {
+    "Qianfan_vs_Gemini": {
+      "candidate_minus_gemini": {
+        "ci95_high": -0.02,
+        "ci95_low": -0.2,
+        "difference": -0.11
+      },
+      "contingency": {
+        "both_correct": 37,
+        "both_incorrect": 42,
+        "candidate_only_correct": 5,
+        "gemini_only_correct": 16
+      },
+      "mcnemar_exact_two_sided_pvalue": 0.02660369873046875
+    },
+    "Qwen_vs_Gemini": {
+      "candidate_minus_gemini": {
+        "ci95_high": -0.11,
+        "ci95_low": -0.31,
+        "difference": -0.21
+      },
+      "contingency": {
+        "both_correct": 28,
+        "both_incorrect": 43,
+        "candidate_only_correct": 4,
+        "gemini_only_correct": 25
+      },
+      "mcnemar_exact_two_sided_pvalue": 0.00010371580719947815
+    }
+  },
+  "scope_note": "Os contrastes principais são Qianfan×Gemini e Qwen×Gemini; Qianfan×Qwen é somente comparação descritiva."
+}

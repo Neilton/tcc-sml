@@ -1,0 +1,52 @@
+{
+  "title": "De Zero a Um (Zero to One)",
+  "meta_description": "A visão de Peter Thiel sobre como criar o futuro focando na inovação vertical (de zero a um) e buscando criar monopólios em mercados novos.",
+  "key_takeaways": [
+    "Inovação vertical (ir de 0 a 1) cria novas tecnologias e paradigmas. Inovação horizontal (de 1 a n) copia o que já funciona.",
+    "Competição é para perdedores. O objetivo de uma startup é construir um monopólio criativo e evitar mercados competitivos.",
+    "Monopólios baseiam-se em vantagem tecnológica, efeitos de rede, economia de escala e branding.",
+    "As melhores startups encontram e resolvem segredos importantes que outros ignoram."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Progresso Vertical vs Horizontal"
+    },
+    {
+      "level": 2,
+      "text": "Construindo Monopólios"
+    },
+    {
+      "level": 2,
+      "text": "A Importância dos Segredos"
+    }
+  ],
+  "body": "# Progresso Vertical vs Horizontal\n\nPeter Thiel divide o progresso em duas categorias. Fazer mais do mesmo é progresso horizontal (ir de 1 a n). Fazer algo totalmente novo é progresso vertical (ir de 0 a 1). Startups valiosas focam no 0 a 1, inventando o futuro.\n\n## Construindo Monopólios\n\nThiel desafia o dogma econômico de que a competição é sempre boa. Para uma empresa, a competição destrói margens de lucro. Empresas de sucesso tentam se afastar da competição tornando-se tão boas em algo que criam um monopólio na sua categoria. Isso começa por dominar um nicho pequeno antes de expandir.\n\n## A Importância dos Segredos\n\nGrandes empresas são baseadas em segredos não descobertos sobre a natureza ou sobre as pessoas. A crença de que não há mais segredos difíceis de desvendar mata a inovação. Fundadores devem procurar verdades valiosas que poucos conhecem.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual a diferença entre 0 a 1 e 1 a n?",
+      "answer": "0 a 1 é criar algo novo, tecnologia inédita. 1 a n é copiar ou globalizar algo que já existe."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "De Zero a Um (Zero to One)",
+      "author": {
+        "@type": "Person",
+        "name": "Peter Thiel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://zerotoonebook.com/",
+      "attribution": "Zero to One - Peter Thiel"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico de inovação vertical vs horizontal",
+    "Símbolo de monopólio criativo"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Gestão de Alta Performance",
+  "meta_description": "Os princípios de engenharia aplicados à gestão por Andy Grove, ex-CEO da Intel.",
+  "key_takeaways": [
+    "O output de um gestor é o output de sua equipe mais o output das equipes vizinhas sob sua influência.",
+    "Alavancagem gerencial: focar nas atividades de alto impacto que movem os ponteiros mais significativamente.",
+    "Treinamento e motivação são as duas únicas ferramentas de que um gestor dispõe para melhorar a performance da equipe."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Produção de Manufatura Aplicada à Gestão"
+    },
+    {
+      "level": 1,
+      "text": "O Conceito de Alavancagem Gerencial"
+    }
+  ],
+  "body": "Andy Grove, pioneiro do Vale do Silício, oferece um manual prático sobre como liderar equipes, abordando desde reuniões one-on-one eficazes até a definição de prioridades, tratando o trabalho do conhecimento com a precisão de um processo industrial.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Gestão de Alta Performance",
+      "author": {
+        "@type": "Person",
+        "name": "Andy Grove"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/grove",
+      "attribution": "Intel Archives"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Equação do Output Gerencial"
+  ]
+}

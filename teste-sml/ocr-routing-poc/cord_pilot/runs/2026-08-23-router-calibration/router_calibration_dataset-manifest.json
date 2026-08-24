@@ -1,0 +1,30 @@
+{
+  "class_distribution": {
+    "escalate": 27,
+    "keep_local": 73
+  },
+  "created_at_utc": "2026-08-23T12:07:57.591350+00:00",
+  "dataset_sha256": "b21241ef96d8d42e55b977205f324f192860deb28f5cdc9e0a266e929cf773f0",
+  "external_results": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/runs/2026-08-22-openrouter-gemini37-validation-n100/L-results.json",
+  "external_results_sha256": "afea6c3e9abe3c3d734466f3387a685585f0a9a98be8970972deca6261ef675a",
+  "feature_names": [
+    "status_success",
+    "parsed_output_present",
+    "total_present",
+    "predicted_item_count",
+    "description_missing_count",
+    "quantity_missing_count",
+    "amount_missing_count",
+    "numeric_consistency_available",
+    "numeric_consistency_error",
+    "image_width",
+    "image_height",
+    "image_aspect_ratio"
+  ],
+  "features_use_gold": false,
+  "labels_use_gold": true,
+  "local_results": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/runs/2026-08-22-cord-all796-dora-validation-n100/D-results.json",
+  "local_results_sha256": "29d5be656d6b142b23441b9d5de22d158eca3e3520af803cb09d078daff8e8e6",
+  "n_documents": 100,
+  "status": "oracle_analysis_only"
+}

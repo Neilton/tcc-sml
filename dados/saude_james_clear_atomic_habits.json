@@ -1,0 +1,42 @@
+{
+  "title": "Hábitos Atômicos: A Base Comportamental do Biohacking",
+  "meta_description": "James Clear revela como pequenas mudanças e sistemas consistentes podem reescrever a nossa identidade biológica e comportamental.",
+  "key_takeaways": [
+    "Você não se eleva ao nível dos seus objetivos. Você cai ao nível dos seus sistemas.",
+    "Pequenas melhorias de 1% a cada dia levam a um crescimento exponencial incrível devido ao poder dos juros compostos dos hábitos.",
+    "A mudança de comportamento verdadeira é uma mudança de identidade: o objetivo não é ler um livro, é se tornar um leitor."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os 4 Passos da Formação de Hábitos"
+    },
+    {
+      "level": 2,
+      "text": "O Impacto na Saúde a Longo Prazo"
+    }
+  ],
+  "body": "# Os 4 Passos da Formação de Hábitos\n\nQualquer hábito (seja fazer exercícios, jejuar ou meditar) passa pelo ciclo: Deixa, Desejo, Resposta e Recompensa. Clear propõe tornar a deixa óbvia, o desejo atraente, a resposta fácil e a recompensa satisfatória.\n\n## O Impacto na Saúde a Longo Prazo\nNo biohacking, consistência é tudo. Aplicar as leis de Hábitos Atômicos garante que protocolos complexos (como suplementação diária e ciclo circadiano) se tornem rotinas automáticas, cimentando resultados duradouros.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Hábitos Atômicos",
+      "author": {
+        "@type": "Person",
+        "name": "James Clear"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://jamesclear.com/",
+      "attribution": "James Clear, Atomic Habits"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Curva de Juros Compostos dos Hábitos",
+    "Ciclo do Hábito"
+  ]
+}

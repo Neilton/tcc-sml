@@ -1,0 +1,36 @@
+{
+  "title": "Generated and Suppressed Demand in Engineering Leadership",
+  "meta_description": "Will Larson's insights on technical strategy, focusing on how engineering leaders must balance generated demand with capacity.",
+  "key_takeaways": [
+    "Engineering leadership involves navigating the balance between artificially generated demand and actual team capacity.",
+    "Suppressed demand often hides underlying technical debt that eventually constraints product velocity.",
+    "Effective technical strategy requires acknowledging that you cannot service all requests simultaneously.",
+    "Judgment and creativity remain the most critical components of senior engineering execution."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Architectural Trade-offs in Organizational Capacity"
+    }
+  ],
+  "body": "In evaluating engineering leadership dynamics, Will Larson explores the architectural trade-offs not of systems, but of organizational capacity. The tension between generated demand (new feature requests, top-down initiatives) and suppressed demand (deferred maintenance, technical debt) forces a strategic trade-off: optimizing for short-term product velocity versus long-term platform stability. Systematically suppressing infrastructure investments creates compounding friction that slows future development. Conversely, over-investing in internal tools can starve the product of necessary market features. The architectural solution requires implementing a disciplined triage process that uses engineering judgment to sustainably throttle demand while incrementally paying down structural debt.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Generated and suppressed demand",
+      "author": {
+        "@type": "Person",
+        "name": "Will Larson"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://lethain.com",
+      "attribution": "Lethain"
+    }
+  ],
+  "image_alt_suggestions": []
+}

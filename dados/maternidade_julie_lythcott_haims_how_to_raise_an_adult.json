@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: How to Raise an Adult - Julie Lythcott Haims",
+  "meta_description": "O perigo do hiper-parentalismo e como preparar os filhos para o mundo real.",
+  "key_takeaways": [
+    "Conceito central de Julie Lythcott Haims.",
+    "O perigo do hiper-parentalismo e como preparar os filhos para o mundo real.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "How to Raise an Adult"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Julie Lythcott Haims**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('O perigo do hiper-parentalismo e como preparar os filhos para o mundo real.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "How to Raise an Adult",
+      "author": {
+        "@type": "Person",
+        "name": "Julie Lythcott Haims"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/HowtoRaiseanAdult",
+      "attribution": "Julie Lythcott Haims"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

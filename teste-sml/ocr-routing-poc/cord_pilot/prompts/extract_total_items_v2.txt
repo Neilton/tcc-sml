@@ -1,0 +1,15 @@
+Você recebe uma imagem de um recibo CORD-v1. Extraia somente o total final e os itens primários do menu.
+
+Retorne exatamente um objeto JSON com este formato:
+{"total": "texto exatamente como aparece ou null", "items": [{"description": "texto ou null", "quantity": "texto ou null", "amount": "texto ou null"}]}
+
+Regras:
+- Um item primário é uma linha de produto ou serviço principal. Ignore opções, complementos, tamanhos, observações, descontos, impostos, taxas, subtotais e outras linhas auxiliares.
+- Copie a descrição literalmente como ela aparece no item primário. Não resuma, não traduza, não corrija e não combine itens diferentes.
+- Para cada item, mantenha quantidade e valor somente quando estiverem visíveis na mesma linha ou forem inequivocamente associados a ela; caso contrário use null.
+- Preserve a ordem visual, de cima para baixo, dos itens primários.
+- Para total, use apenas o valor final cobrado. Se não existir um total final visível, use null.
+- Preserve os valores como texto visível no documento; não converta separadores monetários.
+- Não inclua subitens, complementos, descontos, unit_price, itemsubtotal, impostos ou outros campos.
+- Não invente valores e não escreva explicações, Markdown ou texto fora do único JSON.
+- A geração é única; não há tentativa de reparo.

@@ -1,0 +1,51 @@
+{
+  "title": "A Startup Enxuta: Inovação Contínua no Desenvolvimento de Produtos",
+  "meta_description": "A metodologia de Eric Ries para startups e grandes corporações validarem inovações tecnológicas rapidamente através do ciclo construir-medir-aprender.",
+  "key_takeaways": [
+    "O ciclo Construir-Medir-Aprender é o núcleo da inovação ágil.",
+    "O Produto Mínimo Viável (MVP) ajuda a testar hipóteses fundamentais com o mínimo de esforço.",
+    "A aprendizagem validada é a métrica primária de progresso em uma startup."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Abordagem Científica da Inovação"
+    },
+    {
+      "level": 2,
+      "text": "O Ciclo Construir-Medir-Aprender"
+    },
+    {
+      "level": 2,
+      "text": "Pivotar ou Perseverar"
+    }
+  ],
+  "body": "## A Abordagem Científica da Inovação\n\nEric Ries propõe que a criação de novas empresas e produtos pode ser gerenciada sistematicamente. A 'Startup Enxuta' aplica o método científico ao empreendedorismo tecnológico.\n\n## O Ciclo Construir-Medir-Aprender\n\nA meta é transformar ideias em produtos, medir a reação dos clientes e então aprender se é necessário pivotar ou perseverar. A velocidade nesse ciclo é crucial para o sucesso da inovação.\n\n## Pivotar ou Perseverar\n\nBaseado nos dados medidos a partir do MVP, a equipe decide se deve fazer uma mudança estrutural na estratégia (pivot) ou se deve manter o rumo atual (persevere).",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é um MVP?",
+      "answer": "Produto Mínimo Viável é a versão de um novo produto que permite coletar o máximo de aprendizado validado sobre clientes com o mínimo esforço."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Startup Enxuta: Inovação Contínua no Desenvolvimento de Produtos",
+      "author": {
+        "@type": "Person",
+        "name": "Eric Ries"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/lean-startup",
+      "attribution": "Crown Business"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagrama do ciclo Construir-Medir-Aprender",
+    "Exemplo visual de um MVP"
+  ]
+}

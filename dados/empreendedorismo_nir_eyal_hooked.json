@@ -1,0 +1,52 @@
+{
+  "title": "Hooked (Engajado): Como Construir Produtos Formadores de Hábitos",
+  "meta_description": "O modelo 'Hook' (Gancho) de Nir Eyal explica a psicologia por trás da tecnologia viciante e como as startups podem engajar usuários diariamente.",
+  "key_takeaways": [
+    "O sucesso a longo prazo depende de formar hábitos não remunerados nos usuários.",
+    "O modelo Hook possui quatro etapas: Gatilho, Ação, Recompensa Variável e Investimento.",
+    "Gatilhos internos (emoções) são o objetivo final, substituindo os gatilhos externos (notificações).",
+    "Recompensas devem ser variáveis para ativar a dopamina (o princípio da máquina caça-níqueis)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Modelo do Gancho"
+    },
+    {
+      "level": 2,
+      "text": "A Magia das Recompensas Variáveis"
+    },
+    {
+      "level": 2,
+      "text": "O Investimento do Usuário"
+    }
+  ],
+  "body": "# O Modelo do Gancho\n\nNir Eyal estudou os produtos de software mais bem-sucedidos da década (como Instagram e Twitter) e destilou a sua psicologia. O Modelo do Gancho é um ciclo pelo qual o produto conduz o usuário até que o uso se torne instintivo, como roer unhas ao ficar ansioso.\n\n## A Magia das Recompensas Variáveis\n\nA ciência mostra que o cérebro anseia pelo imprevisível. Se a recompensa de abrir um aplicativo for sempre a mesma, ficamos entediados. As startups usam 'Recompensas Variáveis' (como o feed infinito de redes sociais) para manter o usuário sempre buscando a próxima novidade emocionante.\n\n## O Investimento do Usuário\n\nO passo final do gancho é o Investimento. Ao fazer o usuário colocar esforço no app (criar um perfil, subir fotos, conseguir seguidores), o aplicativo torna-se mais valioso para ele, aumentando fortemente o custo de mudança para um concorrente.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que são gatilhos internos?",
+      "answer": "Emoções, frequentemente negativas, que disparam o uso de um produto. Exemplo: tédio faz você abrir o Instagram; incerteza faz você abrir o Google."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Hooked (Engajado): Construindo Hábitos",
+      "author": {
+        "@type": "Person",
+        "name": "Nir Eyal"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.nirandfar.com/hooked/",
+      "attribution": "Hooked - Nir Eyal"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagrama do Modelo Hook",
+    "Pessoa olhando o celular ilustrando hábitos"
+  ]
+}

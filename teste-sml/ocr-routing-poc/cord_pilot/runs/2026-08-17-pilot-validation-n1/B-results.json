@@ -1,0 +1,133 @@
+{
+  "arm": "B",
+  "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+  "flow": "imagem→Qwen3-VL multimodal",
+  "load_seconds": 7.345941037998273,
+  "memory": [
+    {
+      "monotonic_seconds": 27143.412919882,
+      "nvml_used_bytes": 2737831936,
+      "stage": "before_load",
+      "torch_allocated_bytes": 0,
+      "torch_max_allocated_bytes": 0,
+      "torch_max_reserved_bytes": 0,
+      "torch_reserved_bytes": 0
+    },
+    {
+      "monotonic_seconds": 27161.507948167,
+      "nvml_used_bytes": 7222591488,
+      "stage": "after_load",
+      "torch_allocated_bytes": 4312012288,
+      "torch_max_allocated_bytes": 4312012288,
+      "torch_max_reserved_bytes": 4313841664,
+      "torch_reserved_bytes": 4313841664
+    },
+    {
+      "monotonic_seconds": 27191.437363159,
+      "nvml_used_bytes": 7564427264,
+      "stage": "after_generation:cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "torch_allocated_bytes": 4325661696,
+      "torch_max_allocated_bytes": 4621810176,
+      "torch_max_reserved_bytes": 4651483136,
+      "torch_reserved_bytes": 4651483136
+    },
+    {
+      "monotonic_seconds": 27191.774637105,
+      "nvml_used_bytes": 7241465856,
+      "stage": "after_release",
+      "torch_allocated_bytes": 4325661696,
+      "torch_max_allocated_bytes": 4621810176,
+      "torch_max_reserved_bytes": 4651483136,
+      "torch_reserved_bytes": 4328521728
+    }
+  ],
+  "not_evidence_for": "OCR textual→SLM",
+  "pilot_status": "exploratory_preliminary",
+  "predictions": [
+    {
+      "arm": "B",
+      "device_audit": {
+        "buffer_devices": {
+          "cuda:0": 3
+        },
+        "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+        "hf_device_map": {},
+        "parameter_devices": {
+          "cuda:0": 713
+        },
+        "passed": true,
+        "tensor_devices": {
+          "attention_mask": "cuda:0",
+          "image_grid_thw": "cuda:0",
+          "input_ids": "cuda:0",
+          "mm_token_type_ids": "cuda:0",
+          "pixel_values": "cuda:0"
+        }
+      },
+      "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "error": null,
+      "generation_seconds": 29.798433249998197,
+      "included_in_denominator": true,
+      "memory_during_generation": {
+        "monotonic_seconds": 27185.305902153,
+        "nvml_used_bytes": 7567572992,
+        "sample_count": 208,
+        "stage": "during_generation",
+        "torch_allocated_bytes": 4515317248,
+        "torch_max_allocated_bytes": 4621810176,
+        "torch_max_reserved_bytes": 4651483136,
+        "torch_reserved_bytes": 4651483136
+      },
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "26,000",
+            "description": "CHOCOLATE ECLAIR",
+            "quantity": "2"
+          }
+        ],
+        "total": "26,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "26,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "26,000"
+              },
+              "description": "CHOCOLATE ECLAIR",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "26,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "26,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=50:ground_truth",
+        "image_sha256": "8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 50,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\n  \"total\": \"26,000\",\n  \"items\": [\n    {\n      \"description\": \"CHOCOLATE ECLAIR\",\n      \"quantity\": \"2\",\n      \"amount\": \"26,000\"\n    }\n  ]\n}",
+      "status": "success"
+    }
+  ],
+  "run_status": "complete"
+}

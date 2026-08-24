@@ -1,0 +1,27 @@
+﻿FIELD COUNTS
+- PAGEREF: 2
+- PAGE: 2
+
+EXAMPLES
+
+[PAGEREF]
+  - PAGEREF _2et92p0 \h
+  - PAGEREF _1t3h5sf \h
+
+[PAGE]
+  - PAGE
+  - PAGE
+
+PER-PART DETAILS
+
+== word/document.xml ==
+- PAGEREF _2et92p0 \h
+- PAGEREF _1t3h5sf \h
+
+== word/header6.xml ==
+- PAGE
+
+== word/header7.xml ==
+- PAGE
+
+REMINDER

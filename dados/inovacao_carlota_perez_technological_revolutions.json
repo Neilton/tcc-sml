@@ -1,0 +1,51 @@
+{
+  "title": "Revoluções Tecnológicas e Capital Financeiro",
+  "meta_description": "Carlota Perez apresenta a dinâmica dos ciclos de revolução tecnológica, divididos nas fases de instalação e de implantação, mediados por crises financeiras.",
+  "key_takeaways": [
+    "O desenvolvimento tecnológico ocorre em grandes ondas (cerca de 50 anos) desencadeadas por revoluções.",
+    "Cada ciclo possui duas metades: a Instalação (domínio do capital financeiro) e a Implantação (domínio do capital produtivo).",
+    "O ponto de virada entre essas duas metades é quase sempre marcado por uma bolha e uma crise financeira severa."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os Grandes Ciclos Tecnológicos"
+    },
+    {
+      "level": 2,
+      "text": "Fase de Instalação e Bolhas Financeiras"
+    },
+    {
+      "level": 2,
+      "text": "Fase de Implantação e a Idade de Ouro"
+    }
+  ],
+  "body": "## Os Grandes Ciclos Tecnológicos\n\nPerez traça 5 revoluções desde a industrial (Mecanização, Vapor e Ferrovias, Eletricidade e Aço, Automóvel e Petróleo, TI e Telecomunicações), observando um padrão previsível.\n\n## Fase de Instalação e Bolhas Financeiras\n\nNo início de uma nova tecnologia, o capital financeiro (capital de risco) lidera, investindo pesadamente, criando frenesi e, inevitavelmente, uma bolha especulativa que estoura.\n\n## Fase de Implantação e a Idade de Ouro\n\nApós o crash, o Estado intervém, regula, e o capital produtivo toma a frente, espalhando os benefícios da nova tecnologia por toda a economia, gerando décadas de estabilidade e crescimento.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Onde estamos no ciclo atual?",
+      "answer": "Segundo a teoria de Perez, a crise de 2008 marcou o ponto de virada da Era da Informação, e deveríamos estar entrando em uma fase de implantação (uma Idade de Ouro tecnológica), caso as regulações e as políticas do Estado sejam adequadas."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Revoluções Tecnológicas e Capital Financeiro",
+      "author": {
+        "@type": "Person",
+        "name": "Carlota Perez"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/carlota-perez",
+      "attribution": "Edward Elgar Publishing"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico mostrando a curva em S de uma revolução tecnológica",
+    "Ilustração de uma bolha financeira estourando"
+  ]
+}

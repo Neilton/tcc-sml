@@ -1,0 +1,41 @@
+{
+  "title": "Saia da Crise",
+  "meta_description": "A filosofia de gestão da qualidade de W. Edwards Deming, que transformou a indústria japonesa pós-guerra.",
+  "key_takeaways": [
+    "A qualidade deve ser embutida no processo de design e produção, e não apenas inspecionada no final.",
+    "A gestão é responsável pela maior parte dos problemas de qualidade (o sistema), e não o trabalhador individual.",
+    "O ciclo PDCA (Plan-Do-Check-Act) é essencial para a melhoria contínua (Kaizen)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os 14 Pontos de Deming"
+    },
+    {
+      "level": 1,
+      "text": "Doenças Mortais da Gestão"
+    }
+  ],
+  "body": "W. Edwards Deming é o pai da gestão da qualidade total. Suas ideias sobre estatística e comportamento humano provaram que melhorar a qualidade automaticamente reduz custos e aumenta a produtividade.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Saia da Crise",
+      "author": {
+        "@type": "Person",
+        "name": "W. Edwards Deming"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/deming",
+      "attribution": "The Deming Institute"
+    }
+  ],
+  "image_alt_suggestions": [
+    "O Ciclo PDCA (Plan, Do, Check, Act)"
+  ]
+}

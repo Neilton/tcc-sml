@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://teste-sml.local/cord-pilot/cord_pilot_record.schema.json",
+  "title": "CORD-v1 exploratory pilot manifest record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "document_id", "source", "source_homepage", "license", "original_split",
+    "image_id", "source_image_id", "physical_ordinal", "image_sha256", "physical_split", "parquet_relpath", "parquet_file",
+    "parquet_sha256", "parquet_row_index", "row_group", "row_offset", "gold_ref", "ground_truth_sha256",
+    "normalized_gold", "gold_derivation", "target_scope", "pilot_status",
+    "exclusion_reason", "duplicate_group_id", "eligible", "materializer_version", "materializer_sha256", "provenance"
+  ],
+  "properties": {
+    "document_id": {"type": "string", "pattern": "^cord-v1:(train|validation|test):[0-9]+:[a-f0-9]{64}$"},
+    "source": {"const": "naver-clova-ix/cord-v1"},
+    "source_homepage": {"const": "https://github.com/clovaai/cord"},
+    "license": {"const": "CC-BY-4.0"},
+    "original_split": {"enum": ["train", "validation", "test"]},
+    "image_id": {"type": "integer", "minimum": 0},
+    "source_image_id": {"type": ["string", "integer", "null"]},
+    "physical_ordinal": {"type": "integer", "minimum": 0},
+    "image_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "physical_split": {"enum": ["train", "validation", "test"]},
+    "parquet_relpath": {"type": "string", "pattern": "^data/.+\\.parquet$"},
+    "parquet_file": {"type": "string", "pattern": "\\.parquet$"},
+    "parquet_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "parquet_row_index": {"type": "integer", "minimum": 0},
+    "row_group": {"type": "integer", "minimum": 0},
+    "row_offset": {"type": "integer", "minimum": 0},
+    "gold_ref": {"type": "string", "minLength": 1},
+    "ground_truth_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "gold_derivation": {"const": "cord-v1"},
+    "target_scope": {"const": "total+items/menu"},
+    "pilot_status": {"const": "exploratory_preliminary"},
+    "exclusion_reason": {"type": ["string", "null"]},
+    "duplicate_group_id": {"type": ["string", "null"]},
+    "eligible": {"type": "boolean"},
+    "materializer_version": {"const": "cord-pilot-materializer/2"},
+    "materializer_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["raw_root", "original_parquet_unchanged"],
+      "properties": {
+        "raw_root": {"type": "string", "minLength": 1},
+        "original_parquet_unchanged": {"const": true}
+      }
+    },
+    "normalized_gold": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["gold_derivation", "scope", "total", "total_present", "items", "items_present"],
+      "properties": {
+        "gold_derivation": {"const": "cord-v1"},
+        "scope": {"const": "total+items/menu"},
+        "total": {"$ref": "#/$defs/money"},
+        "total_present": {"type": "boolean"},
+        "items_present": {"type": "boolean"},
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["description", "quantity", "amount"],
+            "properties": {
+              "description": {"type": ["string", "null"]},
+              "quantity": {"type": ["string", "null"]},
+              "amount": {"$ref": "#/$defs/money"}
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "money": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["raw_value", "normalized_value", "numeric_value", "normalization_error", "applicable", "numeric_applicable"],
+      "properties": {
+        "raw_value": {"type": ["string", "null"]},
+        "normalized_value": {"type": ["string", "null"]},
+        "numeric_value": {"type": ["string", "null"]},
+        "normalization_error": {"type": ["string", "null"]},
+        "applicable": {"type": "boolean"},
+        "numeric_applicable": {"type": "boolean"}
+      }
+    }
+  }
+}

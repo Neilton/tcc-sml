@@ -1,0 +1,35 @@
+{
+  "title": "Shipyard: How We Built Slack's Next-Generation EC2 Platform",
+  "meta_description": "An architectural deep dive into Slack's transition from traditional configuration management to a modern, immutable deployment platform built on golden images and isolated provisioning phases.",
+  "key_takeaways": [
+    "Slack migrated from centralized configuration management to an artifact-driven deployment model (Shipyard).",
+    "A Layered Image Model separates platform-level global infrastructure from service-specific logic.",
+    "Instance preparation is split into two distinct phases: Baking (packages) and Provisioning (runtime secrets/metadata).",
+    "Immutable infrastructure leads to faster, more predictable instance launches and reduced customer impact from changes."
+  ],
+  "headings": [
+    {"level": 1, "text": "Shipyard: How We Built Slack's Next-Generation EC2 Platform"},
+    {"level": 2, "text": "The Layered Image Architecture"},
+    {"level": 2, "text": "Separation of Concerns: Baking vs. Provisioning"}
+  ],
+  "body": "# Shipyard: How We Built Slack's Next-Generation EC2 Platform\n\nTo improve reliability and deployment speed, Slack engineering overhauled its EC2 infrastructure platform, moving away from traditional configuration management at runtime toward a system focused on build pipelines and deployable artifacts known as **Shipyard**.\n\n## Architectural Trade-offs\n\n### 1. Traditional Configuration Management vs. Immutable Artifacts\n- **Previous Architecture**: Relying on runtime configuration management scripts meant instances could fail to boot or behave unpredictably due to transient network issues or drift in dependencies during scale-up.\n- **New Architecture (Shipyard)**: Shifts the paradigm to a build-time focus. By creating deployable artifacts (Amazon Machine Images - AMIs) ahead of time, the platform guarantees a \"known-good\" state. The trade-off requires a heavier upfront CI/CD pipeline to bake images, but guarantees deterministic, fast, and safe runtime scaling.\n\n### 2. The Layered Image Model\nTaking inspiration from Docker's layered file systems, Shipyard introduces a layered AMI approach:\n- **Golden Base Image**: Maintained by the platform team, containing global infrastructure requirements, agents, and security patches.\n- **Service Images**: Service teams build their specific application logic on top of the golden image.\n- **Trade-off**: This creates a strong separation of concerns and reduces the blast radius of platform changes, though it introduces a dependency chain where base image updates must propagate to downstream service images.\n\n### 3. Baking vs. Provisioning Phases\nInstance preparation is strictly decoupled into two phases:\n- **Baking**: Heavy operations like package installation and compiling dependencies happen during the AMI build.\n- **Provisioning**: Lightweight, environment-specific configurations (like fetching AWS KMS secrets or regional discovery metadata) occur at boot time.\n- **Trade-off**: Pushing heavy lifting to the baking phase reduces instance boot times drastically, allowing for highly responsive auto-scaling at the cost of longer application build times.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Shipyard: How We Built Slack's Next-Generation EC2 Platform",
+      "author": {
+        "@type": "Person",
+        "name": "Archie Gunasekara"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://slack.engineering/shipyard-how-we-built-slacks-next-generation-ec2-platform/",
+      "attribution": "Slack Engineering"
+    }
+  ],
+  "image_alt_suggestions": []
+}

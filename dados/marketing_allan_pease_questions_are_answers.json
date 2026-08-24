@@ -1,0 +1,51 @@
+{
+  "title": "Questions Are the Answers",
+  "meta_description": "Allan Pease's proven techniques for network marketing success and mastering the art of asking the right questions.",
+  "key_takeaways": [
+    "Telling is not selling; asking questions allows the prospect to sell themselves.",
+    "Find the prospect's Primary Motivating Factor (PMF).",
+    "Use the Law of Averages to your advantage\u2014it's a numbers game."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Five Golden Rules of Success"
+    },
+    {
+      "level": 2,
+      "text": "The Primary Motivating Factor"
+    },
+    {
+      "level": 2,
+      "text": "Solid Presenting"
+    }
+  ],
+  "body": "In *Questions Are the Answers*, Allan Pease maps out the mathematics and psychology of direct selling and network marketing. He stresses the 'Law of Averages'\u2014if you speak to enough people, a certain percentage will always say yes. However, to improve your conversion rate, you must stop 'telling' your prospect why your product is great. Instead, ask carefully crafted questions to uncover their Primary Motivating Factor (PMF). Once they articulate their own problem and desire, your product naturally becomes their solution.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is the Primary Motivating Factor?",
+      "answer": "The core, emotional reason why a person would want to buy a product or join a business opportunity."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Questions Are the Answers",
+      "author": {
+        "@type": "Person",
+        "name": "Allan Pease"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://peaseinternational.com/",
+      "attribution": "Allan Pease International"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A salesperson asking questions",
+    "Allan Pease presentation on body language"
+  ]
+}

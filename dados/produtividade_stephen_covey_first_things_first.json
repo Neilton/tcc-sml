@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: First Things First - Stephen Covey",
+  "meta_description": "Matriz de gerenciamento de tempo (Urgente vs Importante) para focar na matriz Quadrante II (Importante, Não Urgente).",
+  "key_takeaways": [
+    "Conceito central de Stephen Covey.",
+    "Matriz de gerenciamento de tempo (Urgente vs Importante) para focar na matriz Quadrante II (Importante, Não Urgente).",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "First Things First"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Stephen Covey**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('Matriz de gerenciamento de tempo (Urgente vs Importante) para focar na matriz Quadrante II (Importante, Não Urgente).') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "First Things First",
+      "author": {
+        "@type": "Person",
+        "name": "Stephen Covey"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/FirstThingsFirst",
+      "attribution": "Stephen Covey"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

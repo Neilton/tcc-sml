@@ -1,0 +1,46 @@
+{
+  "title": "True North (Descubra Seu Verdadeiro Norte)",
+  "meta_description": "Bill George apresenta um programa para descobrir a liderança autêntica, focando na autoconsciência e nos valores fundamentais.",
+  "key_takeaways": [
+    "Liderança autêntica não é tentar ser outra pessoa, mas ser sua melhor versão.",
+    "O 'Verdadeiro Norte' é o ponto interno que o orienta na vida: seus valores mais sagrados.",
+    "Transformar a 'História de Vida' no principal guia de sua liderança."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Descobrindo a Liderança Autêntica"
+    },
+    {
+      "level": 2,
+      "text": "A Bússola Interna e os Valores Pessoais"
+    }
+  ],
+  "body": "Bill George mostra que ninguém nasce líder. Os grandes líderes constroem seu caminho através do autoconhecimento, encontrando seu 'Verdadeiro Norte'. Eles lideram com o coração e a mente, focando em relacionamentos profundos e consistentes com a equipe.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'Verdadeiro Norte'?",
+      "answer": "Refere-se ao conjunto de valores, crenças e princípios que orientam o propósito mais profundo de uma pessoa na vida."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: True North",
+      "author": {
+        "@type": "Person",
+        "name": "Bill George"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.billgeorge.org/",
+      "attribution": "Bill George Official"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Uma bússola apontando para o 'Verdadeiro Norte'"
+  ]
+}

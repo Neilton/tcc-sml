@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: The Book You Wish Your Parents Had Read - Philippa Perry",
+  "meta_description": "Como construir laços fortes, reparando rupturas e entendendo os próprios gatilhos.",
+  "key_takeaways": [
+    "Conceito central de Philippa Perry.",
+    "Como construir laços fortes, reparando rupturas e entendendo os próprios gatilhos.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Book You Wish Your Parents Had Read"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Philippa Perry**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('Como construir laços fortes, reparando rupturas e entendendo os próprios gatilhos.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Book You Wish Your Parents Had Read",
+      "author": {
+        "@type": "Person",
+        "name": "Philippa Perry"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/TheBookYouWishYourParentsHadRead",
+      "attribution": "Philippa Perry"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

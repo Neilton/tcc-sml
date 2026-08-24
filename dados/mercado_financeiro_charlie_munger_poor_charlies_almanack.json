@@ -1,0 +1,42 @@
+{
+  "title": "O Almanaque de Pobre Charlie: Modelos Mentais",
+  "meta_description": "Entenda como a mente de Charlie Munger funciona usando um arcabouço de modelos mentais para tomar melhores decisões de investimento e vida.",
+  "key_takeaways": [
+    "Desenvolva um 'sistema de rede de modelos mentais' (latticework of mental models) baseando-se em múltiplas disciplinas.",
+    "Inverta, sempre inverta: para resolver problemas difíceis, pense em como piorá-los e evite isso.",
+    "Evite a estupidez profunda em vez de buscar a inteligência excepcional."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Multidisciplinaridade e Modelos Mentais"
+    }
+  ],
+  "body": "Charlie Munger, parceiro histórico de Warren Buffett, atribui grande parte do seu sucesso financeiro não à pura inteligência, mas a possuir um conjunto amplo de modelos mentais derivados de diversas disciplinas — biologia, história, psicologia, matemática e física. No 'O Almanaque de Pobre Charlie', ele explica que não se deve ser o 'homem com um martelo', para o qual tudo parece um prego. Uma forte ênfase é colocada na psicologia humana (especialmente os vieses cognitivos e a psicologia de erros de julgamento).",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é um modelo mental?",
+      "answer": "É uma representação de como algo funciona no mundo. Usar muitos modelos ajuda a ter uma visão clara e evitar armadilhas cognitivas."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Almanaque de Pobre Charlie",
+      "author": {
+        "@type": "Person",
+        "name": "Charlie Munger"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poor_Charlie%27s_Almanack",
+      "attribution": "Charlie Munger"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Rede de conhecimentos interligados formando modelos mentais"
+  ]
+}

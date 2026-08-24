@@ -1,0 +1,52 @@
+{
+  "title": "A Principal Razão do Sucesso das Startups (The Single Biggest Reason Why Startups Succeed)",
+  "meta_description": "Análise de Bill Gross sobre os 5 fatores que determinam o sucesso ou fracasso de uma startup, com destaque para a importância vital do Timing.",
+  "key_takeaways": [
+    "O fator número um para o sucesso de uma startup é o 'Timing' (momento certo).",
+    "Ideia, equipe, modelo de negócios e financiamento são importantes, mas não superam estar no mercado na hora certa.",
+    "Ter uma ideia brilhante no momento errado (quando os clientes não estão prontos) frequentemente resulta em fracasso.",
+    "A banda larga em 2005 ajudou o YouTube a escalar, o que não teria sido possível em 1999."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Pesquisa de Gross"
+    },
+    {
+      "level": 2,
+      "text": "Os 5 Fatores de Sucesso"
+    },
+    {
+      "level": 2,
+      "text": "A Soberania do Timing"
+    }
+  ],
+  "body": "# A Pesquisa de Gross\n\nBill Gross, fundador da Idealab (a primeira incubadora de startups), analisou dados de 200 empresas para entender o que realmente determina o sucesso de um negócio. O resultado surpreendeu até ele.\n\n## Os 5 Fatores de Sucesso\n\nEle avaliou: Ideia, Equipe/Execução, Modelo de Negócios, Financiamento e Timing. A Equipe parecia ser o mais crítico, e de fato ficou em segundo lugar. O Modelo de Negócios ficou mais para trás, indicando que modelos podem ser ajustados depois.\n\n## A Soberania do Timing\n\nO Timing superou todos os outros fatores por ampla margem. Airbnb foi lançado no pico da recessão americana, quando as pessoas precisavam de renda extra. O sucesso não foi apenas por causa de sua excelente execução, mas porque o mercado estava sociologicamente e economicamente pronto para adotar o produto.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Quais são os 5 fatores analisados por Bill Gross?",
+      "answer": "Ideia, Equipe/Execução, Modelo de Negócios, Financiamento e Timing."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Principal Razão do Sucesso das Startups",
+      "author": {
+        "@type": "Person",
+        "name": "Bill Gross"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.ted.com/talks/bill_gross_the_single_biggest_reason_why_startups_succeed",
+      "attribution": "TED - Bill Gross"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico com o timing superando outros fatores",
+    "Bill Gross no palco do TED"
+  ]
+}

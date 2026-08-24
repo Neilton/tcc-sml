@@ -1,0 +1,41 @@
+{
+  "title": "O Futuro da Administração",
+  "meta_description": "A visão de Gary Hamel sobre a necessidade de inovar o próprio modelo de gestão para sobreviver no século XXI.",
+  "key_takeaways": [
+    "A inovação em gestão (como as empresas são administradas) cria uma vantagem competitiva mais duradoura do que a inovação de produto ou processo.",
+    "O modelo de gestão industrial (focado em controle e eficiência) está obsoleto na era da criatividade.",
+    "Organizações devem ser redesenhadas para maximizar a contribuição humana, a adaptabilidade e a paixão."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Inovação em Gestão"
+    },
+    {
+      "level": 1,
+      "text": "Desmontando a Burocracia"
+    }
+  ],
+  "body": "Gary Hamel argumenta que a vantagem competitiva do futuro não virá de novos produtos ou novos modelos de negócios, mas de uma nova forma de administrar o trabalho humano, superando a estrutura hierárquica e burocrática herdada da Revolução Industrial.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Futuro da Administração",
+      "author": {
+        "@type": "Person",
+        "name": "Gary Hamel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/hamel",
+      "attribution": "Management Lab"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Pirâmide de hierarquia vs Rede descentralizada"
+  ]
+}

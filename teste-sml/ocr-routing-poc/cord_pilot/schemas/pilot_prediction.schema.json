@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://teste-sml.local/cord-pilot/pilot_prediction.schema.json",
+  "title": "CORD-v1 pilot prediction: total and primary menu items only",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["total", "items"],
+  "properties": {
+    "total": {"type": ["string", "null"]},
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["description", "quantity", "amount"],
+        "properties": {
+          "description": {"type": ["string", "null"]},
+          "quantity": {"type": ["string", "null"]},
+          "amount": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}
+

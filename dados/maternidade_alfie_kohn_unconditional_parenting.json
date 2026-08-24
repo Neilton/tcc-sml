@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Unconditional Parenting - Alfie Kohn",
+  "meta_description": "Por que punições e recompensas falham, e o poder do amor incondicional.",
+  "key_takeaways": [
+    "Conceito central de Alfie Kohn.",
+    "Por que punições e recompensas falham, e o poder do amor incondicional.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Unconditional Parenting"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Alfie Kohn**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('Por que punições e recompensas falham, e o poder do amor incondicional.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Unconditional Parenting",
+      "author": {
+        "@type": "Person",
+        "name": "Alfie Kohn"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/UnconditionalParenting",
+      "attribution": "Alfie Kohn"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Start With Why: How Great Leaders Inspire Everyone to Take Action",
+  "meta_description": "Discover Simon Sinek's Golden Circle framework and how starting with 'Why' builds intense brand loyalty.",
+  "key_takeaways": [
+    "People don't buy what you do; they buy why you do it.",
+    "The Golden Circle consists of Why, How, and What.",
+    "Inspiring companies communicate from the inside out (starting with Why)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Golden Circle"
+    },
+    {
+      "level": 2,
+      "text": "Why vs What"
+    },
+    {
+      "level": 2,
+      "text": "The Biology of Decision Making"
+    }
+  ],
+  "body": "Simon Sinek's *Start With Why* is a cornerstone of modern brand positioning. Sinek introduces the 'Golden Circle' concept, explaining that while every company knows *What* they do, and some know *How* they do it, very few know *Why* they do it. The 'Why' is the core belief or purpose. Sinek argues that the most inspiring and successful brands (like Apple) communicate from the inside out. They start with their 'Why', which connects directly with the limbic brain\u2014the part responsible for feelings, trust, and decision-making.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is the Golden Circle?",
+      "answer": "A concept by Simon Sinek focusing on three levels of communication: Why (purpose), How (process), and What (result)."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Start With Why: How Great Leaders Inspire Everyone to Take Action",
+      "author": {
+        "@type": "Person",
+        "name": "Simon Sinek"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://simonsinek.com/",
+      "attribution": "Simon Sinek Inc."
+    }
+  ],
+  "image_alt_suggestions": [
+    "The Golden Circle graphic showing Why, How, What",
+    "Simon Sinek giving a TED Talk"
+  ]
+}

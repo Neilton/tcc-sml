@@ -1,0 +1,46 @@
+{
+  "title": "Multipliers (Multiplicadores)",
+  "meta_description": "Liz Wiseman explora as diferenças entre os líderes 'Multiplicadores', que ampliam a inteligência das equipes, e os 'Diminuidores', que drenam o talento.",
+  "key_takeaways": [
+    "Multiplicadores são líderes que extraem todo o potencial e inteligência de sua equipe.",
+    "Diminuidores são líderes que, embora muitas vezes inteligentes, sufocam a capacidade de suas equipes.",
+    "Fazer as perguntas certas é mais importante para um líder multiplicador do que dar todas as respostas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Dinâmica Multiplicador vs. Diminuidor"
+    },
+    {
+      "level": 2,
+      "text": "As Cinco Disciplinas do Multiplicador"
+    }
+  ],
+  "body": "Wiseman identificou que alguns líderes conseguem fazer suas equipes entregarem o dobro de resultados com o mesmo número de pessoas. Esses 'Multiplicadores' criam inteligência nos outros, atraem talentos, dão autonomia para decisões e geram um ambiente de crescimento contínuo.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é um Multiplicador Acidental?",
+      "answer": "É um líder que tem a intenção de ajudar e desenvolver sua equipe, mas cujas ações acabam por ter um efeito diminuidor de talento, como microgerenciamento por excesso de zelo."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Multipliers",
+      "author": {
+        "@type": "Person",
+        "name": "Liz Wiseman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://thewisemangroup.com/",
+      "attribution": "The Wiseman Group"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Comparação visual entre um líder Multiplicador e um Diminuidor"
+  ]
+}

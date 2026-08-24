@@ -1,0 +1,51 @@
+{
+  "title": "Mover-se em Liberdade: A Abordagem Pikler",
+  "meta_description": "Princípios de Emmi Pikler sobre o desenvolvimento motor autônomo e a importância do vínculo respeitoso durante os cuidados diários.",
+  "key_takeaways": [
+    "O bebê tem a capacidade inata de se desenvolver motoramente por si só, sem a necessidade de intervenção do adulto (como segurar pelas mãos para andar).",
+    "Os momentos de cuidado (troca, banho, alimentação) são as principais oportunidades para estabelecer um vínculo profundo e respeitoso.",
+    "Um ambiente seguro permite que a criança explore e ganhe consciência corporal no seu próprio ritmo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Pedagogia Pikler"
+    },
+    {
+      "level": 2,
+      "text": "Desenvolvimento Motor Autônomo"
+    },
+    {
+      "level": 2,
+      "text": "Os Cuidados Diários como Vínculo"
+    }
+  ],
+  "body": "# Mover-se em Liberdade\n\nA pediatra húngara Emmi Pikler revolucionou os cuidados com bebês em instituições ao demonstrar que o desenvolvimento motor saudável ocorre naturalmente e em seu próprio ritmo, caso o adulto não interfira posicionando a criança artificialmente. Paralelamente, ela destacou que a presença integral do cuidador durante os momentos de troca de fraldas e alimentação constrói a base da segurança emocional do bebê.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Devo colocar meu bebê de bruços se ele ainda não sabe virar sozinho?",
+      "answer": "Segundo Pikler, não. O bebê deve ficar de costas até que descubra por si mesmo como rolar para ficar de bruços."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Mover-se em Liberdade: A Abordagem Pikler",
+      "author": {
+        "@type": "Person",
+        "name": "Emmi Pikler"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Emmi_Pikler",
+      "attribution": "Emmi Pikler - Instituto Lóczy"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Bebê rolando sozinho no chão",
+    "Educador trocando a fralda e mantendo contato visual com o bebê"
+  ]
+}

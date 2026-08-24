@@ -1,0 +1,531 @@
+{
+  "file": "\\\\wsl.localhost\\Ubuntu-24.04\\home\\neilton\\dev\\tcc-sml\\material-apoio\\tcc\\TCC_Neilton_MBA_USP_2026 - primeira-revisao-v2-economia-inferencia-2026-08-16.docx",
+  "bytes": 625285,
+  "paragraphs": 322,
+  "nonempty": 228,
+  "body_words": 10753,
+  "table_words": 1531,
+  "tables": 20,
+  "inline_shapes": 1,
+  "drawings_xml": 13,
+  "explicit_page_breaks": 7,
+  "sections_count": 3,
+  "sections_geometry": [
+    {
+      "w_in": 8.26,
+      "h_in": 11.69,
+      "left": 1.18,
+      "right": 1.18,
+      "top": 0.98,
+      "bottom": 0.98,
+      "header": 0.49,
+      "footer": 0.49
+    },
+    {
+      "w_in": 8.26,
+      "h_in": 11.69,
+      "left": 1.18,
+      "right": 0.79,
+      "top": 1.18,
+      "bottom": 0.79,
+      "header": 0.49,
+      "footer": 0.49
+    },
+    {
+      "w_in": 8.26,
+      "h_in": 11.69,
+      "left": 1.18,
+      "right": 0.79,
+      "top": 1.18,
+      "bottom": 0.79,
+      "header": 0.49,
+      "footer": 0.49
+    }
+  ],
+  "styles": {
+    "normal": 300,
+    "Heading 1": 4,
+    "Heading 2": 13,
+    "Heading 3": 5
+  },
+  "fonts_chars": {
+    "Arial": 42602,
+    "inherited": 27418
+  },
+  "sizes_chars": {
+    "22.0": 25,
+    "14.0": 90,
+    "inherited": 28919,
+    "11.0": 40841,
+    "13.0": 75,
+    "9.0": 70
+  },
+  "alignments": {
+    "LEFT (0)": 3,
+    "None": 138,
+    "CENTER (1)": 61,
+    "JUSTIFY (3)": 120
+  },
+  "line_spacings": {
+    "1.15": 297,
+    "None": 25
+  },
+  "first_line_indents": {
+    "0": 10,
+    "None": 296,
+    "-228600": 15,
+    "450215": 1
+  },
+  "headings": [
+    [
+      84,
+      "RESUMO",
+      "normal"
+    ],
+    [
+      93,
+      "ABSTRACT",
+      "normal"
+    ],
+    [
+      100,
+      "SUMÁRIO",
+      "normal"
+    ],
+    [
+      103,
+      "1 INTRODUÇÃO",
+      "Heading 1"
+    ],
+    [
+      104,
+      "Contextualização",
+      "Heading 2"
+    ],
+    [
+      110,
+      "Justificativa e motivação",
+      "Heading 2"
+    ],
+    [
+      119,
+      "Questão de pesquisa e objetivos",
+      "Heading 2"
+    ],
+    [
+      129,
+      "FUNDAMENTAÇÃO TEÓRICA",
+      "Heading 1"
+    ],
+    [
+      130,
+      "2.1 Inteligência Artificial Generativa",
+      "normal"
+    ],
+    [
+      135,
+      "2.2 Large Language Models (LLMs)",
+      "normal"
+    ],
+    [
+      139,
+      "2.2.1 Modelos Proprietários",
+      "normal"
+    ],
+    [
+      144,
+      "2.2.2 Modelos de pesos abertos",
+      "normal"
+    ],
+    [
+      150,
+      "2.3 Small Language Models (SLMs)",
+      "normal"
+    ],
+    [
+      155,
+      "2.4 Arquiteturas Modulares e Técnicas de Otimização",
+      "normal"
+    ],
+    [
+      157,
+      "2.4.1 Fine-tuning e QLoRA",
+      "normal"
+    ],
+    [
+      160,
+      "2.4.2 Cascatas de Modelos e Roteamento Inteligente",
+      "normal"
+    ],
+    [
+      166,
+      "2.5 Trade-offs entre LLMs e SLMs: síntese comparativa",
+      "Heading 3"
+    ],
+    [
+      172,
+      "2.7 Economia de inferência como enquadramento operacional",
+      "Heading 2"
+    ],
+    [
+      176,
+      "Quadro conceitual — hipótese/meta versus evidência observada",
+      "Heading 3"
+    ],
+    [
+      178,
+      "2.8 Evidência externa e posicionamento",
+      "Heading 2"
+    ],
+    [
+      180,
+      "2.8.1 Posicionamento conceitual",
+      "Heading 3"
+    ],
+    [
+      181,
+      "2.8.2 Benchmarks de fornecedor — não comparáveis diretamente",
+      "Heading 3"
+    ],
+    [
+      182,
+      "2.8.3 Mapeamento fonte → hipótese",
+      "Heading 3"
+    ],
+    [
+      185,
+      "3.1 Caracterização da pesquisa e hipóteses",
+      "normal"
+    ],
+    [
+      197,
+      "3.2.2 Tarefa B — Extração estruturada multimodal em documentos",
+      "normal"
+    ],
+    [
+      199,
+      "3.3 Desenho experimental: piloto observado e protocolo confirmatório",
+      "normal"
+    ],
+    [
+      208,
+      "3.4 Modelos e infraestrutura",
+      "normal"
+    ],
+    [
+      213,
+      "3.5 Técnicas",
+      "normal"
+    ],
+    [
+      231,
+      "3.10 Reprodutibilidade",
+      "normal"
+    ],
+    [
+      236,
+      "4.1 Escopo e congelamento do piloto",
+      "Heading 2"
+    ],
+    [
+      238,
+      "4.2 Integridade, proveniência e recorte do CORD-v1",
+      "Heading 2"
+    ],
+    [
+      241,
+      "4.3 Mapeamento e contrato provisório",
+      "Heading 2"
+    ],
+    [
+      243,
+      "4.4 Ambiente e gates de execução",
+      "Heading 2"
+    ],
+    [
+      248,
+      "4.5 Resultados preliminares observados",
+      "Heading 2"
+    ],
+    [
+      253,
+      "4.6 Taxonomia de erros e limitações",
+      "Heading 2"
+    ],
+    [
+      255,
+      "4.7 Protocolo confirmatório futuro",
+      "Heading 2"
+    ],
+    [
+      257,
+      "4.8 Implicações práticas e limites de transferência",
+      "Heading 2"
+    ],
+    [
+      271,
+      "",
+      "Heading 1"
+    ],
+    [
+      272,
+      "REFERÊNCIAS",
+      "Heading 1"
+    ]
+  ],
+  "section_word_counts": [
+    {
+      "heading": "RESUMO",
+      "style": "normal",
+      "words": 212
+    },
+    {
+      "heading": "ABSTRACT",
+      "style": "normal",
+      "words": 212
+    },
+    {
+      "heading": "SUMÁRIO",
+      "style": "normal",
+      "words": 0
+    },
+    {
+      "heading": "1 INTRODUÇÃO",
+      "style": "Heading 1",
+      "words": 0
+    },
+    {
+      "heading": "Contextualização",
+      "style": "Heading 2",
+      "words": 301
+    },
+    {
+      "heading": "Justificativa e motivação",
+      "style": "Heading 2",
+      "words": 537
+    },
+    {
+      "heading": "Questão de pesquisa e objetivos",
+      "style": "Heading 2",
+      "words": 464
+    },
+    {
+      "heading": "FUNDAMENTAÇÃO TEÓRICA",
+      "style": "Heading 1",
+      "words": 0
+    },
+    {
+      "heading": "2.1 Inteligência Artificial Generativa",
+      "style": "normal",
+      "words": 413
+    },
+    {
+      "heading": "2.2 Large Language Models (LLMs)",
+      "style": "normal",
+      "words": 304
+    },
+    {
+      "heading": "2.2.1 Modelos Proprietários",
+      "style": "normal",
+      "words": 590
+    },
+    {
+      "heading": "2.2.2 Modelos de pesos abertos",
+      "style": "normal",
+      "words": 507
+    },
+    {
+      "heading": "2.3 Small Language Models (SLMs)",
+      "style": "normal",
+      "words": 447
+    },
+    {
+      "heading": "2.4 Arquiteturas Modulares e Técnicas de Otimização",
+      "style": "normal",
+      "words": 82
+    },
+    {
+      "heading": "2.4.1 Fine-tuning e QLoRA",
+      "style": "normal",
+      "words": 194
+    },
+    {
+      "heading": "2.4.2 Cascatas de Modelos e Roteamento Inteligente",
+      "style": "normal",
+      "words": 300
+    },
+    {
+      "heading": "2.5 Trade-offs entre LLMs e SLMs: síntese comparativa",
+      "style": "Heading 3",
+      "words": 357
+    },
+    {
+      "heading": "2.7 Economia de inferência como enquadramento operacional",
+      "style": "Heading 2",
+      "words": 193
+    },
+    {
+      "heading": "Quadro conceitual — hipótese/meta versus evidência observada",
+      "style": "Heading 3",
+      "words": 83
+    },
+    {
+      "heading": "2.8 Evidência externa e posicionamento",
+      "style": "Heading 2",
+      "words": 39
+    },
+    {
+      "heading": "2.8.1 Posicionamento conceitual",
+      "style": "Heading 3",
+      "words": 0
+    },
+    {
+      "heading": "2.8.2 Benchmarks de fornecedor — não comparáveis diretamente",
+      "style": "Heading 3",
+      "words": 0
+    },
+    {
+      "heading": "2.8.3 Mapeamento fonte → hipótese",
+      "style": "Heading 3",
+      "words": 135
+    },
+    {
+      "heading": "3.1 Caracterização da pesquisa e hipóteses",
+      "style": "normal",
+      "words": 660
+    },
+    {
+      "heading": "3.2.2 Tarefa B — Extração estruturada multimodal em documentos",
+      "style": "normal",
+      "words": 54
+    },
+    {
+      "heading": "3.3 Desenho experimental: piloto observado e protocolo confirmatório",
+      "style": "normal",
+      "words": 268
+    },
+    {
+      "heading": "3.4 Modelos e infraestrutura",
+      "style": "normal",
+      "words": 244
+    },
+    {
+      "heading": "3.5 Técnicas",
+      "style": "normal",
+      "words": 777
+    },
+    {
+      "heading": "3.10 Reprodutibilidade",
+      "style": "normal",
+      "words": 133
+    },
+    {
+      "heading": "4.1 Escopo e congelamento do piloto",
+      "style": "Heading 2",
+      "words": 69
+    },
+    {
+      "heading": "4.2 Integridade, proveniência e recorte do CORD-v1",
+      "style": "Heading 2",
+      "words": 98
+    },
+    {
+      "heading": "4.3 Mapeamento e contrato provisório",
+      "style": "Heading 2",
+      "words": 45
+    },
+    {
+      "heading": "4.4 Ambiente e gates de execução",
+      "style": "Heading 2",
+      "words": 257
+    },
+    {
+      "heading": "4.5 Resultados preliminares observados",
+      "style": "Heading 2",
+      "words": 194
+    },
+    {
+      "heading": "4.6 Taxonomia de erros e limitações",
+      "style": "Heading 2",
+      "words": 47
+    },
+    {
+      "heading": "4.7 Protocolo confirmatório futuro",
+      "style": "Heading 2",
+      "words": 45
+    },
+    {
+      "heading": "4.8 Implicações práticas e limites de transferência",
+      "style": "Heading 2",
+      "words": 520
+    },
+    {
+      "heading": "",
+      "style": "Heading 1",
+      "words": 0
+    },
+    {
+      "heading": "REFERÊNCIAS",
+      "style": "Heading 1",
+      "words": 1663
+    }
+  ],
+  "references_count": 48,
+  "references": [
+    "BAI, Yuntao et al. Constitutional AI: Harmlessness from AI Feedback. arXiv preprint arXiv:2212.08073, 2022. Disponível em: https://arxiv.org/abs/2212.08073. Acesso em: 10 abr. 2026.",
+    "BOMMASANI, Rishi et al. On the Opportunities and Risks of Foundation Models. arXiv preprint arXiv:2108.07258, 2021. Disponível em: https://arxiv.org/abs/2108.07258. Acesso em: 15 mar. 2026.",
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Dispõe sobre a proteção de dados pessoais e altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet). Diário Oficial da União, Brasília, DF, 15 ago. 2018. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm. Acesso em: 10 abr. 2026.",
+    "BROWN, Tom et al. Language Models are Few-Shot Learners. Advances in Neural Information Processing Systems, v. 33, p. 1877-1901, 2020. Disponível em: https://arxiv.org/abs/2005.14165. Acesso em: 15 mar. 2026.",
+    "CHEN, Lingjiao; ZAHARIA, Matei; ZOU, James. FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance. Transactions on Machine Learning Research (TMLR), 2024. Originalmente publicado como arXiv preprint arXiv:2305.05176, 2023. Disponível em: https://arxiv.org/abs/2305.05176. Acesso em: 13 dez. 2025.",
+    "CHEN, Mark et al. Evaluating Large Language Models Trained on Code. arXiv preprint arXiv:2107.03374, 2021. Disponível em: https://arxiv.org/abs/2107.03374. Acesso em: 10 abr. 2026.",
+    "DETTMERS, Tim et al. QLoRA: Efficient Finetuning of Quantized LLMs. In: ADVANCES IN NEURAL INFORMATION PROCESSING SYSTEMS, 36. (NeurIPS 2023). Disponível em: https://arxiv.org/abs/2305.14314. Acesso em: 13 dez. 2025.",
+    "EUROPEAN UNION. Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation). Official Journal of the European Union, L 119, p. 1-88, 4 maio 2016. Disponível em: https://eur-lex.europa.eu/eli/reg/2016/679/oj. Acesso em: 10 abr. 2026.",
+    "HENDRYCKS, Dan et al. Measuring Massive Multitask Language Understanding. In: INTERNATIONAL CONFERENCE ON LEARNING REPRESENTATIONS (ICLR), 2021. Disponível em: https://arxiv.org/abs/2009.03300. Acesso em: 10 abr. 2026.",
+    "HU, Edward J. et al. LoRA: Low-Rank Adaptation of Large Language Models. In: INTERNATIONAL CONFERENCE ON LEARNING REPRESENTATIONS (ICLR), 2022. Disponível em: https://arxiv.org/abs/2106.09685. Acesso em: 15 mar. 2026.",
+    "JIANG, Albert Q. et al. Mistral 7B. arXiv preprint arXiv:2310.06825, 2023. Disponível em: https://arxiv.org/abs/2310.06825. Acesso em: 15 mar. 2026.",
+    "LI, Yuanzhi et al. Textbooks Are All You Need II: phi-1.5 technical report. arXiv preprint arXiv:2309.05463, 2023. Disponível em: https://arxiv.org/abs/2309.05463. Acesso em: 13 dez. 2025.",
+    "PINHEIRO, Patricia Peck. Proteção de dados pessoais: comentários à Lei n. 13.709/2018 (LGPD). São Paulo: Saraiva Educação, 2018. ISBN 9788553608317.",
+    "SAMSUNG SEMICONDUCTOR. Beyond the Cloud: A Deep Dive Into On-Device Generative AI. Tech Blog, 2024. Disponível em: https://semiconductor.samsung.com/news-events/tech-blog/beyond-the-cloud-a-deep-dive-into-on-device-generative-ai/. Acesso em: 13 dez. 2025.",
+    "SHAH, Ankit Parag et al. Small Language Models: Architecture, Evolution, and the Future of Artificial Intelligence. Preprints.org, jan. 2026. Disponível em: https://doi.org/10.20944/preprints202601.0973.v1. Acesso em: 15 mar. 2026.",
+    "TOUVRON, Hugo et al. LLaMA: Open and Efficient Foundation Language Models. arXiv preprint arXiv:2302.13971, 2023. Disponível em: https://arxiv.org/abs/2302.13971. Acesso em: 10 abr. 2026.",
+    "VASWANI, Ashish et al. Attention Is All You Need. Advances in Neural Information Processing Systems, v. 30, 2017. Disponível em: https://arxiv.org/abs/1706.03762. Acesso em: 15 mar. 2026.",
+    "VOIGT, Paul; BUSSCHE, Axel von dem. The EU General Data Protection Regulation (GDPR): A Practical Guide. Cham: Springer, 2017. ISBN 978-3-319-57959-7.",
+    "ZELLERS, Rowan et al. HellaSwag: Can a Machine Really Finish Your Sentence? In: ANNUAL MEETING OF THE ASSOCIATION FOR COMPUTATIONAL LINGUISTICS (ACL), 2019. Disponível em: https://arxiv.org/abs/1905.07830. Acesso em: 10 abr. 2026.",
+    "ZHAO, Chenggang et al. Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures. arXiv preprint arXiv:2505.09343v2, dez. 2025. Disponível em: https://arxiv.org/abs/2505.09343. Acesso em: 15 mar. 2026.",
+    "FOOD AND DRUG ADMINISTRATION (FDA). Clinical Decision Support Software: Guidance for Industry and Food and Drug Administration Staff. Final guidance, jan. 2026. Disponível em: https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software. Acesso em: 12 ago. 2026.",
+    "FOOD AND DRUG ADMINISTRATION (FDA). Step 6: Is the software function intended to provide clinical decision support? Disponível em: https://www.fda.gov/medical-devices/digital-health-center-excellence/step-6-software-function-intended-provide-clinical-decision-support. Acesso em: 12 ago. 2026.",
+    "FOOD AND DRUG ADMINISTRATION (FDA). Regulatory Evaluation of New Artificial Intelligence Uses for Improving and Automating Medical Practices. Disponível em: https://www.fda.gov/medical-devices/medical-device-regulatory-science-research-programs-conducted-osel/regulatory-evaluation-new-artificial-intelligence-ai-uses-improving-and-automating-medical-practices. Acesso em: 12 ago. 2026.",
+    "CHUANG, et al. Self-Prompting Small Language Models for Privacy-Sensitive Clinical Information Extraction. arXiv:2605.04221, 2026. Preprint não revisado por pares. Disponível em: https://arxiv.org/abs/2605.04221. Acesso em: 12 ago. 2026.",
+    "BRASIL. Lei nº 13.709, de 14 de agosto de 2018. Lei Geral de Proteção de Dados Pessoais (LGPD), texto compilado. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm. Acesso em: 12 ago. 2026.",
+    "AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS (ANPD). Resolução CD/ANPD nº 19, de 23 de agosto de 2024. Disponível em: https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024. Acesso em: 12 ago. 2026.",
+    "AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS (ANPD). Relatório de Impacto à Proteção de Dados Pessoais (RIPD). Disponível em: https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/relatorio-de-impacto-a-protecao-de-dados-pessoais-ripd. Acesso em: 12 ago. 2026.",
+    "AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS (ANPD). Guia orientativo sobre segurança da informação para agentes de tratamento de pequeno porte. Disponível em: https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-vf.pdf. Acesso em: 12 ago. 2026.",
+    "PECHER, Branislav; SRBA, Ivan; BIELIKOVA, Maria. When Do Smaller Language Models Outperform Larger Ones? EMNLP 2025, p. 165–184. DOI: 10.18653/v1/2025.emnlp-main.9. Disponível em: https://aclanthology.org/2025.emnlp-main.9/. Acesso em: 12 ago. 2026. [Artigo revisado por pares]",
+    "LEPAGNOL, Pierre et al. Small Language Models Are Good Too: An Empirical Study of Zero-Shot Classification. LREC-COLING 2024, p. 14923–14936. Disponível em: https://aclanthology.org/2024.lrec-main.1299/. Acesso em: 12 ago. 2026. [Artigo revisado por pares]",
+    "MICROSOFT RESEARCH. Phi-2: The Surprising Power of Small Language Models. 12 dez. 2023. Relatório/blog de fornecedor. Disponível em: https://www.microsoft.com/en-us/research/blog/phi-2-the-surprising-power-of-small-language-models/. Acesso em: 12 ago. 2026. [Documentação/relatório de fornecedor]",
+    "QWEN TEAM. Qwen2.5-VL Technical Report. arXiv:2502.13923, 2025. Preprint. Disponível em: https://arxiv.org/abs/2502.13923. Model card: https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct. Blog: https://qwenlm.github.io/blog/qwen2.5-vl/. Acesso em: 12 ago. 2026. [Preprint e documentação de fornecedor]",
+    "GOOGLE DEEPMIND. Gemma 3 Technical Report. arXiv:2503.19786, 2025. Relatório/preprint de fornecedor. Disponível em: https://arxiv.org/abs/2503.19786. Página oficial: https://deepmind.google/models/gemma/gemma-3/. Acesso em: 12 ago. 2026. [Preprint/relatório de fornecedor]",
+    "HU, Edward J. et al. LoRA: Low-Rank Adaptation of Large Language Models. ICLR, 2022. Disponível em: https://openreview.net/forum?id=nZeVKeeFYf9. Acesso em: 12 ago. 2026.",
+    "DETTMERS, Tim et al. QLoRA: Efficient Finetuning of Quantized LLMs. NeurIPS, 2023. DOI: 10.52202/075280-0441.",
+    "CHEN, Lingjiao; ZAHARIA, Matei; ZOU, James. FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance. Transactions on Machine Learning Research, 2024. Disponível em: https://openreview.net/forum?id=cSimKw5p6R. Acesso em: 12 ago. 2026.",
+    "ONG, Isaac et al. RouteLLM: Learning to Route LLMs with Preference Data. ICLR, 2025. arXiv:2406.18665. Disponível em: https://proceedings.iclr.cc/paper_files/paper/2025/hash/5503a7c69d48a2f86fc00b3dc09de686-Abstract-Conference.html. Acesso em: 12 ago. 2026. [Artigo revisado por pares]",
+    "PRISM. Privacy-aware routing for language models. AAAI, 2026. DOI: 10.1609/aaai.v40i33.40041.",
+    "PORTCULLIS. AAAI, 2025. DOI: 10.1609/aaai.v39i1.32088.",
+    "IBM RESEARCH. Unveiling the Secret Recipe: A Guide for Supervised Fine-Tuning Small LLMs. ICLR, 2025. Disponível em: https://proceedings.iclr.cc/paper_files/paper/2025/hash/b6e2c96bc4702f761d7d108d6e31930f-Abstract-Conference.html. Acesso em: 12 ago. 2026.",
+    "PARK, Seunghyun et al. CORD: A Consolidated Receipt Dataset for Post-OCR Parsing. Workshop NeurIPS, 2019. Disponível em: https://openreview.net/forum?id=SJl3z659UH. Dataset oficial: https://huggingface.co/datasets/naver-clova-ix/cord-v1. Repositório/licença: https://github.com/clovaai/cord. Acesso em: 12 ago. 2026.",
+    "QWEN TEAM. Qwen3-VL Technical Report. arXiv:2511.21631. Modelo derivado 4-bit e snapshot do piloto: https://huggingface.co/unsloth/Qwen3-VL-4B-Instruct-unsloth-bnb-4bit/tree/24b9da6f9f8fddac102e2240fa0d073f98c65b75. Acesso em: 12 ago. 2026.",
+    "SMITH, Ray. An Overview of the Tesseract OCR Engine. ICDAR, 2007. DOI: 10.1109/ICDAR.2007.4376991.",
+    "HUANG, Zheng et al. ICDAR2019 Competition on Scanned Receipt OCR and Information Extraction. DOI: 10.1109/ICDAR.2019.00244.",
+    "JAUME, Guillaume; EKLUND, Henrik; THIRAN, Jean-Philippe. FUNSD. ICDAR Workshops, 2019. DOI: 10.1109/ICDARW.2019.10029.",
+    "ŠIMSA, Štěpán et al. DocILE Benchmark. 2023. DOI: 10.1007/978-3-031-41679-8_9.",
+    "HUANG, Yupan et al. LayoutLMv3. ACM Multimedia, 2022. DOI: 10.1145/3503161.3548112.",
+    "KIM, Geewook et al. OCR-free Document Understanding Transformer (Donut). ECCV, 2022. DOI: 10.1007/978-3-031-19815-1_29."
+  ],
+  "citation_parentheticals_count": 24,
+  "fields": [
+    " TOC \\h \\u \\z \\t \"Heading 1,1,Heading 2,2,Heading 3,3,\"",
+    " PAGEREF _2et92p0 \\h ",
+    " PAGEREF _1t3h5sf \\h "
+  ],
+  "update_fields_true": true
+}

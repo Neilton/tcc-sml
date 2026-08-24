@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Make Time - Jake Knapp",
+  "meta_description": "Táticas diárias para redesenhar sua agenda e focar em um 'Destaque' principal por dia.",
+  "key_takeaways": [
+    "Conceito central de Jake Knapp.",
+    "Táticas diárias para redesenhar sua agenda e focar em um 'Destaque' principal por dia.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Make Time"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Jake Knapp**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('Táticas diárias para redesenhar sua agenda e focar em um 'Destaque' principal por dia.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Make Time",
+      "author": {
+        "@type": "Person",
+        "name": "Jake Knapp"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/MakeTime",
+      "attribution": "Jake Knapp"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

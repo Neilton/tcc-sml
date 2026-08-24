@@ -1,0 +1,46 @@
+{
+  "title": "O Método Bullet Journal",
+  "meta_description": "Conheça o sistema analógico de Ryder Carroll criado para organizar o presente, registrar o passado e planejar o futuro em um único caderno.",
+  "key_takeaways": [
+    "O sistema usa 'rapid logging' para anotações eficientes através de símbolos.",
+    "A migração mensal força a revisão das tarefas, eliminando o que não importa.",
+    "O método incentiva a reflexão intencional, juntando organização com mindfulness."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Filosofia do Bullet Journal"
+    },
+    {
+      "level": 2,
+      "text": "Os Componentes Principais"
+    }
+  ],
+  "body": "# O Método Bullet Journal\n\nRyder Carroll criou o *Bullet Journal* (BuJo) como uma forma de lidar com o próprio déficit de atenção. É muito mais que uma agenda: é uma prática de mindfulness disfarçada de sistema de produtividade.\n\n## A Filosofia do Bullet Journal\nA ideia central é registrar o passado, organizar o presente e planejar o futuro. Fazemos isso de forma rápida, filtrando o ruído para focar naquilo que é significativo.\n\n## Os Componentes Principais\n- **Rapid Logging:** Uma linguagem rápida usando símbolos: pontinhos (•) para tarefas, círculos (◦) para eventos e traços (–) para notas.\n- **Index & Future Log:** Um índice no começo para localizar tudo, seguido de um planejamento anual de alto nível.\n- **Monthly & Daily Log:** Visões de organização mensal e diária.\n- **Migração:** O coração do sistema. Ao virar o mês, você rescreve as tarefas inacabadas, um processo intencional que expõe o que não vale a pena fazer.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Preciso ser artístico para ter um Bullet Journal?",
+      "answer": "Não. O método original é extremamente minimalista e focado na funcionalidade e clareza, requerendo apenas um caderno e uma caneta."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Método Bullet Journal",
+      "author": {
+        "@type": "Person",
+        "name": "Ryder Carroll"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://bulletjournal.com/",
+      "attribution": "Ryder Carroll"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Caderno aberto mostrando uma lista de tarefas com símbolos"
+  ]
+}

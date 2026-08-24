@@ -1,0 +1,42 @@
+{
+  "title": "Spanner: Google's Globally-Distributed Database",
+  "meta_description": "Uma análise arquitetural sobre como o Google Spanner combina a escalabilidade do NoSQL com as transações ACID e a semântica relacional do SQL.",
+  "key_takeaways": [
+    "Spanner utiliza a API TrueTime baseada em GPS e relógios atômicos para sincronização global.",
+    "Permite leituras consistentes globais sem locks, reduzindo a latência.",
+    "Usa Paxos para consenso na replicação de dados através de zonas geográficas.",
+    "Oferece o melhor de dois mundos: esquema relacional/SQL com particionamento horizontal elástico."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Paradoxo do CAP e Spanner"
+    },
+    {
+      "level": 2,
+      "text": "TrueTime e Consistência"
+    }
+  ],
+  "body": "## O Paradoxo do CAP e Spanner\n\nO Teorema CAP diz que não podemos ter Consistência, Disponibilidade e Partição simultaneamente. O Google Spanner contorna isso (na prática) oferecendo 5 noves de disponibilidade. Ele é tecnicamente um sistema CP que oferece alta disponibilidade na infraestrutura redundante do Google.\n\n## TrueTime e Consistência\n\nA maior inovação arquitetural é a API TrueTime. Em vez de depender do relógio imperfeito dos servidores, o Google usa hardware atômico. Isso permite associar timestamps exatos a transações, possibilitando consistência externa e transações distribuídas altamente performantes sem a necessidade de Two-Phase Commit bloqueante tradicional.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Spanner",
+      "author": {
+        "@type": "Person",
+        "name": "Google Research"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://research.google.com/pubs/archive/39966.pdf",
+      "attribution": "Google Research"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Infraestrutura de relógios atômicos do Google Data Center"
+  ]
+}

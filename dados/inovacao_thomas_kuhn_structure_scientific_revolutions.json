@@ -1,0 +1,51 @@
+{
+  "title": "A Estrutura das Revoluções Científicas",
+  "meta_description": "A obra clássica de Thomas Kuhn que explica como as mudanças de paradigma e anomalias moldam os avanços não-lineares da ciência e tecnologia.",
+  "key_takeaways": [
+    "A ciência (e por extensão, a inovação) não evolui apenas acumulando fatos gradativamente, mas por saltos revolucionários.",
+    "As quebras de paradigma ocorrem quando o modelo vigente (ciência normal) não consegue mais explicar anomalias persistentes.",
+    "A mudança de um paradigma exige que as pessoas adotem uma visão de mundo completamente nova."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Ciência Normal e Seus Limites"
+    },
+    {
+      "level": 2,
+      "text": "Anomalias e Crise"
+    },
+    {
+      "level": 2,
+      "text": "A Mudança de Paradigma (Paradigm Shift)"
+    }
+  ],
+  "body": "## A Ciência Normal e Seus Limites\n\nKuhn definiu 'ciência normal' como a pesquisa baseada firmemente em uma ou mais realizações passadas que a comunidade científica reconhece. Nesse período, resolvem-se quebra-cabeças sob um modelo fechado.\n\n## Anomalias e Crise\n\nÀ medida que pesquisadores descobrem anomalias — coisas que o paradigma atual não consegue prever ou explicar — gera-se uma crise. Inovações disruptivas quase sempre nascem dessas crises.\n\n## A Mudança de Paradigma (Paradigm Shift)\n\nUm novo arcabouço (como de Newton para Einstein, ou do software instalado na máquina para o SaaS na nuvem) substitui o antigo. Esse salto muda radicalmente a estrutura conceitual fundamental.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é um Paradigma?",
+      "answer": "Segundo Kuhn, é um conjunto de realizações científicas reconhecidas universalmente que, durante algum tempo, fornecem problemas e soluções modelares para uma comunidade de praticantes."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Estrutura das Revoluções Científicas",
+      "author": {
+        "@type": "Person",
+        "name": "Thomas Kuhn"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/scientific-revolutions",
+      "attribution": "University of Chicago Press"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Dois modelos contrastantes do sistema solar",
+    "Ilustração do pato-coelho mostrando uma mudança de percepção"
+  ]
+}

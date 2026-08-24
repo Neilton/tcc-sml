@@ -1,0 +1,42 @@
+{
+  "title": "O Investidor Inteligente: A Bíblia do Investimento em Valor",
+  "meta_description": "Síntese dos princípios de Benjamin Graham, incluindo margem de segurança e a alegoria do Sr. Mercado para proteger seu capital.",
+  "key_takeaways": [
+    "Investimento exige margem de segurança para minimizar perdas.",
+    "O Sr. Mercado representa a volatilidade emocional das cotações diárias.",
+    "Investidores defensivos devem diversificar e não tentar adivinhar o mercado."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Filosofia do Value Investing"
+    }
+  ],
+  "body": "Benjamin Graham é o pai do investimento em valor. Em 'O Investidor Inteligente', ele defende a análise fundamentalista para calcular o valor intrínseco das empresas. A ideia central é comprar ações por menos do que elas realmente valem, garantindo uma 'margem de segurança'. Ele também introduz o 'Sr. Mercado', uma metáfora para explicar que o mercado frequentemente sofre de variações de humor, alternando entre otimismo irracional e pessimismo extremo. Os investidores não devem seguir as emoções do mercado, mas aproveitá-las.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é Margem de Segurança?",
+      "answer": "É a diferença entre o valor intrínseco de uma ação e seu preço de mercado."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Investidor Inteligente",
+      "author": {
+        "@type": "Person",
+        "name": "Benjamin Graham"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/The_Intelligent_Investor",
+      "attribution": "Benjamin Graham"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilustração da balança entre Preço e Valor"
+  ]
+}

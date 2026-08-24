@@ -1,0 +1,51 @@
+{
+  "title": "A Singularidade Está Próxima: Quando os Humanos Transcendem a Biologia",
+  "meta_description": "Ray Kurzweil prevê que o avanço exponencial da tecnologia levará à Singularidade Tecnológica, momento em que a inteligência artificial superará a humana.",
+  "key_takeaways": [
+    "O progresso tecnológico avança em ritmo exponencial, não linear.",
+    "A Lei dos Retornos Acelerados ditará que as mudanças no século 21 equivalerão a 20.000 anos de progresso no ritmo atual.",
+    "A Singularidade trará uma fusão entre humanos e máquinas, expandindo drasticamente nosso intelecto e tempo de vida."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Lei dos Retornos Acelerados"
+    },
+    {
+      "level": 2,
+      "text": "GNB: Genética, Nanotecnologia e Robótica"
+    },
+    {
+      "level": 2,
+      "text": "Preparando-se para a Singularidade"
+    }
+  ],
+  "body": "## A Lei dos Retornos Acelerados\n\nKurzweil argumenta que a evolução (tanto biológica quanto tecnológica) acelera com o tempo, porque os produtos de uma etapa de evolução são usados para criar a próxima etapa.\n\n## GNB: Genética, Nanotecnologia e Robótica\n\nAs três revoluções sobrepostas — reprojetando nossa biologia (G), manipulando matéria a nível molecular (N), e criando inteligência artificial superior (R) — são os pilares da Singularidade.\n\n## Preparando-se para a Singularidade\n\nAté a metade do século XXI, a inteligência não-biológica será bilhões de vezes mais poderosa que a inteligência humana. Nós não seremos substituídos; nos uniremos a essa tecnologia.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é a Singularidade Tecnológica?",
+      "answer": "É o ponto hipotético no futuro onde o crescimento tecnológico se torna incontrolável e irreversível, resultando em mudanças insondáveis na civilização humana."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Singularidade Está Próxima",
+      "author": {
+        "@type": "Person",
+        "name": "Ray Kurzweil"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/the-singularity-is-near",
+      "attribution": "Viking"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Curva de crescimento exponencial",
+    "Fusão entre biologia e cibernética"
+  ]
+}

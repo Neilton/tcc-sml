@@ -1,0 +1,51 @@
+{
+  "title": "The Ultimate Sales Machine",
+  "meta_description": "Chet Holmes reveals how to turbocharge your business with pigheaded discipline and determination.",
+  "key_takeaways": [
+    "Mastery isn't doing 4000 things; it's doing 12 things 4000 times.",
+    "Target the 'Dream 100'\u2014the best prospects that can exponentially grow your business.",
+    "Implement a core story to educate rather than sell your prospects."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Pigheaded Discipline"
+    },
+    {
+      "level": 2,
+      "text": "The Dream 100 Strategy"
+    },
+    {
+      "level": 2,
+      "text": "Education-Based Marketing"
+    }
+  ],
+  "body": "In *The Ultimate Sales Machine*, Chet Holmes argues against the 'shiny object syndrome' that plagues most businesses. He advocates for 'pigheaded discipline and determination' in mastering just 12 core competencies. His most famous concept is the 'Dream 100': instead of marketing broadly to 10,000 prospects, you relentlessly market to the 100 largest, most lucrative clients in your market. He pairs this with education-based marketing, where you build a 'core story' that establishes you as an expert rather than just another vendor.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is the Dream 100 strategy?",
+      "answer": "Focusing all your marketing and sales efforts relentlessly on a curated list of your ideal, highest-value prospects."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Ultimate Sales Machine",
+      "author": {
+        "@type": "Person",
+        "name": "Chet Holmes"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://chetholmes.com/",
+      "attribution": "Chet Holmes International"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A target hitting the bullseye representing the Dream 100",
+    "A well-oiled machine graphic"
+  ]
+}

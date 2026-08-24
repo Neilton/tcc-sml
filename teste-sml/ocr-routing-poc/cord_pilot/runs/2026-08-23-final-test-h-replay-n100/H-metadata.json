@@ -1,0 +1,23 @@
+{
+  "api_key_recorded": false,
+  "arm": "H",
+  "completed_at_utc": "2026-08-23T13:21:33.211015+00:00",
+  "decisions_sha256": "ca2ef52d8ec05de1666bd3c64863e711b32d637144f94c2ed75ee3e87ce1a972",
+  "egress_allowed": true,
+  "execution_mode": "offline_replay",
+  "external_results_cache_sha256": "745c69cd3741c79f8e46bdf1aba9a45725d232d00671b7740bb120f7b864242e",
+  "local_results_sha256": "755a7a0d7208b9337a990bc1121e392eae858d983d18619304214ecedb6b8e49",
+  "max_tokens": 512,
+  "metrics_sha256": "d272193a2bca00b6aeb377006d66b5ac27565cf61868111b56ffa173124c7783",
+  "model": "google/gemini-3.7-flash",
+  "result_sha256": "416c541f89d2a8949b2ab2f9e3802a8f57c3275fa59dd3941747ce2e92ce97c5",
+  "router_config_sha256": "f1d33e0307b55e7a4482188eac92530aba1ca3cb1cfd2f46e2a1278f8a046f22",
+  "router_sha256": "5dee464fa102047644f6240c8ba83c2bd319dbb095ac87292ebdba7076472ce7",
+  "routing_uses_gold": false,
+  "run_id": "2026-08-23-final-test-h-replay-n100",
+  "sample_sha256": "dcef56bcad49a7a667adcf8458312dce5bce70e9f00314769bbcb2df15fd6e94",
+  "split": "test",
+  "started_at_utc": "2026-08-23T13:21:32.624321+00:00",
+  "status": "complete",
+  "threshold": 0.2599818946831821
+}

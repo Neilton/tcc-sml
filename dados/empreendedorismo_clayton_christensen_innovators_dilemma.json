@@ -1,0 +1,52 @@
+{
+  "title": "O Dilema da Inovação (The Innovator's Dilemma)",
+  "meta_description": "O conceito de inovação disruptiva de Clayton Christensen que explica por que empresas excelentes perdem sua liderança de mercado.",
+  "key_takeaways": [
+    "Empresas estabelecidas falham por fazerem 'tudo certo' (ouvir os clientes e focar em margens altas).",
+    "Inovações sustentadoras melhoram produtos existentes. Inovações disruptivas criam novos mercados com produtos inicialmente inferiores, mas mais baratos ou simples.",
+    "Startups têm vantagem na inovação disruptiva porque não têm lucros legados a proteger.",
+    "Empresas líderes costumam ignorar a disrupção até que seja tarde demais."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Paradoxo do Sucesso"
+    },
+    {
+      "level": 2,
+      "text": "Inovação Sustentadora vs Disruptiva"
+    },
+    {
+      "level": 2,
+      "text": "A Cegueira dos Líderes de Mercado"
+    }
+  ],
+  "body": "# O Paradoxo do Sucesso\n\nClayton Christensen, em seu clássico, explora por que empresas bem administradas falham. O dilema é que as práticas lógicas de gestão, como focar nos clientes mais rentáveis e abandonar mercados pequenos, abrem espaço para novos entrantes disruptivos.\n\n## Inovação Sustentadora vs Disruptiva\n\nInovação sustentadora é melhorar um produto existente para cobrar mais. A Inovação disruptiva, por outro lado, geralmente começa oferecendo um desempenho pior em algumas métricas tradicionais, mas é mais barata, mais simples ou mais acessível, atraindo não-consumidores e crescendo por baixo.\n\n## A Cegueira dos Líderes de Mercado\n\nGrandes corporações são avaliadas por suas margens trimestrais. Quando uma startup apresenta uma tecnologia disruptiva com baixas margens, a gigante racionalmente a ignora. Quando a tecnologia melhora o suficiente para atrair o 'mainstream', a gigante é ultrapassada.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é inovação disruptiva?",
+      "answer": "É o processo pelo qual um produto ou serviço de menor desempenho (inicialmente) se enraíza na base do mercado e eventualmente sobe, deslocando os concorrentes estabelecidos."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Dilema da Inovação (The Innovator's Dilemma)",
+      "author": {
+        "@type": "Person",
+        "name": "Clayton Christensen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://hbr.org/2015/12/what-is-disruptive-innovation",
+      "attribution": "Harvard Business Review - Clayton Christensen"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico de curva tecnológica cruzando a necessidade do cliente",
+    "Capa do livro O Dilema da Inovação"
+  ]
+}

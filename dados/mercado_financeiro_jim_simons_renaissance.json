@@ -1,0 +1,42 @@
+{
+  "title": "O Homem Que Decifrou o Mercado: Jim Simons",
+  "meta_description": "A história de Jim Simons e o Renaissance Technologies, o fundo hedge que revolucionou o mercado com modelos quantitativos.",
+  "key_takeaways": [
+    "Dados, matemática e poder computacional superam a intuição de gestores tradicionais.",
+    "Padrões anômalos no mercado podem ser descobertos por machine learning se houver dados suficientes.",
+    "Remover a emoção humana do trading é vital (deixe os algoritmos trabalharem)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Revolução Quantitativa (Quants)"
+    }
+  ],
+  "body": "Embora Jim Simons não tenha escrito um manual, o livro 'O Homem Que Decifrou o Mercado' de Gregory Zuckerman expõe a tese de Simons. Como matemático e decifrador de códigos da Guerra Fria, Simons fundou a Renaissance Technologies. A grande sacada do seu principal fundo, o Medallion, foi tratar as movimentações financeiras como sinais matemáticos repletos de ruído, usando modelos ocultos de Markov e algoritmos massivos. Ele abriu caminho para a revolução quantitativa, demonstrando que dados podem prever curtas anomalias de mercado muito melhor do que a análise macroeconômica.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é um fundo Quantitativo (Quant)?",
+      "answer": "É um fundo de investimentos cujas estratégias de trading são decididas 100% por algoritmos computacionais e modelos matemáticos, sem intervenção discricionária humana."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Revolução dos Fundos Quants",
+      "author": {
+        "@type": "Person",
+        "name": "Gregory Zuckerman (Sobre Jim Simons)"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Jim_Simons_(mathematician)",
+      "attribution": "Jim Simons / Renaissance Tech"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Código verde escorrendo tipo Matrix sobre gráficos financeiros"
+  ]
+}

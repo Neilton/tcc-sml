@@ -1,0 +1,43 @@
+{
+  "title": "A Lógica do Cisne Negro: O Impacto do Altamente Improvável",
+  "meta_description": "Entenda a teoria do Cisne Negro de Nassim Taleb e como eventos raros, imprevisíveis e de alto impacto moldam o mercado financeiro e a história.",
+  "key_takeaways": [
+    "Cisnes Negros são eventos raros, imprevisíveis e com consequências extremas.",
+    "Modelos financeiros baseados em distribuição normal (curva de sino) subestimam o risco de cauda longa.",
+    "A antifragilidade é a solução para prosperar em um mundo dominado por Cisnes Negros."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Conceito de Cisne Negro"
+    }
+  ],
+  "body": "Nassim Nicholas Taleb argumenta que a história não rasteja, ela dá saltos. 'Cisnes Negros' são eventos que ninguém previu, mas que mudam tudo (como a crise de 2008 ou a pandemia). No mercado financeiro, Taleb critica a dependência de modelos de risco matemáticos tradicionais que ignoram eventos extremos. A lição para os investidores é estruturar portfólios para serem robustos ou 'antifrágeis' — minimizando a exposição a perdas catastróficas enquanto se posicionam para ganhar com eventos raros positivos.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que define um evento Cisne Negro?",
+      "answer": "1. É um outlier (fora das expectativas normais). 2. Tem um impacto extremo. 3. O ser humano tenta encontrar explicações racionais para ele depois do fato."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Lógica do Cisne Negro",
+      "author": {
+        "@type": "Person",
+        "name": "Nassim Nicholas Taleb"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/The_Black_Swan_(livro)",
+      "attribution": "Nassim Nicholas Taleb"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Um cisne negro em um lago com cisnes brancos",
+    "Gráfico de distribuição mostrando caudas grossas (fat tails)"
+  ]
+}

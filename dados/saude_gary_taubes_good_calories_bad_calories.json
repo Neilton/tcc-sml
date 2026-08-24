@@ -1,0 +1,42 @@
+{
+  "title": "Good Calories, Bad Calories: O Grande Engano Nutricional",
+  "meta_description": "Gary Taubes desafia a sabedoria convencional sobre dietas e gorduras, mostrando que os carboidratos refinados são a real causa das doenças metabólicas.",
+  "key_takeaways": [
+    "A hipótese de que a gordura dietética e o colesterol causam doenças cardíacas é baseada em ciência falha das décadas passadas.",
+    "Carboidratos refinados e açúcar causam hipersecreção de insulina, o que leva à obesidade, diabetes e doenças coronárias.",
+    "A restrição de carboidratos, não de gorduras ou calorias, é a intervenção chave para prevenir o ganho de peso."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Origem do Dogma da Baixa Gordura"
+    },
+    {
+      "level": 2,
+      "text": "A Hipótese da Insulina/Carboidrato"
+    }
+  ],
+  "body": "# A Origem do Dogma da Baixa Gordura\n\nGary Taubes revela como estudos políticos e não rigorosos na década de 70 demonizaram a gordura. Ao remover a gordura, a indústria adicionou açúcar, causando a explosão da obesidade.\n\n## A Hipótese da Insulina/Carboidrato\nA ciência real, de acordo com Taubes, foca na endocrinologia. A deposição de gordura não é um problema de excesso de energia, mas um problema hormonal causado pelo consumo desmedido de açúcar e grãos refinados.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Good Calories, Bad Calories",
+      "author": {
+        "@type": "Person",
+        "name": "Gary Taubes"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "http://garytaubes.com/",
+      "attribution": "Gary Taubes, Good Calories, Bad Calories"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Evolução Histórica das Diretrizes Dietéticas",
+    "Gráfico de Picos de Glicose e Insulina"
+  ]
+}

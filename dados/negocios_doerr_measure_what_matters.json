@@ -1,0 +1,41 @@
+{
+  "title": "Avalie o que Importa",
+  "meta_description": "O sistema de OKRs (Objectives and Key Results) popularizado por John Doerr que ajudou a impulsionar a Intel e o Google.",
+  "key_takeaways": [
+    "Os OKRs conectam os objetivos audaciosos da empresa aos resultados quantitativos que indicam progresso.",
+    "O alinhamento e a transparência em toda a organização são vitais para o sucesso dos OKRs.",
+    "OKRs não devem ser usados primariamente para avaliação de desempenho individual e bônus financeiros."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Poder dos OKRs"
+    },
+    {
+      "level": 1,
+      "text": "Foco, Alinhamento, Rastreamento e Estiramento"
+    }
+  ],
+  "body": "John Doerr descreve como o sistema de Objetivos e Resultados-Chave, que ele aprendeu na Intel com Andy Grove, fornece a disciplina e o foco necessários para escalar operações de forma exponencial.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Avalie o que Importa",
+      "author": {
+        "@type": "Person",
+        "name": "John Doerr"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/doerr",
+      "attribution": "What Matters"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Estrutura de Objetivos e Resultados-Chave (OKR)"
+  ]
+}

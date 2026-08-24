@@ -1,0 +1,5 @@
+jsonschema>=4.25
+paddleocr[doc-parser]>=3.7.0,<3.8
+pyarrow>=21.0
+pytest>=9.0
+setuptools>=80

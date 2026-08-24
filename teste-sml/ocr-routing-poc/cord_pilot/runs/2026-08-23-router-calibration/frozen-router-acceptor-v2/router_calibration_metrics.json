@@ -1,0 +1,55 @@
+{
+  "always_external_quality": 0.63,
+  "always_local_quality": 0.42,
+  "baselines": {
+    "always_external": {
+      "api_cost_usd": 0.086108625,
+      "external_calls": 100,
+      "quality": 0.63
+    },
+    "always_local": {
+      "external_calls": 0,
+      "quality": 0.42
+    },
+    "complexity_same_budget": {
+      "external_calls": 99,
+      "quality": 0.63
+    },
+    "oracle": {
+      "external_calls": 27,
+      "quality": 0.69
+    },
+    "random_same_budget": [
+      {
+        "quality": 0.63,
+        "seed": 20260823
+      },
+      {
+        "quality": 0.63,
+        "seed": 20260824
+      },
+      {
+        "quality": 0.63,
+        "seed": 20260825
+      }
+    ]
+  },
+  "n_documents": 100,
+  "oracle_positive": 27,
+  "oracle_quality": 0.69,
+  "selected_router": {
+    "cost_reduction_vs_always_external": 0.009855284531601671,
+    "escalation_rate": 0.99,
+    "estimated_api_cost_usd_on_calibration": 0.08526,
+    "external_calls": 99,
+    "false_accept_count": 0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.01,
+    "no_external_transfer_rate": 0.01,
+    "quality_gain_recovered_vs_oracle": 0.777777777777778,
+    "selective_risk": 0.0,
+    "threshold": 0.22,
+    "unnecessary_escalation_count": 72
+  },
+  "target_positive": 58
+}

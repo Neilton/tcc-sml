@@ -1,0 +1,242 @@
+{
+  "arm": "L",
+  "completed_at_utc": "2026-08-23T14:43:42.503391+00:00",
+  "manifest_sha256": "1fdef64efa4c6bbf5c15a34df57371921010827d3e91466957cb3223f8fd6174",
+  "metrics": {
+    "api": {
+      "cost_usd": 0.003825,
+      "tokens": {
+        "in": 6450,
+        "out": 750
+      }
+    },
+    "document_complete": {
+      "correct": 5,
+      "denominator": 5,
+      "rate": 1.0
+    },
+    "failures": {
+      "by_status": {
+        "success": 5
+      },
+      "count": 0
+    },
+    "fields": {
+      "company": {
+        "applicable": 5,
+        "correct": 5,
+        "gold_unannotated": 0,
+        "predicted_when_gold_unannotated": 0,
+        "predicted_when_gold_unannotated_rate": null,
+        "rate": 1.0
+      },
+      "date": {
+        "applicable": 5,
+        "correct": 5,
+        "gold_unannotated": 0,
+        "predicted_when_gold_unannotated": 0,
+        "predicted_when_gold_unannotated_rate": null,
+        "rate": 1.0
+      },
+      "total": {
+        "applicable": 5,
+        "correct": 5,
+        "gold_unannotated": 0,
+        "predicted_when_gold_unannotated": 0,
+        "predicted_when_gold_unannotated_rate": null,
+        "rate": 1.0
+      }
+    },
+    "latency_seconds": {
+      "max": 6.136552709998796,
+      "mean": 5.131742813202436,
+      "median": 5.2135437880060636,
+      "min": 4.28788383200299,
+      "p95_nearest_rank": 6.136552709998796
+    },
+    "n_documents": 5
+  },
+  "model": "google/gemini-3.7-flash",
+  "predictions": [
+    {
+      "api": {
+        "cost_usd": 0.000748125,
+        "model": "google/gemini-3.7-flash",
+        "tokens": {
+          "in": 1290,
+          "out": 141
+        },
+        "tpot_ms": 1.36,
+        "ttft_ms": 5376.23
+      },
+      "arm": "L",
+      "document_id": "invoices-receipts-pt:20210213_135622:07a8d704e904b2477170c160969b23fd23309e30d12e6bb7492ca4c3b060976d",
+      "error": null,
+      "generation_seconds": 6.136552709998796,
+      "gold": {
+        "company": "maria da glória cab.",
+        "date": "2020-11-04",
+        "total": "12,20"
+      },
+      "included_in_denominator": true,
+      "output_format": "direct_json",
+      "parsed_output": {
+        "company": "Maria da Glória Cab.",
+        "date": "2020-11-04",
+        "total": "12,20"
+      },
+      "provenance": {
+        "annotation_sha256": "eef7c007661c060ac846214387061953a11657a4a0dfc88ce3f49acb791c63b2",
+        "image_sha256": "07a8d704e904b2477170c160969b23fd23309e30d12e6bb7492ca4c3b060976d"
+      },
+      "raw_output": "{\"company\":\"Maria da Glória Cab.\",\"date\":\"2020-11-04\",\"total\":\"12,20\"}",
+      "status": "success",
+      "stem": "20210213_135622"
+    },
+    {
+      "api": {
+        "cost_usd": 0.000991875,
+        "model": "google/gemini-3.7-flash",
+        "tokens": {
+          "in": 1290,
+          "out": 271
+        },
+        "tpot_ms": 2.89,
+        "ttft_ms": 4893.93
+      },
+      "arm": "L",
+      "document_id": "invoices-receipts-pt:20210213_135750:482198d4aa1e71169f809b717abc563782b6c7f4be011539f52a334b4413b988",
+      "error": null,
+      "generation_seconds": 5.688732975002495,
+      "gold": {
+        "company": "100% açores",
+        "date": "2021/01/07",
+        "total": "9.98"
+      },
+      "included_in_denominator": true,
+      "output_format": "direct_json",
+      "parsed_output": {
+        "company": "100% AÇORES",
+        "date": "2021-01-07",
+        "total": "9,98"
+      },
+      "provenance": {
+        "annotation_sha256": "d53122acf90941cab1754bad103fd24048f3c18c1a32486f35f03be96f7d2f23",
+        "image_sha256": "482198d4aa1e71169f809b717abc563782b6c7f4be011539f52a334b4413b988"
+      },
+      "raw_output": "{\"company\":\"100% AÇORES\",\"date\":\"2021-01-07\",\"total\":\"9,98\"}",
+      "status": "success",
+      "stem": "20210213_135750"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0007368749999999999,
+        "model": "google/gemini-3.7-flash",
+        "tokens": {
+          "in": 1290,
+          "out": 135
+        },
+        "tpot_ms": 2.64,
+        "ttft_ms": 4845.81
+      },
+      "arm": "L",
+      "document_id": "invoices-receipts-pt:20210213_140000:cd053c19b3e7d15a734fc11f3d746560d4852c685b2f9b6683de053831ee7bea",
+      "error": null,
+      "generation_seconds": 5.2135437880060636,
+      "gold": {
+        "company": "maria da glória cab.",
+        "date": "2021-01-05",
+        "total": "12,40"
+      },
+      "included_in_denominator": true,
+      "output_format": "direct_json",
+      "parsed_output": {
+        "company": "Maria da Glória Cab.",
+        "date": "2021-01-05",
+        "total": "12,40"
+      },
+      "provenance": {
+        "annotation_sha256": "94d3dddcaf335e34ebf77afb5e5404d7adad0d2544e69e358dff518ebad02377",
+        "image_sha256": "cd053c19b3e7d15a734fc11f3d746560d4852c685b2f9b6683de053831ee7bea"
+      },
+      "raw_output": "{\"company\":\"Maria da Glória Cab.\",\"date\":\"2021-01-05\",\"total\":\"12,40\"}",
+      "status": "success",
+      "stem": "20210213_140000"
+    },
+    {
+      "api": {
+        "cost_usd": 0.000635625,
+        "model": "google/gemini-3.7-flash",
+        "tokens": {
+          "in": 1290,
+          "out": 81
+        },
+        "tpot_ms": 2.86,
+        "ttft_ms": 4041.64
+      },
+      "arm": "L",
+      "document_id": "invoices-receipts-pt:20210213_140047:ce81146160870941be7d25db55bdd97957ae16cd0e1aeb3180e2436dcb22cf34",
+      "error": null,
+      "generation_seconds": 4.28788383200299,
+      "gold": {
+        "company": "hiper china",
+        "date": "2020-12-30",
+        "total": "5.00"
+      },
+      "included_in_denominator": true,
+      "output_format": "direct_json",
+      "parsed_output": {
+        "company": "HIPER CHINA",
+        "date": "2020-12-30",
+        "total": "5.00"
+      },
+      "provenance": {
+        "annotation_sha256": "a1f1fb1f663460d70e424a48fb6b4e6076c5de8a1ef47365b8c6ccb837a3b711",
+        "image_sha256": "ce81146160870941be7d25db55bdd97957ae16cd0e1aeb3180e2436dcb22cf34"
+      },
+      "raw_output": "{\"company\":\"HIPER CHINA\",\"date\":\"2020-12-30\",\"total\":\"5.00\"}",
+      "status": "success",
+      "stem": "20210213_140047"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0007125,
+        "model": "google/gemini-3.7-flash",
+        "tokens": {
+          "in": 1290,
+          "out": 122
+        },
+        "tpot_ms": 1.71,
+        "ttft_ms": 4112.02
+      },
+      "arm": "L",
+      "document_id": "invoices-receipts-pt:20210213_140121:476cc44b5bf6928cbd595046138e791ff19b6e20615bfa1e9adfc388ee3e7cf8",
+      "error": null,
+      "generation_seconds": 4.3320007610018365,
+      "gold": {
+        "company": "maria da glória cab.",
+        "date": "2020-11-19",
+        "total": "61,20"
+      },
+      "included_in_denominator": true,
+      "output_format": "direct_json",
+      "parsed_output": {
+        "company": "Maria da Glória Cab.",
+        "date": "2020-11-19",
+        "total": "61,20"
+      },
+      "provenance": {
+        "annotation_sha256": "cce803f8796ffd2b0052109ab842827b89cf52b0356e728f966710a4e9cc434b",
+        "image_sha256": "476cc44b5bf6928cbd595046138e791ff19b6e20615bfa1e9adfc388ee3e7cf8"
+      },
+      "raw_output": "{\"company\":\"Maria da Glória Cab.\",\"date\":\"2020-11-19\",\"total\":\"61,20\"}",
+      "status": "success",
+      "stem": "20210213_140121"
+    }
+  ],
+  "prompt_sha256": "90d8e2042322f712ef50cc476061c60e8564fd9221aeb4dc039d524cf3ee8641",
+  "run_status": "complete",
+  "schema_sha256": "5d55d3c8da80c281cd21f0e1f7c9ef07d454233f73ab12eea580aad846a90c74",
+  "selection_sha256": "6f4e5419c6e1883598c536fbdfbe4a42b8cbc845a7fa72ba79673b117af5b919",
+  "started_at_utc": "2026-08-23T14:43:16.835223+00:00"
+}

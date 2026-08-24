@@ -1,0 +1,46 @@
+{
+  "title": "Principles (Princípios: Vida e Obra)",
+  "meta_description": "Ray Dalio compartilha seus princípios não convencionais que levaram ao sucesso da Bridgewater Associates, focando em verdade e transparência radical.",
+  "key_takeaways": [
+    "Transparência Radical e Verdade Radical são fundamentais para o sucesso a longo prazo.",
+    "O 'Dores + Reflexão = Progresso' é a fórmula para o crescimento constante.",
+    "Sistemas e algoritmos podem apoiar e refinar a tomada de decisão humana na liderança."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Meritocracia de Ideias"
+    },
+    {
+      "level": 2,
+      "text": "Transparência e Verdade Radical"
+    }
+  ],
+  "body": "Dalio defende a criação de uma 'meritocracia de ideias', onde as melhores ideias vencem, independentemente da hierarquia. Para que isso funcione, a organização precisa abraçar a verdade radical e a transparência radical, encarando a realidade objetivamente e aprendendo com os erros.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é uma meritocracia de ideias?",
+      "answer": "Um sistema organizacional em que o peso da opinião de alguém na tomada de decisão é baseado em seu histórico de competência e credibilidade, e não em sua posição."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Principles",
+      "author": {
+        "@type": "Person",
+        "name": "Ray Dalio"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.principles.com/",
+      "attribution": "Principles by Ray Dalio"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico mostrando 'Dor + Reflexão = Progresso'"
+  ]
+}

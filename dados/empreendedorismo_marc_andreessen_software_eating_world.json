@@ -1,0 +1,52 @@
+{
+  "title": "Por Que o Software Está Engolindo o Mundo",
+  "meta_description": "O famoso ensaio de Marc Andreessen de 2011 sobre como empresas de software estão dominando e transformando indústrias tradicionais.",
+  "key_takeaways": [
+    "Software não é mais apenas uma indústria, é o pilar de todas as outras indústrias.",
+    "Toda empresa deve se tornar, fundamentalmente, uma empresa de software.",
+    "O custo de criar startups de tecnologia caiu drasticamente.",
+    "Os empreendedores de software são os principais motores da economia moderna."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Fim das Indústrias Tradicionais"
+    },
+    {
+      "level": 2,
+      "text": "A Redução de Custos"
+    },
+    {
+      "level": 2,
+      "text": "Adapte-se ou Morra"
+    }
+  ],
+  "body": "# O Fim das Indústrias Tradicionais\n\nEm 2011, Marc Andreessen publicou seu ensaio mais influente prevendo que o software devoraria grande parte da economia global. Empresas de cinema, varejo e telecomunicações foram amplamente substituídas por gigantes digitais (Netflix, Amazon, Skype).\n\n## A Redução de Custos\n\nCom a infraestrutura de nuvem (AWS) e a internet móvel, o custo e a complexidade para lançar uma nova empresa global de software caíram a uma fração do que eram na década de 1990, permitindo que pequenas startups compitam globalmente.\n\n## Adapte-se ou Morra\n\nA tese de Andreessen é que qualquer indústria não digitalizada eventualmente será dominada por uma empresa de software. Para os empreendedores, o foco em código e experiência digital é a maior alavanca de valorização possível.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'software está engolindo o mundo'?",
+      "answer": "Significa que as cadeias de valor tradicionais estão sendo substituídas ou dominadas por empresas focadas primariamente em software."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Por Que o Software Está Engolindo o Mundo",
+      "author": {
+        "@type": "Person",
+        "name": "Marc Andreessen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://a16z.com/2011/08/20/why-software-is-eating-the-world/",
+      "attribution": "Marc Andreessen (WSJ / a16z)"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Código binário sobreposto a indústrias físicas",
+    "Marc Andreessen"
+  ]
+}

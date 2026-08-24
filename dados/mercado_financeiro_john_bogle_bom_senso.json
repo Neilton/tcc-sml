@@ -1,0 +1,42 @@
+{
+  "title": "O Investidor de Bom Senso e a Revolução dos Fundos de Índice",
+  "meta_description": "Descubra por que John Bogle, fundador da Vanguard, defendia que fundos de índice de baixo custo são a melhor escolha para o investidor comum.",
+  "key_takeaways": [
+    "Não procure a agulha no palheiro; compre o palheiro inteiro (invista em índices amplos).",
+    "Custos e taxas corroem severamente os retornos a longo prazo.",
+    "Bater o mercado consistentemente no longo prazo é quase impossível para a maioria dos gestores ativos."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Paradoxo da Gestão Ativa"
+    }
+  ],
+  "body": "John C. Bogle, fundador da Vanguard, revolucionou os investimentos ao criar o primeiro fundo de índice para investidores de varejo. O seu livro 'O Investidor de Bom Senso' resume a tese de que investir em todos os negócios de um mercado (através de um índice como o S&P 500) com custos mínimos garante aos investidores sua justa parte dos retornos corporativos. Bogle argumenta que o mercado financeiro é um jogo de soma zero antes dos custos, o que significa que, após descontar as taxas da gestão ativa, os fundos de índice passivos superam a grande maioria dos profissionais.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual é a principal vantagem dos fundos de índice (ETFs)?",
+      "answer": "A grande vantagem é o baixo custo (taxa de administração mínima) aliado a uma diversificação imediata de todo o mercado."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Investidor de Bom Senso",
+      "author": {
+        "@type": "Person",
+        "name": "John Bogle"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://vanguard.com",
+      "attribution": "John Bogle"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico comparando impacto de altas taxas vs baixas taxas ao longo do tempo"
+  ]
+}

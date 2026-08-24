@@ -1,0 +1,42 @@
+{
+  "title": "Vitess: Scaling MySQL in the Cloud",
+  "meta_description": "Análise da tecnologia open-source Vitess que permite escalar bancos MySQL de forma nativa no Kubernetes.",
+  "key_takeaways": [
+    "Vitess atua como um proxy de banco de dados, roteando queries para shards invisivelmente.",
+    "Resolve conexões ociosas e problemas de pooler no MySQL tradicional.",
+    "Permite migrações de schema online (Online Schema Changes) sem downtime.",
+    "Originalmente desenvolvido no YouTube para aguentar sua massiva carga relacional."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Vitess e a Nuvem"
+    },
+    {
+      "level": 2,
+      "text": "Roteamento e Sharding"
+    }
+  ],
+  "body": "## Vitess e a Nuvem\n\nO ecossistema Cloud Native abraçou o Vitess como o padrão para rodar bancos estatais no Kubernetes. Ele desacopla a lógica de roteamento do MySQL subjacente, permitindo que a aplicação conecte-se ao Vitess como se fosse um único banco de dados gigantesco.\n\n## Roteamento e Sharding\n\nA abstração do Vitess (VTGate) recebe queries SQL, avalia o plano de execução e distribui a query em paralelo para os shards corretos (VTTablets). O trade-off principal é o suporte limitado a algumas funções SQL complexas e o peso de infraestrutura de manter a camada proxy do VTGate em execução.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Scaling MySQL with Vitess",
+      "author": {
+        "@type": "Person",
+        "name": "PlanetScale Blog"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://planetscale.com/blog",
+      "attribution": "PlanetScale Blog"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagrama da arquitetura do VTGate e VTTablets"
+  ]
+}

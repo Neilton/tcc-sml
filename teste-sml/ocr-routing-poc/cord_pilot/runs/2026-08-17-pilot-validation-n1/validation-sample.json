@@ -1,0 +1,12 @@
+{
+  "document_ids": [
+    "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018"
+  ],
+  "flow": "imagem\u2192Qwen3-VL multimodal",
+  "not_evidence_for": "OCR textual\u2192SLM",
+  "pilot_status": "exploratory_preliminary",
+  "seed": 20260816,
+  "selection_algorithm": "sha256(str(seed)+document_id), ascending",
+  "size": 1,
+  "split": "validation"
+}

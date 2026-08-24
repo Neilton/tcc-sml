@@ -1,0 +1,64 @@
+{
+  "title": "Introducing Precursor: detecting agentic behavior with continuous client-side signals",
+  "meta_description": "Precursor, our new continuous behavioral validation engine for bot management, offers visibility into how humans and bots actually interact across the full user journey.",
+  "key_takeaways": [
+    "Precursor uses continuous client-side behavioral signals to detect bot and agentic behavior.",
+    "It relies on human behavioral signatures like wrist pivot, cognitive load, and hand tremors which are hard for bots to fake.",
+    "The system consists of an injection/collection layer, an evaluation layer on the edge, and session-level integration, all built with privacy in mind."
+  ],
+  "headings": [
+    {
+      "level": 3,
+      "text": "Introducing Precursor"
+    },
+    {
+      "level": 3,
+      "text": "To err is human"
+    },
+    {
+      "level": 3,
+      "text": "How Precursor works"
+    },
+    {
+      "level": 3,
+      "text": "Per-session analytics"
+    },
+    {
+      "level": 3,
+      "text": "What’s next"
+    },
+    {
+      "level": 3,
+      "text": "Get started"
+    }
+  ],
+  "body": "Bot mitigation is a constant cat-and-mouse game. Cloudflare is introducing Precursor, a client-side, session-based verification system that dynamically injects JavaScript to continuously collect behavioral signals (like pointer movement and keyboard activity). By evaluating behavior over an entire session rather than at isolated checkpoints, Precursor improves detection precision and distinguishes real users from automated or agentic traffic. It utilizes physiological human traits such as wrist pivot, cognitive load delays, and hand tremors, which bots struggle to replicate naturally. The system consists of an injection and collection layer, an edge-side evaluation layer, session integration, and is designed with privacy in mind.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Introducing Precursor: detecting agentic behavior with continuous client-side signals",
+      "author": {
+        "@type": "Person",
+        "name": "Marina Elmore"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Cloudflare Blog"
+      },
+      "datePublished": "2026-07-13"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://blog.cloudflare.com/introducing-precursor",
+      "attribution": "Marina Elmore - Cloudflare Blog"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagram showing Precursor injection and evaluation layers",
+    "Security Analytics dashboard showing per-session insights"
+  ]
+}

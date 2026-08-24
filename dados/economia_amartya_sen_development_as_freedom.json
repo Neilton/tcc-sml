@@ -1,0 +1,37 @@
+{
+  "title": "Development as Freedom",
+  "meta_description": "Síntese da obra de Amartya Sen que redefine o desenvolvimento econômico como a expansão das liberdades humanas.",
+  "key_takeaways": [
+    "O desenvolvimento deve ser avaliado não apenas pelo PIB, mas pela expansão das capacidades humanas.",
+    "A liberdade econômica, política e social são interligadas e reforçam umas às outras.",
+    "A pobreza é fundamentalmente uma privação de capacidades básicas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Desenvolvimento como Expansão de Liberdades"
+    }
+  ],
+  "body": "# Development as Freedom\n\nAmartya Sen propõe uma nova métrica para o sucesso econômico baseada na agência e liberdade dos indivíduos...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Development as Freedom",
+      "author": {
+        "@type": "Person",
+        "name": "Amartya Sen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Development_as_Freedom",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Pessoas de diversas origens acessando educação e saúde"
+  ]
+}

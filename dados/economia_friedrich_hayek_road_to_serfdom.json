@@ -1,0 +1,37 @@
+{
+  "title": "The Road to Serfdom",
+  "meta_description": "Síntese da obra de Friedrich Hayek advertindo contra os perigos do planejamento central e do socialismo para a liberdade individual.",
+  "key_takeaways": [
+    "O planejamento econômico central inevitavelmente leva ao totalitarismo.",
+    "A liberdade econômica é um pré-requisito indissociável para a liberdade política.",
+    "O mercado livre, mesmo com falhas, é superior a qualquer sistema planejado pelo Estado."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Perigo do Planejamento Central"
+    }
+  ],
+  "body": "# The Road to Serfdom\n\nHayek argumenta que o controle estatal da economia não termina apenas na perda de eficiência, mas na perda da liberdade...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Road to Serfdom",
+      "author": {
+        "@type": "Person",
+        "name": "Friedrich Hayek"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Road_to_Serfdom",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Placa apontando para direções opostas: liberdade e planejamento central"
+  ]
+}

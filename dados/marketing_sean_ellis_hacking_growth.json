@@ -1,0 +1,51 @@
+{
+  "title": "Hacking Growth",
+  "meta_description": "Sean Ellis defines the Growth Hacking methodology used by Silicon Valley startups to achieve rapid scale.",
+  "key_takeaways": [
+    "Break down silos between marketing, engineering, and product teams.",
+    "Run rapid, cross-functional experiments across the entire user funnel (AARRR).",
+    "Focus relentlessly on the 'North Star Metric'."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Growth Hacking Mindset"
+    },
+    {
+      "level": 2,
+      "text": "The AARRR Funnel"
+    },
+    {
+      "level": 2,
+      "text": "High-Tempo Testing"
+    }
+  ],
+  "body": "In *Hacking Growth*, Sean Ellis (who coined the term) explains how companies like Dropbox, Airbnb, and Facebook achieved explosive growth. Traditional marketing focuses on the top of the funnel (Acquisition). Growth hacking looks at the entire user journey (Acquisition, Activation, Retention, Referral, Revenue). It requires cross-functional teams (marketers, engineers, data analysts) to run rapid experiments in a high-tempo testing environment. The goal is to find scalable, repeatable methods to grow the core metric (the North Star Metric).",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is a North Star Metric?",
+      "answer": "The single key performance indicator that best captures the core value that your product delivers to its customers."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Hacking Growth",
+      "author": {
+        "@type": "Person",
+        "name": "Sean Ellis"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://growthhackers.com/",
+      "attribution": "GrowthHackers Community"
+    }
+  ],
+  "image_alt_suggestions": [
+    "The AARRR pirate metrics funnel",
+    "A growth team meeting around a whiteboard"
+  ]
+}

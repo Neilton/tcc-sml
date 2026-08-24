@@ -1,0 +1,66 @@
+{
+  "arm": "C",
+  "command": [
+    "/home/neilton/dev/tcc-sml/teste-sml/.venv/bin/python",
+    "-m",
+    "cord_pilot.local_pilot",
+    "--arm",
+    "C",
+    "--size",
+    "1",
+    "--seed",
+    "20260816",
+    "--run-id",
+    "2026-08-17-pilot-validation-n1",
+    "--project-root",
+    "/home/neilton/dev/tcc-sml/teste-sml"
+  ],
+  "completed_at_utc": "2026-08-17T10:51:40.485685+00:00",
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "metrics_sha256": "108b1484efdfc06599c75b45468cf434c1079d535a5c2a4896c78e20f3107620",
+  "model": {
+    "adapter_path": "/home/neilton/dev/tcc-sml/teste-sml/adapters/qwen3-vl-tcc-4b",
+    "adapter_sha256": "bace4499372ff2652f92360b9b43583064567a10dc26904ed48606cbb712e235",
+    "arm": "C",
+    "base_path": "/home/neilton/.cache/huggingface/hub/models--unsloth--Qwen3-VL-4B-Instruct-unsloth-bnb-4bit/snapshots/24b9da6f9f8fddac102e2240fa0d073f98c65b75",
+    "base_snapshot": "24b9da6f9f8fddac102e2240fa0d073f98c65b75",
+    "generation": [
+      [
+        "do_sample",
+        false
+      ],
+      [
+        "max_new_tokens",
+        512
+      ],
+      [
+        "use_cache",
+        true
+      ]
+    ],
+    "local_files_only": true,
+    "processor_source": "/home/neilton/.cache/huggingface/hub/models--unsloth--Qwen3-VL-4B-Instruct-unsloth-bnb-4bit/snapshots/24b9da6f9f8fddac102e2240fa0d073f98c65b75",
+    "prompt_path": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/prompts/extract_total_items_v1.txt",
+    "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2"
+  },
+  "offline_only": true,
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+  "result_sha256": "893704214d356988a9505ff3c18ae9bf6d4d511c7b83523e7e274dfb436b28db",
+  "run_id": "2026-08-17-pilot-validation-n1",
+  "sample": {
+    "document_ids": [
+      "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018"
+    ],
+    "flow": "imagem→Qwen3-VL multimodal",
+    "not_evidence_for": "OCR textual→SLM",
+    "pilot_status": "exploratory_preliminary",
+    "sample_sha256": "312905c9e5cba46169b80f1bfeb3f4703b2abb25f2743ae49d3d3f29af23f7b4",
+    "seed": 20260816,
+    "selection_algorithm": "sha256(str(seed)+document_id), ascending",
+    "size": 1,
+    "split": "validation"
+  },
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-17T10:51:01.660708+00:00",
+  "status": "complete"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Parenting with Presence - Susan Stiffelman",
+  "meta_description": "Como o mindfulness pode ajudar na criação diária sem perder a paciência.",
+  "key_takeaways": [
+    "Conceito central de Susan Stiffelman.",
+    "Como o mindfulness pode ajudar na criação diária sem perder a paciência.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Parenting with Presence"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Susan Stiffelman**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('Como o mindfulness pode ajudar na criação diária sem perder a paciência.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Parenting with Presence",
+      "author": {
+        "@type": "Person",
+        "name": "Susan Stiffelman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/ParentingwithPresence",
+      "attribution": "Susan Stiffelman"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

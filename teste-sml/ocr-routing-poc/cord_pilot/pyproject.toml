@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cord-v1-exploratory-pilot"
+version = "0.1.0"
+description = "Piloto exploratório multimodal CORD-v1, sem egress"
+requires-python = ">=3.12"
+dependencies = ["pyarrow", "Pillow", "jsonschema", "scikit-learn>=1.5"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

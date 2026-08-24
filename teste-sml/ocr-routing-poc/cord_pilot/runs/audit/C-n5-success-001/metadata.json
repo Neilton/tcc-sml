@@ -1,0 +1,9 @@
+{
+  "attempt_id": "C-n5-success-001", "run_id": "cord-pilot-validation-n5-20260812", "timestamp_utc": "2026-08-12T15:22:17Z", "timestamp_source": "payload_file_mtime",
+  "payload": "payload.json", "payload_sha256": "77a507b934e516938968b70be8baec95d888bde1f8b3fc1e773dc699fb875bd1", "metrics": "metrics.json", "metrics_sha256": "27df0a606c92bdb58a37ce633b3d30269e2382ec20de8f3f435a7c5308fc3910", "exit_code": 0,
+  "dataset": {"source": "naver-clova-ix/cord-v1", "split": "validation", "seed": 20260816, "n": 5},
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2", "sample_sha256": "53a1dc5563fbd0db8e09d2a9bb75473b3a16fa9b4d5a15cc32e7a1f6b06ffad5",
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2", "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "config": {"base_snapshot": "24b9da6f9f8fddac102e2240fa0d073f98c65b75", "adapter_sha256": "bace4499372ff2652f92360b9b43583064567a10dc26904ed48606cbb712e235", "do_sample": false, "max_new_tokens": 512, "use_cache": true},
+  "status": "success", "error": null
+}

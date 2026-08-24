@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: The ONE Thing - Gary Keller",
+  "meta_description": "Qual é a ÚNICA coisa que, se feita, torna todo o resto mais fácil ou desnecessário?",
+  "key_takeaways": [
+    "Conceito central de Gary Keller.",
+    "Qual é a ÚNICA coisa que, se feita, torna todo o resto mais fácil ou desnecessário?",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The ONE Thing"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Gary Keller**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('Qual é a ÚNICA coisa que, se feita, torna todo o resto mais fácil ou desnecessário?') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The ONE Thing",
+      "author": {
+        "@type": "Person",
+        "name": "Gary Keller"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/TheONEThing",
+      "attribution": "Gary Keller"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

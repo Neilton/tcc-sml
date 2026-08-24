@@ -1,0 +1,42 @@
+{
+  "title": "Como Ganhar Dinheiro com Ações e o Sistema CAN SLIM",
+  "meta_description": "Domine o sistema CAN SLIM de William O'Neil, uma poderosa estratégia que combina análise técnica e fundamentalista para investir em crescimento.",
+  "key_takeaways": [
+    "Compre ações que estão rompendo para novas máximas de preço em vez de comprar ações em baixa.",
+    "Corte suas perdas impiedosamente em 7% ou 8%, sem hesitação.",
+    "O CAN SLIM busca empresas com ganhos atuais fortes (C), ganhos anuais altos (A) e novos produtos/eventos (N)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Sistema de Crescimento CAN SLIM"
+    }
+  ],
+  "body": "William J. O'Neil estudou os padrões das ações de maior sucesso do último século para chegar à estratégia CAN SLIM (C = Current Earnings, A = Annual Earnings, N = New Products/Management, S = Supply and Demand, L = Leader or Laggard, I = Institutional Sponsorship, M = Market Direction). Sua abordagem é altamente sistemática e difere do 'Value Investing' puro, pois O'Neil acredita no 'momentum': compre líderes emergentes durante mercados de alta e evite ações que não têm o apoio de instituições e fundos mútuos. Uma regra vital do seu livro é o rigoroso stop-loss de 7% a 8% em qualquer ação.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Por que O'Neil manda cortar perdas tão cedo (7%)?",
+      "answer": "Para preservar capital. Se uma ação cai 50%, ela precisa subir 100% só para você empatar. Cortar rápido mantém você vivo no jogo para grandes sucessos (winners)."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Como Ganhar Dinheiro com Ações",
+      "author": {
+        "@type": "Person",
+        "name": "William J. O'Neil"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/William_O%27Neil",
+      "attribution": "William J. O'Neil"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Letras C A N S L I M com gráficos ascendentes ao fundo"
+  ]
+}

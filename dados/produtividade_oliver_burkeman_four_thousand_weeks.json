@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Four Thousand Weeks - Oliver Burkeman",
+  "meta_description": "Abraçando nossas limitações de tempo e aceitando que não podemos fazer tudo, focando apenas no que importa.",
+  "key_takeaways": [
+    "Conceito central de Oliver Burkeman.",
+    "Abraçando nossas limitações de tempo e aceitando que não podemos fazer tudo, focando apenas no que importa.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Four Thousand Weeks"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Oliver Burkeman**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('Abraçando nossas limitações de tempo e aceitando que não podemos fazer tudo, focando apenas no que importa.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Four Thousand Weeks",
+      "author": {
+        "@type": "Person",
+        "name": "Oliver Burkeman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/FourThousandWeeks",
+      "attribution": "Oliver Burkeman"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

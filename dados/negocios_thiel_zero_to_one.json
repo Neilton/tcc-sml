@@ -1,0 +1,41 @@
+{
+  "title": "De Zero a Um",
+  "meta_description": "As perspectivas de Peter Thiel sobre startups, monopólios e o segredo de criar o futuro.",
+  "key_takeaways": [
+    "Progresso horizontal é copiar coisas que funcionam (ir de 1 a n); progresso vertical é fazer coisas novas (ir de 0 a 1).",
+    "A concorrência é para perdedores; o objetivo de qualquer startup deve ser criar um monopólio capturando um nicho e dominando-o.",
+    "Uma equipe fundadora forte e uma visão de longo prazo são cruciais para sobreviver e escalar."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Mito da Concorrência"
+    },
+    {
+      "level": 1,
+      "text": "O Segredo dos Monopólios"
+    }
+  ],
+  "body": "Peter Thiel propõe uma filosofia contrarian para empreendedores, desafiando a noção de que os mercados perfeitamente competitivos são o ideal, e argumentando que o lucro e a inovação reais vêm dos monopólios tecnológicos.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "De Zero a Um",
+      "author": {
+        "@type": "Person",
+        "name": "Peter Thiel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/thiel",
+      "attribution": "Founders Fund"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico mostrando inovação horizontal vs vertical (0 a 1)"
+  ]
+}

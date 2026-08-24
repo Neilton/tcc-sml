@@ -1,0 +1,51 @@
+{
+  "title": "Marketing 4.0: Moving from Traditional to Digital",
+  "meta_description": "Philip Kotler's Marketing 4.0 explores how connectivity is fundamentally changing the way businesses interact with customers.",
+  "key_takeaways": [
+    "The customer path has changed from 4 A's to 5 A's: Aware, Appeal, Ask, Act, Advocate.",
+    "Marketing must combine both online and offline interaction.",
+    "Brand advocacy is the ultimate goal in a connected world."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Shift to Digital"
+    },
+    {
+      "level": 2,
+      "text": "From Exclusive to Inclusive"
+    },
+    {
+      "level": 2,
+      "text": "The 5 A's Customer Path"
+    }
+  ],
+  "body": "In *Marketing 4.0*, Philip Kotler maps out the transition from traditional, human-centric marketing to a highly connected, digital-first approach. He introduces the 5 A's customer journey, replacing the classic AIDA model. In today's landscape, consumers rely heavily on peer reviews and communities (Ask phase) before taking action (Act phase). The ultimate goal is to convert buyers into active advocates (Advocate phase) for the brand. Omnichannel strategies are essential to bridge the gap between offline and online touchpoints.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What are the 5 A's of Marketing 4.0?",
+      "answer": "Aware, Appeal, Ask, Act, and Advocate."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Marketing 4.0: Moving from Traditional to Digital",
+      "author": {
+        "@type": "Person",
+        "name": "Philip Kotler"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.kotlermarketing.com/",
+      "attribution": "Kotler Marketing Group"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A comparison chart of Marketing 1.0 to 4.0",
+    "The 5 A's customer journey map"
+  ]
+}

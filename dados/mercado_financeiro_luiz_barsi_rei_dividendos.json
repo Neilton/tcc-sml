@@ -1,0 +1,42 @@
+{
+  "title": "Luiz Barsi: O Método de Viver de Dividendos no Brasil",
+  "meta_description": "Conheça o maior investidor individual da bolsa brasileira, Luiz Barsi, e sua filosofia de criar uma 'Carteira Previdenciária'.",
+  "key_takeaways": [
+    "Bolsa de valores não é cassino, é o supermercado das empresas.",
+    "Foque em criar uma 'Carteira de Previdência' que compreenda ações seguras e boas pagadoras de dividendos.",
+    "Seja parceiro das empresas em setores perenes (energia, saneamento, telecomunicações, bancos, seguros)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Filosofia do Décimo Terceiro Mensal"
+    }
+  ],
+  "body": "Luiz Barsi Filho começou como engraxate e tornou-se bilionário na B3 (Bolsa Brasileira) adotando a tese das Ações Garantidoras de Renda (AGF). Barsi ignora completamente as oscilações de mercado e foca em comprar empresas de setores imortais que distribuem grande parte de seus lucros em forma de dividendos (Yields altos). Seu objetivo é reter quantidades massivas de ações. Se uma ação cai, para ele, é apenas uma 'liquidação no supermercado', permitindo-lhe comprar mais unidades e, assim, garantir uma renda passiva crescente (seu dividendo).",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é o sistema B.E.S.T. (BESST) frequentemente associado ao modelo Barsi?",
+      "answer": "É um acrônimo para setores perenes: Bancos, Energia, Saneamento, Seguros e Telecomunicações, as vacas leiteiras da bolsa."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Rei dos Dividendos Brasileiros",
+      "author": {
+        "@type": "Person",
+        "name": "Luiz Barsi Filho"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://agf.com.br/",
+      "attribution": "Luiz Barsi (via AGF)"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Carteira cheia de notas com o ícone de uma usina hidrelétrica ao fundo"
+  ]
+}

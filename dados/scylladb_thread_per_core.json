@@ -1,0 +1,42 @@
+{
+  "title": "Thread-Per-Core Architecture in High Performance Databases",
+  "meta_description": "Explorando a arquitetura Thread-Per-Core do ScyllaDB e o framework Seastar para eliminar contenções de lock e perdas de cache L1/L2.",
+  "key_takeaways": [
+    "Arquiteturas tradicionais de multithreading sofrem pesado com a troca de contexto e contenção de locks.",
+    "O modelo Thread-Per-Core acopla threads rigidamente a núcleos específicos do CPU (CPU pinning).",
+    "Nenhuma memória é compartilhada entre as threads (Shared-Nothing Architecture).",
+    "Aplicações comunicam-se entre núcleos via filas de passagem de mensagens lock-free."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Custo Oculto dos Locks"
+    },
+    {
+      "level": 2,
+      "text": "Shared-Nothing em um Único Nó"
+    }
+  ],
+  "body": "## O Custo Oculto dos Locks\n\nQuando um banco de dados escala verticalmente, sistemas baseados em threads convencionais perdem grande parte do seu tempo aguardando semáforos ou invalidações do cache L3 da CPU. O framework Seastar resolve isso abolindo o uso de primitivas de sincronização tradicionais.\n\n## Shared-Nothing em um Único Nó\n\nA principal decisão arquitetural do ScyllaDB foi tratar a máquina local como um mini cluster distribuído. Cada núcleo gerencia seu próprio disco, sua porta TCP e seus próprios dados. O trade-off é que escrever software nessa arquitetura assíncrona é imensamente difícil, requerendo extrema perícia em C++ avançado e I/O não bloqueante (io_uring/AIO).",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Thread-Per-Core Architecture",
+      "author": {
+        "@type": "Person",
+        "name": "ScyllaDB Blog"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://scylladb.com/blog",
+      "attribution": "ScyllaDB Blog"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema comparativo entre SMT convencional e arquitetura Thread-per-Core com filas Lock-free"
+  ]
+}

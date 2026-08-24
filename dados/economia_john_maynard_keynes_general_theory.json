@@ -1,0 +1,37 @@
+{
+  "title": "The General Theory of Employment, Interest and Money",
+  "meta_description": "Síntese da obra de John Maynard Keynes que revolucionou a macroeconomia, propondo a intervenção governamental em crises.",
+  "key_takeaways": [
+    "O desemprego em massa pode persistir se a demanda agregada for insuficiente.",
+    "Os mercados não se ajustam automaticamente ao pleno emprego no curto prazo.",
+    "A intervenção do governo através de políticas fiscais e monetárias é necessária para mitigar ciclos econômicos."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Princípio da Demanda Efetiva"
+    }
+  ],
+  "body": "# The General Theory\n\nKeynes argumenta contra os postulados da economia clássica de que os mercados sempre atingem o pleno emprego...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The General Theory",
+      "author": {
+        "@type": "Person",
+        "name": "John Maynard Keynes"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_General_Theory_of_Employment,_Interest_and_Money",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico mostrando os ciclos macroeconômicos e políticas de estímulo"
+  ]
+}

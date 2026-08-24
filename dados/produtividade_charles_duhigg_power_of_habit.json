@@ -1,0 +1,46 @@
+{
+  "title": "O Poder do Hábito",
+  "meta_description": "Explore a ciência dos hábitos com Charles Duhigg, aprendendo como o loop do hábito funciona e como você pode reprogramá-lo para ser mais produtivo.",
+  "key_takeaways": [
+    "Hábitos funcionam em um loop de três etapas: Deixa, Rotina e Recompensa.",
+    "Para mudar um hábito, mantenha a velha deixa e a velha recompensa, mas insira uma nova rotina.",
+    "Hábitos angulares (keystone habits) desencadeiam mudanças positivas generalizadas em outras áreas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Loop do Hábito"
+    },
+    {
+      "level": 2,
+      "text": "A Regra de Ouro da Mudança de Hábito"
+    }
+  ],
+  "body": "# O Poder do Hábito\n\nCharles Duhigg examina como os hábitos são formados e mantidos no cérebro humano. Ao compreender essa mecânica, podemos tomar o controle das nossas ações automáticas.\n\n## O Loop do Hábito\nTodo hábito possui três partes fundamentais:\n1. **A Deixa:** O gatilho que diz ao cérebro para entrar no modo automático e qual hábito usar.\n2. **A Rotina:** A ação física, mental ou emocional realizada em si.\n3. **A Recompensa:** O prêmio final que ajuda o cérebro a decidir se vale a pena lembrar desse loop no futuro.\n\n## A Regra de Ouro da Mudança de Hábito\nVocê não pode extinguir um mau hábito facilmente, mas pode substituí-lo. Ao identificar a deixa que inicia a ação e a recompensa que a sustenta, você pode inserir intencionalmente uma nova rotina produtiva no meio do loop.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é um hábito angular?",
+      "answer": "É um hábito central que, quando alterado, provoca uma reação em cadeia de outras mudanças de hábitos. Exercício físico, por exemplo, costuma melhorar a dieta, a produtividade e a paciência."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Poder do Hábito",
+      "author": {
+        "@type": "Person",
+        "name": "Charles Duhigg"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://charlesduhigg.com/the-power-of-habit/",
+      "attribution": "Charles Duhigg"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagrama ilustrando o Loop do Hábito: Deixa, Rotina, Recompensa"
+  ]
+}

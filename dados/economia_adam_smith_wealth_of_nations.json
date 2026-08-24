@@ -1,0 +1,37 @@
+{
+  "title": "The Wealth of Nations",
+  "meta_description": "Síntese da obra-prima de Adam Smith sobre a origem da riqueza, divisão do trabalho e a mão invisível do mercado.",
+  "key_takeaways": [
+    "A divisão do trabalho aumenta enormemente a produtividade.",
+    "A 'mão invisível' guia os interesses egoístas individuais para o benefício de toda a sociedade.",
+    "O livre mercado e a livre concorrência são cruciais para o crescimento econômico."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Origem da Riqueza e a Divisão do Trabalho"
+    }
+  ],
+  "body": "# The Wealth of Nations\n\nAdam Smith estabelece os fundamentos da economia clássica e explora os mecanismos do livre mercado...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Wealth of Nations",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Smith"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Wealth_of_Nations",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Uma fábrica ilustrando a divisão do trabalho"
+  ]
+}

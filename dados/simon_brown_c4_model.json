@@ -1,0 +1,36 @@
+{
+  "title": "Software Architecture in the Era of C4 Models",
+  "meta_description": "A synthesis of Simon Brown's architectural principles emphasizing the C4 model for visual communication of software systems.",
+  "key_takeaways": [
+    "The C4 model provides a hierarchical way to visualize software architecture across Context, Containers, Components, and Code.",
+    "Standardized notation reduces ambiguity in architectural communication across different stakeholders.",
+    "Code should reflect the architecture; the gap between design diagrams and implementation must be minimized.",
+    "Agile environments still require up-front architectural thinking, contrary to the myth that agile means no design."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Architectural Trade-offs in Documentation and Design"
+    }
+  ],
+  "body": "Simon Brown's approach to software architecture, primarily through the C4 model, addresses the trade-off between documentation overhead and system comprehension. Agile methodologies often push teams to trade extensive up-front design for speed, resulting in systems that are difficult to reason about and scale. The C4 model proposes a middle ground: lightweight, hierarchical abstractions that map directly to the codebase. The trade-off is the discipline required to maintain these visual abstractions as the code evolves. By enforcing a common vocabulary (Context, Containers, Components), teams accept a slight increase in process overhead in exchange for significantly lower cognitive load when onboarding, debugging, and evolving complex systems.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Software Architecture in the Era of C4 Models",
+      "author": {
+        "@type": "Person",
+        "name": "Simon Brown"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://codingthearchitecture.com",
+      "attribution": "Coding the Architecture"
+    }
+  ],
+  "image_alt_suggestions": []
+}

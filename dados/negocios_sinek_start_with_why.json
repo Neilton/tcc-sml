@@ -1,0 +1,41 @@
+{
+  "title": "Comece Pelo Porquê",
+  "meta_description": "O Golden Circle de Simon Sinek e como grandes líderes inspiram ação focando no propósito antes do produto.",
+  "key_takeaways": [
+    "As pessoas não compram o que você faz, elas compram o porquê você faz.",
+    "O Golden Circle (Círculo Dourado) consiste em Porquê (Propósito), Como (Processo) e O Quê (Produto).",
+    "Líderes inspiradores comunicam de dentro para fora no Círculo Dourado."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Círculo Dourado"
+    },
+    {
+      "level": 1,
+      "text": "Inspirando Ação"
+    }
+  ],
+  "body": "Simon Sinek explica que o verdadeiro engajamento e a lealdade de clientes e funcionários nascem quando a empresa tem clareza sobre o seu propósito central (o seu 'Porquê') e o comunica de forma autêntica.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Comece Pelo Porquê",
+      "author": {
+        "@type": "Person",
+        "name": "Simon Sinek"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/sinek",
+      "attribution": "Simon Sinek"
+    }
+  ],
+  "image_alt_suggestions": [
+    "O Golden Circle (Porquê, Como, O Quê)"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "O Jeito Peter Lynch de Investir: Compre o que Você Conhece",
+  "meta_description": "Estratégias de Peter Lynch sobre como investidores comuns podem usar sua experiência cotidiana para encontrar grandes ações.",
+  "key_takeaways": [
+    "Invista no que você entende (compre o que você conhece).",
+    "As 'Tenbaggers' (ações que multiplicam por 10) muitas vezes estão no nosso dia a dia.",
+    "Não preste atenção excessiva às flutuações de curto prazo e opiniões macroeconômicas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Vantagem do Investidor Comum"
+    }
+  ],
+  "body": "Peter Lynch, ex-gestor do Fidelity Magellan Fund, acreditava que investidores pessoas físicas possuem uma vantagem sobre os profissionais de Wall Street: eles podem identificar tendências no seu dia a dia (shoppings, supermercados, trabalho) antes que o mercado financeiro as precifique. Em seu livro 'One Up On Wall Street', Lynch detalha como categorizar ações (como as de rápido crescimento, as lentas e as cíclicas) e enfatiza que conhecer a história de crescimento de uma empresa é crucial para manter a ação durante as turbulências do mercado.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é uma Tenbagger?",
+      "answer": "Termo de beisebol adaptado por Lynch para descrever uma ação que valorizou 10 vezes o seu preço de compra original."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Jeito Peter Lynch de Investir",
+      "author": {
+        "@type": "Person",
+        "name": "Peter Lynch"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/One_Up_on_Wall_Street",
+      "attribution": "Peter Lynch"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Pessoa no supermercado observando uma nova marca de sucesso"
+  ]
+}

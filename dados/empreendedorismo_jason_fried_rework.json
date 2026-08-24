@@ -1,0 +1,52 @@
+{
+  "title": "Rework: Mude a Maneira de Trabalhar (Rework)",
+  "meta_description": "Jason Fried e David Heinemeier Hansson (Basecamp) desafiam as convenções do trabalho moderno, reuniões e crescimento agressivo.",
+  "key_takeaways": [
+    "Reuniões são ambientes tóxicos que matam a produtividade da empresa.",
+    "Crescer por crescer não é uma meta saudável; ser pequeno e sustentável pode ser a melhor escolha.",
+    "Planejamento de longo prazo é, na verdade, 'adivinhação'. Foque no que pode ser feito esta semana.",
+    "Workaholics não são heróis; eles não salvam o dia, apenas criam mais crises para tentar resolver."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Desconstruindo a Cultura Corporativa"
+    },
+    {
+      "level": 2,
+      "text": "Menos, Porém Melhor"
+    },
+    {
+      "level": 2,
+      "text": "O Mito do Workaholic"
+    }
+  ],
+  "body": "# Desconstruindo a Cultura Corporativa\n\n'Rework' propõe uma filosofia de gestão rebelde. Jason Fried e a equipe da 37signals (agora Basecamp) argumentam que startups não precisam de capital externo agressivo, horas absurdas de trabalho, e crescimento infinito para serem muito bem sucedidas.\n\n## Menos, Porém Melhor\n\nO livro ataca a cultura de reuniões e burocracia. O conselho é começar focando apenas no centro absoluto (epicenter) do seu produto. Não crie funcionalidades apenas porque o cliente pediu. Faça poucas coisas, mas as faça perfeitamente. Crescimento lento e bootstapping geram independência mental e financeira.\n\n## O Mito do Workaholic\n\nA cultura do Vale do Silício muitas vezes enaltece quem dorme no escritório. Fried argumenta que workaholics tomam decisões ruins devido ao cansaço, não delegam e geram uma sensação de falsa emergência contínua na empresa. Trabalho inteligente (e descanso) é mais valioso que trabalho infinito.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Por que os autores são contra reuniões?",
+      "answer": "Porque reuniões frequentemente envolvem muitas pessoas paradas, interrompem o foco produtivo e costumam se estender sem gerar ações práticas."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Rework: Mude a Maneira de Trabalhar",
+      "author": {
+        "@type": "Person",
+        "name": "Jason Fried"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://basecamp.com/books/rework",
+      "attribution": "Rework - Jason Fried e DHH"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilustração do livro Rework sobre produtividade",
+    "Um trabalhador descansado versus um workaholic exausto"
+  ]
+}

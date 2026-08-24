@@ -1,0 +1,52 @@
+{
+  "title": "Faça Coisas que Não Escalam (Do Things That Don't Scale)",
+  "meta_description": "O clássico ensaio de Paul Graham recomendando que fundadores de startups realizem ações manuais e não escaláveis nos estágios iniciais.",
+  "key_takeaways": [
+    "Startups decolam porque os fundadores as fazem decolar, não sozinhas.",
+    "Recrute usuários iniciais manualmente, um por um, se necessário.",
+    "Ofereça uma experiência de atendimento ao cliente extraordinária (consultoria) para os primeiros clientes.",
+    "Fazer as coisas manualmente ensina como o produto deve funcionar."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Paradoxo da Escala Inicial"
+    },
+    {
+      "level": 2,
+      "text": "Recrutamento Manual de Usuários"
+    },
+    {
+      "level": 2,
+      "text": "A Ilusão do Lançamento"
+    }
+  ],
+  "body": "# O Paradoxo da Escala Inicial\n\nPaul Graham argumenta que um dos conselhos mais importantes para startups é fazer coisas que não escalam. Muitos fundadores querem focar apenas na construção do produto, acreditando que 'se construirmos, eles virão'. Isso raramente é verdade.\n\n## Recrutamento Manual de Usuários\n\nNo início, você deve sair e conseguir usuários manualmente. Graham cita exemplos do Airbnb, onde os fundadores foram a Nova York tirar fotos dos apartamentos de seus usuários. Esse esforço não escala, mas foi vital para a tração inicial.\n\n## A Ilusão do Lançamento\n\nFundadores frequentemente esperam que parcerias ou um 'grande lançamento' tragam o crescimento mágico. Na realidade, o sucesso inicial requer um esforço extraordinário para encantar um grupo pequeno de clientes, criando os fundamentos para a escala futura.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Por que fazer coisas que não escalam?",
+      "answer": "Porque no início as startups precisam de tração inicial que não acontece de forma orgânica. Esforços manuais também ensinam muito sobre os problemas reais dos usuários."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Faça Coisas que Não Escalam (Do Things That Don't Scale)",
+      "author": {
+        "@type": "Person",
+        "name": "Paul Graham"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "http://paulgraham.com/ds.html",
+      "attribution": "Paul Graham Essays"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Fundadores trabalhando duro no início",
+    "Gráfico mostrando crescimento manual antes da escala"
+  ]
+}

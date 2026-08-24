@@ -1,0 +1,32 @@
+{
+  "arm": "QF",
+  "backend": "transformers",
+  "completed_at_utc": "2026-08-23T09:58:18.973024+00:00",
+  "generation": {
+    "do_sample": false,
+    "enable_thinking": false,
+    "max_new_tokens": 512,
+    "repair_attempts": 0
+  },
+  "image_preprocessing": {
+    "mode": "none"
+  },
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "metrics_sha256": "c2b74df41bae6dc2945a1e1e1bb4e5c3da3c219fba1faed3bf482dd760f361c3",
+  "model": {
+    "model_id": "baidu/Qianfan-OCR",
+    "model_path": "/home/neilton/dev/tcc-sml/qianfan-ocr-comparison/models/Qianfan-OCR",
+    "precision": "BF16"
+  },
+  "offline_inference": true,
+  "prompt_path": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/prompts/extract_total_items_v1.txt",
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+  "result_sha256": "89c60100de0a425f00828d1573fe35b68f69e7707c52ef879b22eda7a7e033a6",
+  "run_id": "2026-08-23-qianfan-ocr-cord-validation-n100-bf16",
+  "sample_sha256": "d73bc7e354c73256948327d920f3306a22ea7b9c9b242c16b3058d081fb2405c",
+  "sample_size": 100,
+  "sample_source": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/runs/2026-08-22-cord-all796-validation-n100/validation-sample.json",
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-23T09:50:39.346281+00:00",
+  "status": "complete"
+}

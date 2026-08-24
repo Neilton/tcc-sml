@@ -1,0 +1,24 @@
+{
+  "api_key_recorded": false,
+  "arm": "QF",
+  "completed_at_utc": "2026-08-23T14:44:45.438164+00:00",
+  "generation": {
+    "do_sample": false,
+    "repair_attempts": 0
+  },
+  "manifest_sha256": "1fdef64efa4c6bbf5c15a34df57371921010827d3e91466957cb3223f8fd6174",
+  "max_tokens": 512,
+  "model": "baidu/Qianfan-OCR",
+  "n_documents": 5,
+  "prompt_sha256": "90d8e2042322f712ef50cc476061c60e8564fd9221aeb4dc039d524cf3ee8641",
+  "result_sha256": "bfe4be96e9b75963f76a805dc8d4e49bf54de0d5c1e86c60c5f28086b2de63ce",
+  "runtime": {
+    "cuda_device": "NVIDIA GeForce RTX 5060 Ti",
+    "parameter_device": "cuda:0",
+    "precision": "bfloat16"
+  },
+  "schema_sha256": "5d55d3c8da80c281cd21f0e1f7c9ef07d454233f73ab12eea580aad846a90c74",
+  "selection_sha256": "6f4e5419c6e1883598c536fbdfbe4a42b8cbc845a7fa72ba79673b117af5b919",
+  "started_at_utc": "2026-08-23T14:44:20.367022+00:00",
+  "status": "complete"
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Capitalism, Socialism and Democracy",
+  "meta_description": "Síntese da análise de Joseph Schumpeter sobre o conceito de 'destruição criativa' e o futuro do capitalismo.",
+  "key_takeaways": [
+    "O capitalismo é um processo evolutivo contínuo impulsionado pela inovação tecnológica.",
+    "O conceito de 'destruição criativa' descreve como novas inovações substituem os métodos antigos e obsoletos.",
+    "O sucesso do capitalismo pode levar à sua própria ruína devido a fatores sociológicos e políticos."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Destruição Criativa"
+    }
+  ],
+  "body": "# Capitalism, Socialism and Democracy\n\nSchumpeter apresenta uma visão dinâmica do capitalismo onde o empreendedor é a figura central do processo inovador...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Capitalism, Socialism and Democracy",
+      "author": {
+        "@type": "Person",
+        "name": "Joseph Schumpeter"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Capitalism,_Socialism_and_Democracy",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Símbolo de fênix representando destruição e recriação"
+  ]
+}

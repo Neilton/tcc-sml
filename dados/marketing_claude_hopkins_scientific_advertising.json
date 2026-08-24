@@ -1,0 +1,51 @@
+{
+  "title": "Scientific Advertising",
+  "meta_description": "Claude Hopkins' foundational text that introduced split testing and data-driven marketing.",
+  "key_takeaways": [
+    "Advertising is multiplied salesmanship; it must be measurable.",
+    "Always use split testing (A/B testing) to determine what works best.",
+    "Specific claims are always more effective than generalities."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Birth of Data-Driven Marketing"
+    },
+    {
+      "level": 2,
+      "text": "Salesmanship in Print"
+    },
+    {
+      "level": 2,
+      "text": "The Importance of Specifics"
+    }
+  ],
+  "body": "Written in 1923, Claude Hopkins' *Scientific Advertising* is perhaps the most important foundational text on direct response marketing. Hopkins argued against 'branding' for the sake of branding, insisting that advertising is simply 'salesmanship in print' and must be held accountable for ROI. He introduced the concepts of split testing, coupon tracking, and risk-reversals (guarantees). He emphasized that specific facts and figures out-perform vague superlatives every time.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is scientific advertising?",
+      "answer": "The practice of using measurable data, like split testing and tracked responses, to validate advertising effectiveness."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Scientific Advertising",
+      "author": {
+        "@type": "Person",
+        "name": "Claude Hopkins"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_Advertising",
+      "attribution": "Scientific Advertising Book"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A vintage direct response coupon",
+    "Claude Hopkins portrait"
+  ]
+}

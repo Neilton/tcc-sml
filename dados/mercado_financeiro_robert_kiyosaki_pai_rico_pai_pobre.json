@@ -1,0 +1,42 @@
+{
+  "title": "Pai Rico, Pai Pobre: Educação Financeira e Fluxo de Caixa",
+  "meta_description": "Princípios fundamentais de finanças pessoais de Robert Kiyosaki, ensinando a distinção crucial entre ativos e passivos.",
+  "key_takeaways": [
+    "Ativos colocam dinheiro no seu bolso; passivos tiram dinheiro do seu bolso.",
+    "Não trabalhe pelo dinheiro; faça o dinheiro trabalhar por você.",
+    "A casa onde você mora não é necessariamente um ativo, ela é um passivo se só gera despesas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Corrida dos Ratos e a Independência Financeira"
+    }
+  ],
+  "body": "Robert Kiyosaki, no mega best-seller 'Pai Rico, Pai Pobre', foca em alfabetização financeira para a massa. O grande diferencial de sua teoria é sua definição contábil simplificada: as pessoas pobres e de classe média adquirem passivos (carros caros, casas gigantes) achando que são ativos, o que as prende na 'Corrida dos Ratos'. Os ricos, por outro lado, compram ativos geradores de renda (imóveis de aluguel, ações que pagam dividendos, direitos autorais). Quando a renda passiva dos ativos supera as despesas mensais, atinge-se a independência financeira.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é a Corrida dos Ratos?",
+      "answer": "O ciclo sem fim de trabalhar para ganhar um salário, pagar dívidas e impostos, ficar sem dinheiro, e precisar trabalhar de novo (sem nunca construir patrimônio duradouro)."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Pai Rico, Pai Pobre",
+      "author": {
+        "@type": "Person",
+        "name": "Robert Kiyosaki"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.richdad.com/",
+      "attribution": "Robert Kiyosaki"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Hamster correndo em uma roda e uma seta apontando a saída da gaiola"
+  ]
+}

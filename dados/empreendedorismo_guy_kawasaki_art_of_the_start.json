@@ -1,0 +1,52 @@
+{
+  "title": "A Arte do Início (The Art of the Start)",
+  "meta_description": "Dicas essenciais e motivacionais de Guy Kawasaki para lançar sua startup sem complicação e com muito significado.",
+  "key_takeaways": [
+    "Crie 'Significado', não dinheiro. Fazer dinheiro deve ser consequência de resolver um problema real.",
+    "Crie um mantra de 3 a 4 palavras, não uma declaração de missão entediante.",
+    "A regra 10-20-30 do PowerPoint: 10 slides, 20 minutos, fonte tamanho 30.",
+    "Pense grande e lance rápido (Não espere a perfeição)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Foque no Significado"
+    },
+    {
+      "level": 2,
+      "text": "O Fim da Missão Corporativa"
+    },
+    {
+      "level": 2,
+      "text": "A Regra 10-20-30"
+    }
+  ],
+  "body": "# Foque no Significado\n\nGuy Kawasaki, ex-evangelista chefe da Apple, defende que a principal meta de começar um negócio é fazer o mundo um lugar melhor. A motivação pura e genuína (o Significado) é o que atrai cofundadores incríveis e os primeiros grandes clientes.\n\n## O Fim da Missão Corporativa\n\nKawasaki odeia declarações de missão gigantescas que ninguém na empresa consegue decorar. Ele sugere o uso de 'Mantras'. O mantra da Nike é 'Authentic athletic performance'. É curto, direto, e baliza todas as decisões dos funcionários.\n\n## A Regra 10-20-30\n\nPara apresentar ideias a investidores ou clientes (pitching), o limite deve ser draconiano: exatamente 10 slides, apresentação feita em apenas 20 minutos (deixando tempo para discussão), e usar fontes gigantes (tamanho 30) para forçar o apresentador a não ler do slide e sim a contar uma história.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é a regra 10/20/30?",
+      "answer": "Um guia de Guy Kawasaki para pitches: 10 slides, 20 minutos de duração, e fontes tamanho 30 no PowerPoint."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Arte do Início (The Art of the Start)",
+      "author": {
+        "@type": "Person",
+        "name": "Guy Kawasaki"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://guykawasaki.com/books/the-art-of-the-start/",
+      "attribution": "The Art of the Start - Guy Kawasaki"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mantra vs Declaração de Missão",
+    "Foto de Guy Kawasaki"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Startup Playbook",
+  "meta_description": "O manual essencial de Sam Altman (Y Combinator e OpenAI) com os princípios fundamentais para construir uma grande startup.",
+  "key_takeaways": [
+    "É melhor ter um grupo pequeno de usuários que ame o seu produto do que muitos que apenas gostem.",
+    "Grandes startups têm uma vantagem monopolista disfarçada e um modelo de negócios claro.",
+    "Fundadores devem estar focados obsessivamente no produto e em falar com clientes.",
+    "Não perca tempo brincando de startup (eventos de networking, relações públicas prematuras)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Produto Acima de Tudo"
+    },
+    {
+      "level": 2,
+      "text": "Amor do Usuário vs Simpatia"
+    },
+    {
+      "level": 2,
+      "text": "Foco Implacável"
+    }
+  ],
+  "body": "# O Produto Acima de Tudo\n\nNo Startup Playbook, Sam Altman condensa anos de sabedoria da Y Combinator. O mantra central é: faça um produto tão bom que as pessoas queiram recomendá-lo espontaneamente aos amigos. O resto flui a partir disso.\n\n## Amor do Usuário vs Simpatia\n\nConstruir algo para um nicho que ama a solução é muito mais seguro e escalável. Quando as pessoas apenas 'gostam' do produto, elas raramente continuam engajadas a longo prazo, e o custo de aquisição de novos clientes esgota o caixa da empresa.\n\n## Foco Implacável\n\nAltman avisa que distrações matam empresas. Os fundadores frequentemente caem na armadilha de focar em cultura corporativa e branding antes de alcançar o 'Product-Market Fit'. A vida da startup deve consistir apenas em duas ações primárias: construir código (produto) e conversar com clientes.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é o 'Product-Market Fit'?",
+      "answer": "É o momento em que o produto ressoa tão bem com o mercado que a demanda excede a capacidade de atendimento da startup."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Startup Playbook",
+      "author": {
+        "@type": "Person",
+        "name": "Sam Altman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://playbook.samaltman.com/",
+      "attribution": "Startup Playbook - Sam Altman"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Sam Altman falando na Y Combinator",
+    "Usuário amando um produto digital"
+  ]
+}

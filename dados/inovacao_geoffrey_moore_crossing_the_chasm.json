@@ -1,0 +1,51 @@
+{
+  "title": "Atravessando o Abismo: Marketing e Vendas de Produtos de Alta Tecnologia",
+  "meta_description": "Geoffrey Moore explica o desafio crítico ('o abismo') que empresas de tecnologia enfrentam ao tentar passar dos adotantes iniciais para a maioria pragmática.",
+  "key_takeaways": [
+    "Existe um abismo significativo entre os 'early adopters' (visionários) e a 'early majority' (pragmáticos).",
+    "Visionários compram tecnologia para obter uma vantagem estratégica revolucionária.",
+    "Pragmáticos compram tecnologia para melhorar a produtividade de operações existentes e exigem referências sólidas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Ciclo de Adoção de Tecnologia"
+    },
+    {
+      "level": 2,
+      "text": "Entendendo o Abismo"
+    },
+    {
+      "level": 2,
+      "text": "A Estratégia de Nicho"
+    }
+  ],
+  "body": "## O Ciclo de Adoção de Tecnologia\n\nGeoffrey Moore adapta o modelo clássico de difusão de inovações e identifica que o mercado não flui de maneira suave de um segmento para outro. \n\n## Entendendo o Abismo\n\nO 'abismo' ocorre porque os pragmáticos não confiam nas referências dos visionários. Eles querem referências de pessoas do seu próprio setor. Sem essas referências, o produto paralisa no abismo.\n\n## A Estratégia de Nicho\n\nPara cruzar o abismo, a empresa deve mirar em um nicho muito específico dentro da maioria inicial e dominá-lo completamente (a estratégia 'bowling alley'), antes de tentar conquistar o mercado mais amplo.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é o abismo no ciclo de vida da tecnologia?",
+      "answer": "É a transição perigosa entre vender para adotantes iniciais visionários e vender para a adoção em massa pelos pragmáticos."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Atravessando o Abismo: Marketing e Vendas de Produtos de Alta Tecnologia",
+      "author": {
+        "@type": "Person",
+        "name": "Geoffrey Moore"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/crossing-the-chasm",
+      "attribution": "HarperBusiness"
+    }
+  ],
+  "image_alt_suggestions": [
+    "O ciclo de adoção de tecnologia mostrando o abismo",
+    "Pino de boliche simbolizando a estratégia de nicho"
+  ]
+}

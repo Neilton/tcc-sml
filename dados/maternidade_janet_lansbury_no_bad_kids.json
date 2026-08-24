@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: No Bad Kids - Janet Lansbury",
+  "meta_description": "Disciplina respeitosa para bebês e crianças pequenas com foco na aceitação das emoções.",
+  "key_takeaways": [
+    "Conceito central de Janet Lansbury.",
+    "Disciplina respeitosa para bebês e crianças pequenas com foco na aceitação das emoções.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "No Bad Kids"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Janet Lansbury**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('Disciplina respeitosa para bebês e crianças pequenas com foco na aceitação das emoções.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "No Bad Kids",
+      "author": {
+        "@type": "Person",
+        "name": "Janet Lansbury"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/NoBadKids",
+      "attribution": "Janet Lansbury"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

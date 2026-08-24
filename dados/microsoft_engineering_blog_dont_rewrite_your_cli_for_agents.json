@@ -1,0 +1,38 @@
+{
+  "title": "Don't rewrite your CLI for agents",
+  "meta_description": "An architectural comparison of using flat CLI arguments versus structured JSON payloads for AI agent interactions, highlighting costs, correctness, and shell escaping trade-offs.",
+  "key_takeaways": [
+    "Traditional flat CLI arguments (args) provide constraints that lead to higher correctness and lower costs for AI agents.",
+    "Using a single --json payload results in 4x to 11x higher costs due to output token retries and structure management failures.",
+    "Shell escaping (especially in PowerShell vs Bash) introduces a significant reliability tax for JSON payloads.",
+    "Constraints help AI models by defining a strict input space, whereas JSON requires the model to manage syntax, nesting, and escaping."
+  ],
+  "headings": [
+    {"level": 1, "text": "Don't rewrite your CLI for agents"},
+    {"level": 2, "text": "What we tested"},
+    {"level": 2, "text": "Correctness: args swept"},
+    {"level": 2, "text": "The cost"},
+    {"level": 2, "text": "The shell escaping tax"},
+    {"level": 2, "text": "Why constraints help agents"}
+  ],
+  "body": "# Don't rewrite your CLI for agents\n\nWhen designing CLI tools for AI agents, a common assumption is that agents, which naturally \"think\" in structured formats, would perform better when passing configuration as a single `--json` payload rather than traditional flat CLI arguments. However, architectural testing reveals a strong trade-off favoring flat arguments.\n\n## The Trade-offs of CLI Interfaces for Agents\n\n### 1. Structure Management vs. Input Constraints\n- **JSON Payloads**: Require the model to autonomously manage syntax validity, field names, data types, and correct nesting. This unconstrained freedom introduces multiple failure points.\n- **Flat Args**: The `--help` definitions inherently constrain the input space. Each option has a specific name and type, which significantly reduces the cognitive load on the agent, leading to perfect correctness even for smaller models (like Claude Haiku 4.5).\n\n### 2. Cost and Token Consumption\n- **JSON Approaches**: Result in 4x to 11x higher per-task costs. The cost driver is not the input, but the *output tokens* generated during retries. When JSON structure or syntax fails, agents attempt creative workarounds (e.g., base64 encoding, piping through temp files), burning expensive output tokens.\n- **Flat Args**: Provide an almost 100% first-pass success rate, avoiding the compounding cost of retry loops.\n\n### 3. The Shell Escaping Tax\n- **JSON Escaping**: Shells (particularly PowerShell on Windows) struggle with nested quoted strings passed inline. The agent often generates valid JSON that the shell fundamentally misinterprets or rejects. Bash on macOS handles it slightly better, but the reliance on environment-specific shell escaping introduces a severe reliability tax.\n- **Args Stability**: Flat arguments are inherently stable across varying shell environments (Bash, Zsh, PowerShell) since they do not rely on complex inline string escaping.\n\nIn conclusion, constraining the input space via traditional CLI arguments provides a more robust, deterministic, and cost-effective architecture for AI agents than forcing structured JSON payloads through shell environments.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Don't rewrite your CLI for agents",
+      "author": {
+        "@type": "Person",
+        "name": "Waldek Mastykarz"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://devblogs.microsoft.com/blog/dont-rewrite-your-cli-for-agents",
+      "attribution": "Microsoft Engineering Blog"
+    }
+  ],
+  "image_alt_suggestions": []
+}

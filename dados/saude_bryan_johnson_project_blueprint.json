@@ -1,0 +1,42 @@
+{
+  "title": "Project Blueprint: O Algoritmo 'Don't Die' de Bryan Johnson",
+  "meta_description": "A jornada extrema de Bryan Johnson para desacelerar o ritmo de envelhecimento biológico usando medição quantitativa constante e protocolos baseados em dados.",
+  "key_takeaways": [
+    "'Don't Die' é o princípio central: o foco total em evitar a deterioração celular antes de qualquer outro objetivo.",
+    "Substituir o 'Mind' (Mente) pelo algoritmo. A mente frequentemente escolhe o prazer instantâneo (pizza, açúcar), enquanto os dados corporais escolhem o que é melhor para o corpo.",
+    "Resultados exigem rigor extremo, incluindo janela de sono imutável, mais de 100 pílulas diárias e uma dieta vegana hipocalórica ultraprecisa."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Remoção do Livre Arbítrio Destrutivo"
+    },
+    {
+      "level": 2,
+      "text": "A Importância da Medição Constante"
+    }
+  ],
+  "body": "# A Remoção do Livre Arbítrio Destrutivo\n\nBryan Johnson delegou sua dieta e rotina para um algoritmo e uma equipe de médicos. O objetivo é remover os desejos noturnos da mente que sempre nos sabotam.\n\n## A Importância da Medição Constante\nNão se pode hackear o que não se mede. O Blueprint mede tudo: variabilidade da frequência cardíaca, ereções noturnas, inflamação celular, velocidade da onda de pulso e marcadores epigenéticos para comprovar a eficácia das intervenções.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Project Blueprint",
+      "author": {
+        "@type": "Person",
+        "name": "Bryan Johnson"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://blueprint.bryanjohnson.com/",
+      "attribution": "Bryan Johnson, Blueprint"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico do Ritmo de Envelhecimento",
+    "Bandeja de Suplementos do Blueprint"
+  ]
+}

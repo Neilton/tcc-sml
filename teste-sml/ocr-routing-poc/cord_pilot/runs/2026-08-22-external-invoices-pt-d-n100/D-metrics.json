@@ -1,0 +1,826 @@
+{
+  "failure": {
+    "count": 0,
+    "denominator": 100,
+    "rate": 0.0
+  },
+  "generation_latency_seconds": {
+    "max": 67.40432500500174,
+    "median": 23.83459456700075,
+    "min": 14.85246287100017
+  },
+  "missing_predicted_total": {
+    "count": 3,
+    "denominator": 100,
+    "rate": 0.03
+  },
+  "n_documents": 100,
+  "per_document": [
+    {
+      "document_id": "invoices_receipts_pt:20210215_172736",
+      "generation_seconds": 51.770669497997005,
+      "gold_total_normalized": "24.45",
+      "predicted_total": "24.45",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210430_001831",
+      "generation_seconds": 25.149020083001233,
+      "gold_total_normalized": "2.10",
+      "predicted_total": "2,10",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_165120",
+      "generation_seconds": 20.30134778300271,
+      "gold_total_normalized": "57.00",
+      "predicted_total": "57,00 €",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_211236",
+      "generation_seconds": 20.671623352998722,
+      "gold_total_normalized": "1.05",
+      "predicted_total": "1,05",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_182307",
+      "generation_seconds": 21.02245006299927,
+      "gold_total_normalized": "11.60",
+      "predicted_total": "11,60 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210509_000636",
+      "generation_seconds": 25.098675537999952,
+      "gold_total_normalized": "12.20",
+      "predicted_total": "12,20 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_184348",
+      "generation_seconds": 43.74912080399736,
+      "gold_total_normalized": "19.50",
+      "predicted_total": "e19.50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210427_162556",
+      "generation_seconds": 15.501410373002727,
+      "gold_total_normalized": "4.30",
+      "predicted_total": "4,38 Eur",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210323_175110",
+      "generation_seconds": 21.345804120999674,
+      "gold_total_normalized": "52.10",
+      "predicted_total": "52,10",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210509_002353",
+      "generation_seconds": 30.45905282199965,
+      "gold_total_normalized": "46.80",
+      "predicted_total": "46,80 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_182749",
+      "generation_seconds": 19.435831063001388,
+      "gold_total_normalized": "4.50",
+      "predicted_total": "4,50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210322_135306",
+      "generation_seconds": 14.94563721400118,
+      "gold_total_normalized": "20.95",
+      "predicted_total": null,
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_174017",
+      "generation_seconds": 27.710963507000997,
+      "gold_total_normalized": "16.60",
+      "predicted_total": "16.60",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210509_002214",
+      "generation_seconds": 21.059079986000143,
+      "gold_total_normalized": "10.00",
+      "predicted_total": "10,00 €",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210323_170326",
+      "generation_seconds": 33.10811130699949,
+      "gold_total_normalized": "50.90",
+      "predicted_total": "50,90 €",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_235141",
+      "generation_seconds": 32.76536835300067,
+      "gold_total_normalized": "155.00",
+      "predicted_total": "155,00 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_173428",
+      "generation_seconds": 19.75108152199755,
+      "gold_total_normalized": "2.20",
+      "predicted_total": "2,20 Eur",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210323_165511",
+      "generation_seconds": 31.384778214000107,
+      "gold_total_normalized": "84.20",
+      "predicted_total": "84,20 €",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210316_213410",
+      "generation_seconds": 21.051482443999703,
+      "gold_total_normalized": "1.18",
+      "predicted_total": "Eur 1,18",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210324_200206",
+      "generation_seconds": 24.059194581997872,
+      "gold_total_normalized": "10.50",
+      "predicted_total": "10,50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_181157",
+      "generation_seconds": 25.689858658002777,
+      "gold_total_normalized": "31.85",
+      "predicted_total": "31,85 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_170528",
+      "generation_seconds": 20.10178698799791,
+      "gold_total_normalized": "4.38",
+      "predicted_total": "4,38 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_200147",
+      "generation_seconds": 20.508685557997524,
+      "gold_total_normalized": "40.00",
+      "predicted_total": "40.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_235656",
+      "generation_seconds": 27.279849869999452,
+      "gold_total_normalized": "49.90",
+      "predicted_total": "49,90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_235847",
+      "generation_seconds": 29.506712768998113,
+      "gold_total_normalized": "18.99",
+      "predicted_total": "18,99",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_170507",
+      "generation_seconds": 22.86955604600007,
+      "gold_total_normalized": "39.99",
+      "predicted_total": "39.99",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_174653",
+      "generation_seconds": 44.347071304000565,
+      "gold_total_normalized": "40.20",
+      "predicted_total": "40.20",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_213758",
+      "generation_seconds": 21.188397211997653,
+      "gold_total_normalized": "18.00",
+      "predicted_total": "Eur 18,00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_172440",
+      "generation_seconds": 28.15121944600105,
+      "gold_total_normalized": "24.37",
+      "predicted_total": "24.37 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_172948",
+      "generation_seconds": 20.332232849999855,
+      "gold_total_normalized": "3.00",
+      "predicted_total": "€ 3,00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_172022",
+      "generation_seconds": 21.720755199999985,
+      "gold_total_normalized": "19.95",
+      "predicted_total": "19.95 Euros",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210321_120551",
+      "generation_seconds": 21.492979905997345,
+      "gold_total_normalized": "76.85",
+      "predicted_total": "76,85",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_184609",
+      "generation_seconds": 25.916850945999613,
+      "gold_total_normalized": "97.23",
+      "predicted_total": "97,23",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_182133",
+      "generation_seconds": 21.179334704997018,
+      "gold_total_normalized": "6.51",
+      "predicted_total": "6,51",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_162425",
+      "generation_seconds": 19.919672392999928,
+      "gold_total_normalized": "8.25",
+      "predicted_total": "8.25 Euros",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_210844",
+      "generation_seconds": 19.53865839500213,
+      "gold_total_normalized": "1.88",
+      "predicted_total": "1,88",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_200454",
+      "generation_seconds": 46.25262898100118,
+      "gold_total_normalized": "8.61",
+      "predicted_total": "8,61",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_202709",
+      "generation_seconds": 20.313310675999674,
+      "gold_total_normalized": "9.00",
+      "predicted_total": "9,00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210320_164019",
+      "generation_seconds": 20.50300880099894,
+      "gold_total_normalized": "76.85",
+      "predicted_total": "76,85",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_162717",
+      "generation_seconds": 25.56667552699946,
+      "gold_total_normalized": "127.00",
+      "predicted_total": "127,00 €",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_182734",
+      "generation_seconds": 19.279794482001307,
+      "gold_total_normalized": "5.00",
+      "predicted_total": "5.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210323_171049",
+      "generation_seconds": 20.14566923899838,
+      "gold_total_normalized": "6.00",
+      "predicted_total": "Eur 6,00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210316_220316",
+      "generation_seconds": 51.37934086700261,
+      "gold_total_normalized": "140.66",
+      "predicted_total": "140.66",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_143659",
+      "generation_seconds": 21.09107606299949,
+      "gold_total_normalized": "1.95",
+      "predicted_total": "Total: 1.95 Euros",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_200638",
+      "generation_seconds": 22.47782398599884,
+      "gold_total_normalized": "5.00",
+      "predicted_total": "Eur 5,00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_205649",
+      "generation_seconds": 27.67240325899911,
+      "gold_total_normalized": "36.69",
+      "predicted_total": "36,69 €",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210320_172214",
+      "generation_seconds": 31.200121191002836,
+      "gold_total_normalized": "16.34",
+      "predicted_total": "16,34",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210318_123736",
+      "generation_seconds": 15.683094453001104,
+      "gold_total_normalized": "7.50",
+      "predicted_total": "EUR 7.50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_191413",
+      "generation_seconds": 20.702704033999908,
+      "gold_total_normalized": "12.30",
+      "predicted_total": "12.30",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_182317",
+      "generation_seconds": 29.36260687399772,
+      "gold_total_normalized": "6.30",
+      "predicted_total": "€ 6.30",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_211110",
+      "generation_seconds": 36.32329863100313,
+      "gold_total_normalized": "25.45",
+      "predicted_total": "25,45€",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_202314",
+      "generation_seconds": 21.486911967000196,
+      "gold_total_normalized": "28.40",
+      "predicted_total": "28.40",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210324_200647",
+      "generation_seconds": 15.29399157700027,
+      "gold_total_normalized": "4.30",
+      "predicted_total": "4,30",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210324_200238",
+      "generation_seconds": 39.32820206100223,
+      "gold_total_normalized": "11.70",
+      "predicted_total": "Eur 11,70",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_204723",
+      "generation_seconds": 19.978906999000174,
+      "gold_total_normalized": "7.00",
+      "predicted_total": "7,00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210322_161701",
+      "generation_seconds": 29.433700130000943,
+      "gold_total_normalized": "1.72",
+      "predicted_total": "1,72",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_190725",
+      "generation_seconds": 19.943915877996915,
+      "gold_total_normalized": "2.10",
+      "predicted_total": "2,10",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_172854",
+      "generation_seconds": 29.357673149999755,
+      "gold_total_normalized": "3.32",
+      "predicted_total": "3,32 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_142929",
+      "generation_seconds": 25.72725463399911,
+      "gold_total_normalized": "9.95",
+      "predicted_total": "Total: 9.95 Euros",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_235729",
+      "generation_seconds": 31.77514895099739,
+      "gold_total_normalized": "41.40",
+      "predicted_total": "41,40",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_164548",
+      "generation_seconds": 24.50809559499976,
+      "gold_total_normalized": "16.49",
+      "predicted_total": "16,49",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210323_162400",
+      "generation_seconds": 25.11999457800266,
+      "gold_total_normalized": "3.48",
+      "predicted_total": "3.48",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210217_033804",
+      "generation_seconds": 20.7264291950014,
+      "gold_total_normalized": "11.32",
+      "predicted_total": "11,32 €",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210318_201052",
+      "generation_seconds": 20.19293302799997,
+      "gold_total_normalized": "38.40",
+      "predicted_total": "38,40",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_203717",
+      "generation_seconds": 26.018072389997542,
+      "gold_total_normalized": "1.79",
+      "predicted_total": "1,79",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_210550",
+      "generation_seconds": 24.383378020000237,
+      "gold_total_normalized": "10.75",
+      "predicted_total": "Eur 10,75",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_172521",
+      "generation_seconds": 34.63713463399836,
+      "gold_total_normalized": "13.20",
+      "predicted_total": "13,20 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_172546",
+      "generation_seconds": 21.408134689998406,
+      "gold_total_normalized": "2.00",
+      "predicted_total": "20,00 EUR",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210509_000243",
+      "generation_seconds": 23.90471524699751,
+      "gold_total_normalized": "62.50",
+      "predicted_total": "62,50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210324_190401",
+      "generation_seconds": 14.85246287100017,
+      "gold_total_normalized": "0.35",
+      "predicted_total": null,
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210509_000433",
+      "generation_seconds": 41.23452992899911,
+      "gold_total_normalized": "121.30",
+      "predicted_total": "121,30 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_141337",
+      "generation_seconds": 20.419840645001386,
+      "gold_total_normalized": "19.90",
+      "predicted_total": "19,90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_220600",
+      "generation_seconds": 20.333620255001733,
+      "gold_total_normalized": "12.00",
+      "predicted_total": "12.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210509_002053",
+      "generation_seconds": 66.8515680260025,
+      "gold_total_normalized": "26.55",
+      "predicted_total": "26,55",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_172656",
+      "generation_seconds": 21.687154410999938,
+      "gold_total_normalized": "10.49",
+      "predicted_total": "8,39",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_235944",
+      "generation_seconds": 23.83459456700075,
+      "gold_total_normalized": "12.40",
+      "predicted_total": "12,40 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_184322",
+      "generation_seconds": 19.920515281002736,
+      "gold_total_normalized": "40.00",
+      "predicted_total": "40.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210509_000502",
+      "generation_seconds": 26.906124496999837,
+      "gold_total_normalized": "11.90",
+      "predicted_total": "11.90 Euros",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210323_173522",
+      "generation_seconds": 47.80963977499778,
+      "gold_total_normalized": "116.63",
+      "predicted_total": "116.63 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_170051",
+      "generation_seconds": 67.40432500500174,
+      "gold_total_normalized": "14.50",
+      "predicted_total": "5,50 EUI",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210318_115323",
+      "generation_seconds": 16.28360777999842,
+      "gold_total_normalized": "207.37",
+      "predicted_total": "207,37€",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_213727",
+      "generation_seconds": 31.019862305998686,
+      "gold_total_normalized": "2.40",
+      "predicted_total": "2,40",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_214356",
+      "generation_seconds": 21.841395462000946,
+      "gold_total_normalized": "72.70",
+      "predicted_total": "€ 72,70",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210215_160646",
+      "generation_seconds": 32.009542306001094,
+      "gold_total_normalized": "22.71",
+      "predicted_total": "22,71",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_182055",
+      "generation_seconds": 14.98139017399808,
+      "gold_total_normalized": "1.35",
+      "predicted_total": null,
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_202833",
+      "generation_seconds": 21.40597846200035,
+      "gold_total_normalized": "4.99",
+      "predicted_total": "4,99€",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_194128",
+      "generation_seconds": 41.11622525100029,
+      "gold_total_normalized": "9.95",
+      "predicted_total": "9,95",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_163107",
+      "generation_seconds": 21.151051712997287,
+      "gold_total_normalized": "8.00",
+      "predicted_total": "8,00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_181303",
+      "generation_seconds": 20.48330153200004,
+      "gold_total_normalized": "80.00",
+      "predicted_total": "€0.00",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210323_184736",
+      "generation_seconds": 26.4989792569977,
+      "gold_total_normalized": "2.09",
+      "predicted_total": "2,09",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210429_191634",
+      "generation_seconds": 21.308190142000967,
+      "gold_total_normalized": "24.10",
+      "predicted_total": "24.10",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210323_194644",
+      "generation_seconds": 35.098220838997804,
+      "gold_total_normalized": "35.00",
+      "predicted_total": "35,00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_150825",
+      "generation_seconds": 29.695953447997454,
+      "gold_total_normalized": "81.50",
+      "predicted_total": "81,50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210507_191020",
+      "generation_seconds": 21.86992825699417,
+      "gold_total_normalized": "0.80",
+      "predicted_total": "0,80 Eur",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210428_192622",
+      "generation_seconds": 15.912075956999615,
+      "gold_total_normalized": "24.90",
+      "predicted_total": "24,90€",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_202607",
+      "generation_seconds": 27.89529529200081,
+      "gold_total_normalized": "143.94",
+      "predicted_total": "143.94",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210326_113614",
+      "generation_seconds": 34.129442803998245,
+      "gold_total_normalized": "22.45",
+      "predicted_total": "22.45 EUR",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210508_205013",
+      "generation_seconds": 42.049423251002736,
+      "gold_total_normalized": "20.50",
+      "predicted_total": "e 20.50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210318_171529",
+      "generation_seconds": 20.147418361993914,
+      "gold_total_normalized": "8.00",
+      "predicted_total": "8,00€",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "invoices_receipts_pt:20210323_194608",
+      "generation_seconds": 39.08110348400078,
+      "gold_total_normalized": "9.30",
+      "predicted_total": "9.30",
+      "status": "success",
+      "total_numeric_em": true
+    }
+  ],
+  "protocol": "external_total_only_v1",
+  "total_numeric_em": {
+    "applicable": 100,
+    "correct": 92,
+    "rate": 0.92
+  }
+}

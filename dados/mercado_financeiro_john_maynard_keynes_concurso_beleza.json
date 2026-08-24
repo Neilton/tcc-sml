@@ -1,0 +1,42 @@
+{
+  "title": "O Concurso de Beleza de Keynes e os Instintos Animais",
+  "meta_description": "A teoria inovadora de John Maynard Keynes sobre psicologia de mercado, 'Animal Spirits' e expectativas.",
+  "key_takeaways": [
+    "O mercado acionário funciona como um 'concurso de beleza' onde os juízes escolhem quem os outros juízes acharão mais bonita.",
+    "O termo 'Animal Spirits' descreve a emoção instintiva, irracional e impulsiva que guia a economia.",
+    "No longo prazo estaremos todos mortos; as ações estatais importam para estabilizar o curto prazo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Comportamento de Manada e Especulação"
+    }
+  ],
+  "body": "John Maynard Keynes, pai da macroeconomia moderna, descreveu o mercado financeiro como especulativo em sua obra clássica (capítulo 12 da 'Teoria Geral'). Ele propôs a metáfora do concurso de beleza: os investidores não escolhem as ações que consideram fundamentalmente as melhores, mas as que acreditam que a maioria dos outros investidores considerará melhores. Essa reflexão genial antecede o que hoje chamamos de Finanças Comportamentais. Ele provou que a confiança dos investidores é regida pelos 'espíritos animais', causando as bolhas e os pânicos de mercado.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'Animal Spirits'?",
+      "answer": "É o impulso emocional não racional que leva as pessoas a investirem ou correrem riscos. É o oposto de cálculos lógicos puramente racionais."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Concurso de Beleza de Keynes",
+      "author": {
+        "@type": "Person",
+        "name": "John Maynard Keynes"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Keynesian_beauty_contest",
+      "attribution": "John Maynard Keynes"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Juízes de concurso olhando não para os modelos, mas um para o outro"
+  ]
+}

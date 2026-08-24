@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: The Body Keeps the Score - Bessel van der Kolk",
+  "meta_description": "Compreendendo o impacto do trauma no corpo e na mente em desenvolvimento.",
+  "key_takeaways": [
+    "Conceito central de Bessel van der Kolk.",
+    "Compreendendo o impacto do trauma no corpo e na mente em desenvolvimento.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Body Keeps the Score"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Bessel van der Kolk**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('Compreendendo o impacto do trauma no corpo e na mente em desenvolvimento.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Body Keeps the Score",
+      "author": {
+        "@type": "Person",
+        "name": "Bessel van der Kolk"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/TheBodyKeepstheScore",
+      "attribution": "Bessel van der Kolk"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

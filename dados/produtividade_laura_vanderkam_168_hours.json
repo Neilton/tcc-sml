@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: 168 Hours - Laura Vanderkam",
+  "meta_description": "Você tem mais tempo do que pensa. Como mapear sua semana para encaixar suas verdadeiras prioridades.",
+  "key_takeaways": [
+    "Conceito central de Laura Vanderkam.",
+    "Você tem mais tempo do que pensa. Como mapear sua semana para encaixar suas verdadeiras prioridades.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "168 Hours"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Laura Vanderkam**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('Você tem mais tempo do que pensa. Como mapear sua semana para encaixar suas verdadeiras prioridades.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "168 Hours",
+      "author": {
+        "@type": "Person",
+        "name": "Laura Vanderkam"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/168Hours",
+      "attribution": "Laura Vanderkam"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

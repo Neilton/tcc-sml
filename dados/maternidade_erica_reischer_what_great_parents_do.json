@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: What Great Parents Do - Erica Reischer",
+  "meta_description": "75 estratégias simples para criar filhos excepcionais e felizes.",
+  "key_takeaways": [
+    "Conceito central de Erica Reischer.",
+    "75 estratégias simples para criar filhos excepcionais e felizes.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "What Great Parents Do"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Erica Reischer**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('75 estratégias simples para criar filhos excepcionais e felizes.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "What Great Parents Do",
+      "author": {
+        "@type": "Person",
+        "name": "Erica Reischer"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/WhatGreatParentsDo",
+      "attribution": "Erica Reischer"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

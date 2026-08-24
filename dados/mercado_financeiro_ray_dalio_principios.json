@@ -1,0 +1,42 @@
+{
+  "title": "Princípios de Ray Dalio: Meritocracia de Ideias",
+  "meta_description": "Descubra como Ray Dalio construiu a Bridgewater Associates baseando-se na verdade radical e na transparência.",
+  "key_takeaways": [
+    "A dor mais a reflexão leva ao progresso.",
+    "Pratique a transparência radical e a verdade radical.",
+    "A meritocracia de ideias garante que as melhores decisões prevaleçam, independentemente da hierarquia."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Princípios de Vida e Trabalho"
+    }
+  ],
+  "body": "Ray Dalio, fundador do maior hedge fund do mundo, a Bridgewater Associates, defende que a vida e o mercado financeiro funcionam como máquinas e podem ser compreendidos por meio de princípios claros. O pilar do seu sucesso é a 'Meritocracia de Ideias', onde as decisões são tomadas com base no peso da credibilidade das pessoas, e não no cargo. Dalio incentiva o confronto construtivo e a transparência radical para minimizar pontos cegos e melhorar continuamente os processos de investimento.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é a meritocracia de ideias?",
+      "answer": "Um sistema onde as melhores ideias vencem, incentivando discordâncias pensadas e avaliações baseadas em credibilidade."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Princípios de Ray Dalio",
+      "author": {
+        "@type": "Person",
+        "name": "Ray Dalio"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.principles.com/",
+      "attribution": "Ray Dalio"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual mostrando o ciclo de falha, reflexão e aprendizado"
+  ]
+}

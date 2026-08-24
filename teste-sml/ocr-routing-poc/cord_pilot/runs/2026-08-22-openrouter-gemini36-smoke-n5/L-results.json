@@ -1,0 +1,483 @@
+{
+  "arm": "L",
+  "external_egress": true,
+  "flow": "imagem→OpenRouter→Gemini 3.7 Flash multimodal",
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "metrics": {
+    "document_complete": {
+      "correct": 1,
+      "denominator": 5,
+      "rate": 0.2
+    },
+    "failure": {
+      "count": 0,
+      "denominator": 5,
+      "rate": 0.0
+    },
+    "generation_latency_seconds": {
+      "max": 5.53334,
+      "median": 3.74088,
+      "min": 3.29386
+    },
+    "item_amount_string_em": {
+      "applicable": 8,
+      "correct": 7,
+      "rate": 0.875
+    },
+    "item_description_em": {
+      "applicable": 8,
+      "correct": 6,
+      "rate": 0.75
+    },
+    "item_quantity_em": {
+      "applicable": 8,
+      "correct": 5,
+      "rate": 0.625
+    },
+    "n_documents": 5,
+    "per_document": [
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+        "generation_seconds": 3.9901,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:87:c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+        "generation_seconds": 3.74088,
+        "ordered_list_em": false,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:84:9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+        "generation_seconds": 5.53334,
+        "ordered_list_em": false,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:15:20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+        "generation_seconds": 3.29386,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:49:b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+        "generation_seconds": 3.4252800000000003,
+        "ordered_list_em": true,
+        "status": "success"
+      }
+    ],
+    "total_hallucination": {
+      "count": 1,
+      "non_applicable": 1,
+      "rate": 1.0
+    },
+    "total_string_em": {
+      "applicable": 4,
+      "correct": 3,
+      "rate": 0.75
+    }
+  },
+  "model": "google/gemini-3.6-flash",
+  "not_evidence_for": "equivalência final SLM/LLM ou generalização fora do CORD-v1",
+  "pilot_status": "exploratory_preliminary",
+  "predictions": [
+    {
+      "api": {
+        "cost_usd": 0.00111525,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 43
+        },
+        "tpot_ms": 4.02,
+        "ttft_ms": 3821.37
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "error": null,
+      "generation_seconds": 3.9901,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "26,000",
+            "description": "CHOCOLATE ECLAIR",
+            "quantity": "2"
+          }
+        ],
+        "total": "26,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "26,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "26,000"
+              },
+              "description": "CHOCOLATE ECLAIR",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "26,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "26,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=50:ground_truth",
+        "image_sha256": "8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 50,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\": \"26,000\", \"items\": [{\"description\": \"CHOCOLATE ECLAIR\", \"quantity\": \"2\", \"amount\": \"26,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0010815,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 34
+        },
+        "tpot_ms": 4.5,
+        "ttft_ms": 3592.48
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:87:c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+      "error": null,
+      "generation_seconds": 3.74088,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "29,000",
+            "description": "M-Passion Fruit Mac",
+            "quantity": "1"
+          }
+        ],
+        "total": "29,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "29,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "29,000"
+              },
+              "description": "M-Passion Fruit Mac",
+              "quantity": "1X"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "29,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "29,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=87:ground_truth",
+        "image_sha256": "c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 87,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"29,000\",\"items\":[{\"description\":\"M-Passion Fruit Mac\",\"quantity\":\"1\",\"amount\":\"29,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00140175,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1439,
+          "out": 86
+        },
+        "tpot_ms": 9.48,
+        "ttft_ms": 4727.76
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:84:9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+      "error": null,
+      "generation_seconds": 5.53334,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "24,000",
+            "description": "HAZELNUT CHOCO MT ( R )",
+            "quantity": "1"
+          },
+          {
+            "amount": "4,000",
+            "description": "PEARL ( R )",
+            "quantity": null
+          },
+          {
+            "amount": "24,000",
+            "description": "HAZELNUT CHOCO MT ( R )",
+            "quantity": "1"
+          }
+        ],
+        "total": "52,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "24,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "24,000"
+              },
+              "description": "HAZELNUT CHOCO MT (R)",
+              "quantity": "1 x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "24,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "24,000"
+              },
+              "description": "HAZELNUT CHOCO MT (R)",
+              "quantity": "1 x"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "52,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "52,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=84:ground_truth",
+        "image_sha256": "9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 84,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"52,000\",\"items\":[{\"description\":\"HAZELNUT CHOCO MT ( R )\",\"quantity\":\"1\",\"amount\":\"24,000\"},{\"description\":\"PEARL ( R )\",\"quantity\":null,\"amount\":\"4,000\"},{\"description\":\"HAZELNUT CHOCO MT ( R )\",\"quantity\":\"1\",\"amount\":\"24,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.001062,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1256,
+          "out": 32
+        },
+        "tpot_ms": 6.95,
+        "ttft_ms": 3078.52
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:15:20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+      "error": null,
+      "generation_seconds": 3.29386,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "24.000",
+            "description": "Arem Arem",
+            "quantity": "2"
+          },
+          {
+            "amount": "30.000",
+            "description": "Pepenero Pastel",
+            "quantity": "2"
+          }
+        ],
+        "total": "Rp 59.400"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "24.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "24.000"
+              },
+              "description": "Arem Arem",
+              "quantity": "2"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "30.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "30.000"
+              },
+              "description": "Pepenero Pastel",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "59.400",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "59.400"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=15:ground_truth",
+        "image_sha256": "20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 15,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"Rp 59.400\",\"items\":[{\"description\":\"Arem Arem\",\"quantity\":\"2\",\"amount\":\"24.000\"},{\"description\":\"Pepenero Pastel\",\"quantity\":\"2\",\"amount\":\"30.000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.001266,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1423,
+          "out": 53
+        },
+        "tpot_ms": 4.99,
+        "ttft_ms": 3165.89
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:49:b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+      "error": null,
+      "generation_seconds": 3.4252800000000003,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "52.000",
+            "description": "Nasi CampurBali",
+            "quantity": "1x"
+          },
+          {
+            "amount": "22.000",
+            "description": "Lemon",
+            "quantity": "1x"
+          }
+        ],
+        "total": "81.400"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "52.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "52.000"
+              },
+              "description": "Nasi CampurBali",
+              "quantity": "1x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "22.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "22.000"
+              },
+              "description": "Lemon",
+              "quantity": "1x"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": false,
+            "normalization_error": "missing",
+            "normalized_value": null,
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": null
+          },
+          "total_present": false
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=49:ground_truth",
+        "image_sha256": "b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 49,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"81.400\",\"items\":[{\"description\":\"Nasi CampurBali\",\"quantity\":\"1x\",\"amount\":\"52.000\"},{\"description\":\"Lemon\",\"quantity\":\"1x\",\"amount\":\"22.000\"}]}",
+      "status": "success"
+    }
+  ],
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+  "run_id": "2026-08-22-openrouter-gemini36-smoke-n5",
+  "run_status": "complete",
+  "sample_sha256": "53a1dc5563fbd0db8e09d2a9bb75473b3a16fa9b4d5a15cc32e7a1f6b06ffad5",
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-22T15:21:31.549713+00:00"
+}

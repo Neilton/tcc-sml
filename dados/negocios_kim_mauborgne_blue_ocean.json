@@ -1,0 +1,41 @@
+{
+  "title": "A Estratégia do Oceano Azul",
+  "meta_description": "Como criar novos mercados e tornar a concorrência irrelevante com W. Chan Kim e Renée Mauborgne.",
+  "key_takeaways": [
+    "Oceanos Vermelhos são mercados existentes com concorrência acirrada.",
+    "Oceanos Azuis são espaços de mercado inexplorados, criados através da Inovação de Valor.",
+    "A matriz Eliminar-Reduzir-Elevar-Criar ajuda a redesenhar a oferta de valor de uma empresa."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Oceanos Vermelhos vs. Azuis"
+    },
+    {
+      "level": 1,
+      "text": "Inovação de Valor"
+    }
+  ],
+  "body": "Os autores argumentam que a verdadeira vantagem não vem de competir no espaço existente (Oceano Vermelho), mas de criar novos espaços (Oceanos Azuis) onde a concorrência é irrelevante.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Estratégia do Oceano Azul",
+      "author": {
+        "@type": "Person",
+        "name": "W. Chan Kim e Renée Mauborgne"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/blueocean",
+      "attribution": "Blue Ocean Strategy Institute"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Comparação visual entre Oceano Azul e Oceano Vermelho"
+  ]
+}

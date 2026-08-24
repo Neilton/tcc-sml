@@ -1,0 +1,41 @@
+{
+  "title": "Administração de Marketing",
+  "meta_description": "Os fundamentos do marketing moderno por Philip Kotler, abordando o mix de marketing, posicionamento de mercado e valor para o cliente.",
+  "key_takeaways": [
+    "O Marketing não é apenas vendas, é a identificação e satisfação das necessidades humanas e sociais.",
+    "O mix de marketing (os 4 Ps: Produto, Preço, Praça, Promoção) é essencial para a estratégia de mercado.",
+    "Criar, comunicar e entregar valor é o núcleo da administração de marketing."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Papel do Marketing"
+    },
+    {
+      "level": 1,
+      "text": "O Mix de Marketing (4 Ps)"
+    }
+  ],
+  "body": "Considerado a bíblia do marketing, a obra de Philip Kotler define a disciplina, estruturando desde a análise do comportamento do consumidor até a construção de marcas fortes e o posicionamento de mercado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Administração de Marketing",
+      "author": {
+        "@type": "Person",
+        "name": "Philip Kotler"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/kotler",
+      "attribution": "Philip Kotler Marketing Group"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagrama dos 4 Ps do Marketing"
+  ]
+}

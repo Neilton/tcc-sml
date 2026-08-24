@@ -1,0 +1,42 @@
+{
+  "title": "A Alquimia das Finanças e a Teoria da Reflexividade",
+  "meta_description": "Desvende como George Soros aplica a teoria da reflexividade para explorar e lucrar com distorções de percepção nos mercados financeiros globais.",
+  "key_takeaways": [
+    "Os mercados não tendem ao equilíbrio; eles tendem à instabilidade, formam bolhas e quebram.",
+    "A teoria da Reflexividade: nossas percepções alteram a realidade, o que, por sua vez, altera nossas percepções (um ciclo vicioso).",
+    "Invista sobrevivendo primeiro e testando hipóteses macroeconômicas na prática."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Reflexividade e Instabilidade do Mercado"
+    }
+  ],
+  "body": "George Soros, famoso especulador macro e filantropo, aborda em 'A Alquimia das Finanças' a sua Teoria da Reflexividade. Ao contrário da teoria econômica clássica, que assume a racionalidade do investidor e o equilíbrio dos preços, Soros argumenta que os participantes do mercado muitas vezes não baseiam suas decisões na realidade, mas na sua percepção imperfeita dela. Essas percepções afetam os preços e os próprios fundamentos, criando ciclos de 'boom-and-bust'. O grande investidor macro aproveita essas falhas sistêmicas.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é a Reflexividade de Soros?",
+      "answer": "É a ideia de que a percepção dos investidores sobre o mercado afeta a realidade do próprio mercado, que por sua vez reforça as percepções originais, gerando desequilíbrio e bolhas."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Alquimia das Finanças",
+      "author": {
+        "@type": "Person",
+        "name": "George Soros"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Alchemy_of_Finance",
+      "attribution": "George Soros"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Símbolo do infinito com feedback de retroalimentação entre ações e mercado"
+  ]
+}

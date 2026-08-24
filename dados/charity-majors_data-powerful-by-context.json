@@ -1,0 +1,43 @@
+{
+  "title": "Your Data Is Made Powerful By Context (so stop destroying it already)",
+  "meta_description": "Charity Majors discusses the architectural necessity of preserving context in observability data, arguing against premature aggregation and loss of high-cardinality details.",
+  "key_takeaways": [
+    "Context is the most valuable property of telemetry data; stripping it via aggregation destroys diagnostic power.",
+    "Architectures should prioritize storing wide, high-cardinality events over pre-aggregated metrics.",
+    "The tradeoff favors higher storage costs and sophisticated querying engines over the inability to debug novel systemic failures."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Architecture of Observability Data"
+    },
+    {
+      "level": 2,
+      "text": "The Aggregation Fallacy"
+    },
+    {
+      "level": 2,
+      "text": "Tradeoffs of Wide Events"
+    }
+  ],
+  "body": "# The Architecture of Observability Data\n\nIn modern distributed systems, the architecture of how we handle telemetry data is just as critical as the application architecture itself. Charity Majors argues forcefully for the preservation of context.\n\n## The Aggregation Fallacy\n\nA common architectural pattern is to aggregate metrics early in the pipeline to save storage costs. However, this strips away the context (like user IDs, request IDs, or specific server states). When a novel failure occurs, this pre-aggregated data is often useless for finding the root cause because the specific, high-cardinality identifiers have been destroyed.\n\n## Tradeoffs of Wide Events\n\nThe proposed architectural shift is to rely on \"wide events\"—structured logs containing massive amounts of contextual key-value pairs. The tradeoff is clear: preserving this context requires storage engines capable of handling high-cardinality, high-dimensionality data without pre-aggregation, which can be more expensive and complex to operate than simple time-series databases. However, this cost is traded for the invaluable ability to query unknown-unknowns during a critical incident.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Your Data Is Made Powerful By Context (so stop destroying it already)",
+      "author": {
+        "@type": "Person",
+        "name": "Charity Majors"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://charity.wtf/2026/07/08/your-data-is-made-powerful-by-context/",
+      "attribution": "Charity Majors"
+    }
+  ],
+  "image_alt_suggestions": []
+}

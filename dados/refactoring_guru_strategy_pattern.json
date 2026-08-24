@@ -1,0 +1,42 @@
+{
+  "title": "Strategy Pattern in Modern Architecture",
+  "meta_description": "Uma visão arquitetural sobre o Padrão Strategy e como ele evita explosão combinatória em lógicas de negócio através do Princípio Open/Closed.",
+  "key_takeaways": [
+    "Substitui blocos massivos de if/else ou switches na camada de domínio.",
+    "Permite injeção de comportamento em tempo de execução via interfaces.",
+    "Adere fortemente ao Princípio Open/Closed (SOLID) - aberto para extensão, fechado para modificação.",
+    "Frequentemente usado em conjunto com Factory Patterns."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Evitando Condicionais Aninhados"
+    },
+    {
+      "level": 2,
+      "text": "Evolução do Design"
+    }
+  ],
+  "body": "## Evitando Condicionais Aninhados\n\nSistemas crescem organicamente e adicionam lógicas condicionais (ex: cálculo de frete por transportadora, algoritmos de pagamento). Se alocados em um único método de serviço, causam o anti-pattern 'God Object' ou métodos massivos difíceis de testar. O Padrão Strategy delega a execução a classes independentes (Estratégias).\n\n## Evolução do Design\n\nO trade-off do padrão Strategy é o aumento da proliferação de classes no projeto, que pode assustar iniciantes e aumentar a complexidade de navegação no código. Para mitigar, padrões modernos injetam as estratégias via IoC (Inversão de Controle) ou as reduzem a lambdas/funções de primeira classe (First-class functions) em linguagens funcionais, onde o pattern é natural.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Strategy Pattern",
+      "author": {
+        "@type": "Person",
+        "name": "Refactoring.Guru"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://refactoring.guru",
+      "attribution": "Refactoring.Guru"
+    }
+  ],
+  "image_alt_suggestions": [
+    "UML Diagram mostrando o contexto compondo a interface IStrategy"
+  ]
+}

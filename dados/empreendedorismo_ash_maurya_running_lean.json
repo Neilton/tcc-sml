@@ -1,0 +1,52 @@
+{
+  "title": "Running Lean: Como Iterar de um Plano A a um Plano que Funciona",
+  "meta_description": "Ash Maurya traduz a Lean Startup em processos práticos de engenharia para criar o produto que o mercado realmente deseja.",
+  "key_takeaways": [
+    "Ame o problema, não a solução.",
+    "Use o Lean Canvas em vez de um Plano de Negócios tradicional de 40 páginas.",
+    "Tração é a métrica principal que importa no começo.",
+    "Faça entrevistas de problema antes de criar qualquer parte do produto."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Pragmatismo na Inovação"
+    },
+    {
+      "level": 2,
+      "text": "O Lean Canvas"
+    },
+    {
+      "level": 2,
+      "text": "Entrevistas Focadas no Problema"
+    }
+  ],
+  "body": "# Pragmatismo na Inovação\n\nAsh Maurya pegou a filosofia de Eric Ries e a tornou um manual passo-a-passo acionável. A premissa central é que a maior taxa de fracasso das startups não vem de falhar no desenvolvimento, mas de construir algo que ninguém quer.\n\n## O Lean Canvas\n\nEm vez de escrever planos de negócio burocráticos, Maurya adaptou o Business Model Canvas criando o 'Lean Canvas'. É uma única página focada em problemas, soluções, métricas-chave e vantagens competitivas desleais. Sendo um documento de uma página, pode ser atualizado diariamente conforme as hipóteses mudam.\n\n## Entrevistas Focadas no Problema\n\nAntes de escrever uma linha de código, o fundador precisa validar que o problema existe e é doloroso o suficiente para o cliente pagar por ele. Isso é feito através de roteiros rigorosos de entrevistas (Problem Interviews), focando no comportamento passado do cliente, e não nas promessas para o futuro.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual a diferença entre o Business Model Canvas e o Lean Canvas?",
+      "answer": "O Lean Canvas é focado nas incertezas iniciais de uma startup (problema, solução, vantagem injusta), em vez de focar na infraestrutura de empresas já existentes."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Running Lean: Iterando do Plano A a um Plano que Funciona",
+      "author": {
+        "@type": "Person",
+        "name": "Ash Maurya"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://leanstack.com/running-lean-book",
+      "attribution": "Running Lean - Ash Maurya"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Exemplo visual do Lean Canvas",
+    "Capa do livro Running Lean"
+  ]
+}

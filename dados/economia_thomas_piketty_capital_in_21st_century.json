@@ -1,0 +1,37 @@
+{
+  "title": "Capital in the Twenty-First Century",
+  "meta_description": "Síntese do livro de Thomas Piketty sobre a dinâmica da desigualdade de riqueza no longo prazo.",
+  "key_takeaways": [
+    "A taxa de retorno sobre o capital (r) historicamente excede a taxa de crescimento econômico (g).",
+    "Essa dinâmica leva a uma concentração crescente de riqueza nas mãos de poucos.",
+    "Um imposto global sobre o capital poderia mitigar essa desigualdade sistêmica."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Fórmula r > g e Desigualdade"
+    }
+  ],
+  "body": "# Capital in the Twenty-First Century\n\nPiketty utiliza extensos dados históricos para demonstrar a tendência do capitalismo em concentrar a riqueza...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Capital in the Twenty-First Century",
+      "author": {
+        "@type": "Person",
+        "name": "Thomas Piketty"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_in_the_Twenty-First_Century",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Pirâmide financeira ilustrando a concentração de riqueza"
+  ]
+}

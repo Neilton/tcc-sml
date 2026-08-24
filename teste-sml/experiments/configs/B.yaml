@@ -1,0 +1,8 @@
+# Braço B — SLM base, sem fine-tuning (piso)
+arm: B
+generator: slm_local
+model: qwen3:4b-instruct-2507-q4_K_M
+adapter: null            # sem QLoRA
+constrained_decoding: false
+temperature: 0.0
+reps: 3

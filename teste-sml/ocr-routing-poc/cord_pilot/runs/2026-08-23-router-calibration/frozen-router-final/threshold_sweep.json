@@ -1,0 +1,709 @@
+[
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.0
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.01
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.02
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.03
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.04
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.05
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.06
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.07
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.08
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.09
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.1
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.11
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.12
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.13
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.14
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.15
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.16
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.17
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.18
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.19
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.2
+  },
+  {
+    "escalation_rate": 1.0,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.0,
+    "selective_risk": 0.0,
+    "threshold": 0.21
+  },
+  {
+    "escalation_rate": 0.99,
+    "hybrid_quality": 0.63,
+    "local_coverage": 0.01,
+    "selective_risk": 0.0,
+    "threshold": 0.22
+  },
+  {
+    "escalation_rate": 0.98,
+    "hybrid_quality": 0.62,
+    "local_coverage": 0.02,
+    "selective_risk": 0.5,
+    "threshold": 0.23
+  },
+  {
+    "escalation_rate": 0.96,
+    "hybrid_quality": 0.6,
+    "local_coverage": 0.04,
+    "selective_risk": 0.75,
+    "threshold": 0.24
+  },
+  {
+    "escalation_rate": 0.96,
+    "hybrid_quality": 0.6,
+    "local_coverage": 0.04,
+    "selective_risk": 0.75,
+    "threshold": 0.25
+  },
+  {
+    "escalation_rate": 0.96,
+    "hybrid_quality": 0.6,
+    "local_coverage": 0.04,
+    "selective_risk": 0.75,
+    "threshold": 0.26
+  },
+  {
+    "escalation_rate": 0.95,
+    "hybrid_quality": 0.6,
+    "local_coverage": 0.05,
+    "selective_risk": 0.8,
+    "threshold": 0.27
+  },
+  {
+    "escalation_rate": 0.94,
+    "hybrid_quality": 0.6,
+    "local_coverage": 0.06,
+    "selective_risk": 0.8333333333333334,
+    "threshold": 0.28
+  },
+  {
+    "escalation_rate": 0.92,
+    "hybrid_quality": 0.59,
+    "local_coverage": 0.08,
+    "selective_risk": 0.75,
+    "threshold": 0.29
+  },
+  {
+    "escalation_rate": 0.9,
+    "hybrid_quality": 0.58,
+    "local_coverage": 0.1,
+    "selective_risk": 0.7,
+    "threshold": 0.3
+  },
+  {
+    "escalation_rate": 0.88,
+    "hybrid_quality": 0.57,
+    "local_coverage": 0.12,
+    "selective_risk": 0.6666666666666666,
+    "threshold": 0.31
+  },
+  {
+    "escalation_rate": 0.87,
+    "hybrid_quality": 0.57,
+    "local_coverage": 0.13,
+    "selective_risk": 0.6153846153846154,
+    "threshold": 0.32
+  },
+  {
+    "escalation_rate": 0.85,
+    "hybrid_quality": 0.57,
+    "local_coverage": 0.15,
+    "selective_risk": 0.6,
+    "threshold": 0.33
+  },
+  {
+    "escalation_rate": 0.84,
+    "hybrid_quality": 0.57,
+    "local_coverage": 0.16,
+    "selective_risk": 0.625,
+    "threshold": 0.34
+  },
+  {
+    "escalation_rate": 0.83,
+    "hybrid_quality": 0.56,
+    "local_coverage": 0.17,
+    "selective_risk": 0.6470588235294118,
+    "threshold": 0.35
+  },
+  {
+    "escalation_rate": 0.81,
+    "hybrid_quality": 0.56,
+    "local_coverage": 0.19,
+    "selective_risk": 0.5789473684210527,
+    "threshold": 0.36
+  },
+  {
+    "escalation_rate": 0.79,
+    "hybrid_quality": 0.57,
+    "local_coverage": 0.21,
+    "selective_risk": 0.5238095238095238,
+    "threshold": 0.37
+  },
+  {
+    "escalation_rate": 0.77,
+    "hybrid_quality": 0.55,
+    "local_coverage": 0.23,
+    "selective_risk": 0.5652173913043478,
+    "threshold": 0.38
+  },
+  {
+    "escalation_rate": 0.72,
+    "hybrid_quality": 0.52,
+    "local_coverage": 0.28,
+    "selective_risk": 0.6071428571428571,
+    "threshold": 0.39
+  },
+  {
+    "escalation_rate": 0.69,
+    "hybrid_quality": 0.51,
+    "local_coverage": 0.31,
+    "selective_risk": 0.5806451612903226,
+    "threshold": 0.4
+  },
+  {
+    "escalation_rate": 0.64,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.36,
+    "selective_risk": 0.5833333333333334,
+    "threshold": 0.41
+  },
+  {
+    "escalation_rate": 0.63,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.37,
+    "selective_risk": 0.5945945945945946,
+    "threshold": 0.42
+  },
+  {
+    "escalation_rate": 0.62,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.38,
+    "selective_risk": 0.5789473684210527,
+    "threshold": 0.43
+  },
+  {
+    "escalation_rate": 0.56,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.44,
+    "selective_risk": 0.5227272727272727,
+    "threshold": 0.44
+  },
+  {
+    "escalation_rate": 0.52,
+    "hybrid_quality": 0.49,
+    "local_coverage": 0.48,
+    "selective_risk": 0.5208333333333334,
+    "threshold": 0.45
+  },
+  {
+    "escalation_rate": 0.51,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.49,
+    "selective_risk": 0.5102040816326531,
+    "threshold": 0.46
+  },
+  {
+    "escalation_rate": 0.46,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.54,
+    "selective_risk": 0.5185185185185185,
+    "threshold": 0.47
+  },
+  {
+    "escalation_rate": 0.43,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.57,
+    "selective_risk": 0.5263157894736842,
+    "threshold": 0.48
+  },
+  {
+    "escalation_rate": 0.43,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.57,
+    "selective_risk": 0.5263157894736842,
+    "threshold": 0.49
+  },
+  {
+    "escalation_rate": 0.42,
+    "hybrid_quality": 0.51,
+    "local_coverage": 0.58,
+    "selective_risk": 0.5172413793103449,
+    "threshold": 0.5
+  },
+  {
+    "escalation_rate": 0.39,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.61,
+    "selective_risk": 0.5245901639344263,
+    "threshold": 0.51
+  },
+  {
+    "escalation_rate": 0.39,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.61,
+    "selective_risk": 0.5245901639344263,
+    "threshold": 0.52
+  },
+  {
+    "escalation_rate": 0.38,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.62,
+    "selective_risk": 0.5161290322580645,
+    "threshold": 0.53
+  },
+  {
+    "escalation_rate": 0.37,
+    "hybrid_quality": 0.5,
+    "local_coverage": 0.63,
+    "selective_risk": 0.5079365079365079,
+    "threshold": 0.54
+  },
+  {
+    "escalation_rate": 0.36,
+    "hybrid_quality": 0.49,
+    "local_coverage": 0.64,
+    "selective_risk": 0.515625,
+    "threshold": 0.55
+  },
+  {
+    "escalation_rate": 0.35,
+    "hybrid_quality": 0.49,
+    "local_coverage": 0.65,
+    "selective_risk": 0.5230769230769231,
+    "threshold": 0.56
+  },
+  {
+    "escalation_rate": 0.33,
+    "hybrid_quality": 0.49,
+    "local_coverage": 0.67,
+    "selective_risk": 0.5373134328358209,
+    "threshold": 0.57
+  },
+  {
+    "escalation_rate": 0.3,
+    "hybrid_quality": 0.48,
+    "local_coverage": 0.7,
+    "selective_risk": 0.5428571428571428,
+    "threshold": 0.58
+  },
+  {
+    "escalation_rate": 0.3,
+    "hybrid_quality": 0.48,
+    "local_coverage": 0.7,
+    "selective_risk": 0.5428571428571428,
+    "threshold": 0.59
+  },
+  {
+    "escalation_rate": 0.27,
+    "hybrid_quality": 0.48,
+    "local_coverage": 0.73,
+    "selective_risk": 0.5342465753424658,
+    "threshold": 0.6
+  },
+  {
+    "escalation_rate": 0.24,
+    "hybrid_quality": 0.48,
+    "local_coverage": 0.76,
+    "selective_risk": 0.5263157894736842,
+    "threshold": 0.61
+  },
+  {
+    "escalation_rate": 0.22,
+    "hybrid_quality": 0.48,
+    "local_coverage": 0.78,
+    "selective_risk": 0.5128205128205128,
+    "threshold": 0.62
+  },
+  {
+    "escalation_rate": 0.21,
+    "hybrid_quality": 0.48,
+    "local_coverage": 0.79,
+    "selective_risk": 0.5189873417721519,
+    "threshold": 0.63
+  },
+  {
+    "escalation_rate": 0.2,
+    "hybrid_quality": 0.48,
+    "local_coverage": 0.8,
+    "selective_risk": 0.5125,
+    "threshold": 0.64
+  },
+  {
+    "escalation_rate": 0.18,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.82,
+    "selective_risk": 0.5121951219512195,
+    "threshold": 0.65
+  },
+  {
+    "escalation_rate": 0.18,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.82,
+    "selective_risk": 0.5121951219512195,
+    "threshold": 0.66
+  },
+  {
+    "escalation_rate": 0.16,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.84,
+    "selective_risk": 0.5119047619047619,
+    "threshold": 0.67
+  },
+  {
+    "escalation_rate": 0.15,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.85,
+    "selective_risk": 0.5176470588235295,
+    "threshold": 0.68
+  },
+  {
+    "escalation_rate": 0.14,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.86,
+    "selective_risk": 0.5232558139534884,
+    "threshold": 0.69
+  },
+  {
+    "escalation_rate": 0.14,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.86,
+    "selective_risk": 0.5232558139534884,
+    "threshold": 0.7
+  },
+  {
+    "escalation_rate": 0.14,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.86,
+    "selective_risk": 0.5232558139534884,
+    "threshold": 0.71
+  },
+  {
+    "escalation_rate": 0.13,
+    "hybrid_quality": 0.46,
+    "local_coverage": 0.87,
+    "selective_risk": 0.5287356321839081,
+    "threshold": 0.72
+  },
+  {
+    "escalation_rate": 0.13,
+    "hybrid_quality": 0.46,
+    "local_coverage": 0.87,
+    "selective_risk": 0.5287356321839081,
+    "threshold": 0.73
+  },
+  {
+    "escalation_rate": 0.12,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.88,
+    "selective_risk": 0.5227272727272727,
+    "threshold": 0.74
+  },
+  {
+    "escalation_rate": 0.11,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.89,
+    "selective_risk": 0.5280898876404494,
+    "threshold": 0.75
+  },
+  {
+    "escalation_rate": 0.11,
+    "hybrid_quality": 0.47,
+    "local_coverage": 0.89,
+    "selective_risk": 0.5280898876404494,
+    "threshold": 0.76
+  },
+  {
+    "escalation_rate": 0.1,
+    "hybrid_quality": 0.46,
+    "local_coverage": 0.9,
+    "selective_risk": 0.5333333333333333,
+    "threshold": 0.77
+  },
+  {
+    "escalation_rate": 0.08,
+    "hybrid_quality": 0.46,
+    "local_coverage": 0.92,
+    "selective_risk": 0.5434782608695652,
+    "threshold": 0.78
+  },
+  {
+    "escalation_rate": 0.08,
+    "hybrid_quality": 0.46,
+    "local_coverage": 0.92,
+    "selective_risk": 0.5434782608695652,
+    "threshold": 0.79
+  },
+  {
+    "escalation_rate": 0.07,
+    "hybrid_quality": 0.46,
+    "local_coverage": 0.93,
+    "selective_risk": 0.5483870967741935,
+    "threshold": 0.8
+  },
+  {
+    "escalation_rate": 0.07,
+    "hybrid_quality": 0.46,
+    "local_coverage": 0.93,
+    "selective_risk": 0.5483870967741935,
+    "threshold": 0.81
+  },
+  {
+    "escalation_rate": 0.07,
+    "hybrid_quality": 0.46,
+    "local_coverage": 0.93,
+    "selective_risk": 0.5483870967741935,
+    "threshold": 0.82
+  },
+  {
+    "escalation_rate": 0.06,
+    "hybrid_quality": 0.45,
+    "local_coverage": 0.94,
+    "selective_risk": 0.5531914893617021,
+    "threshold": 0.83
+  },
+  {
+    "escalation_rate": 0.06,
+    "hybrid_quality": 0.45,
+    "local_coverage": 0.94,
+    "selective_risk": 0.5531914893617021,
+    "threshold": 0.84
+  },
+  {
+    "escalation_rate": 0.05,
+    "hybrid_quality": 0.45,
+    "local_coverage": 0.95,
+    "selective_risk": 0.5578947368421052,
+    "threshold": 0.85
+  },
+  {
+    "escalation_rate": 0.05,
+    "hybrid_quality": 0.45,
+    "local_coverage": 0.95,
+    "selective_risk": 0.5578947368421052,
+    "threshold": 0.86
+  },
+  {
+    "escalation_rate": 0.04,
+    "hybrid_quality": 0.45,
+    "local_coverage": 0.96,
+    "selective_risk": 0.5625,
+    "threshold": 0.87
+  },
+  {
+    "escalation_rate": 0.04,
+    "hybrid_quality": 0.45,
+    "local_coverage": 0.96,
+    "selective_risk": 0.5625,
+    "threshold": 0.88
+  },
+  {
+    "escalation_rate": 0.04,
+    "hybrid_quality": 0.45,
+    "local_coverage": 0.96,
+    "selective_risk": 0.5625,
+    "threshold": 0.89
+  },
+  {
+    "escalation_rate": 0.04,
+    "hybrid_quality": 0.45,
+    "local_coverage": 0.96,
+    "selective_risk": 0.5625,
+    "threshold": 0.9
+  },
+  {
+    "escalation_rate": 0.03,
+    "hybrid_quality": 0.44,
+    "local_coverage": 0.97,
+    "selective_risk": 0.5670103092783505,
+    "threshold": 0.91
+  },
+  {
+    "escalation_rate": 0.03,
+    "hybrid_quality": 0.44,
+    "local_coverage": 0.97,
+    "selective_risk": 0.5670103092783505,
+    "threshold": 0.92
+  },
+  {
+    "escalation_rate": 0.03,
+    "hybrid_quality": 0.44,
+    "local_coverage": 0.97,
+    "selective_risk": 0.5670103092783505,
+    "threshold": 0.93
+  },
+  {
+    "escalation_rate": 0.02,
+    "hybrid_quality": 0.44,
+    "local_coverage": 0.98,
+    "selective_risk": 0.5714285714285714,
+    "threshold": 0.94
+  },
+  {
+    "escalation_rate": 0.02,
+    "hybrid_quality": 0.44,
+    "local_coverage": 0.98,
+    "selective_risk": 0.5714285714285714,
+    "threshold": 0.95
+  },
+  {
+    "escalation_rate": 0.01,
+    "hybrid_quality": 0.43,
+    "local_coverage": 0.99,
+    "selective_risk": 0.5757575757575758,
+    "threshold": 0.96
+  },
+  {
+    "escalation_rate": 0.01,
+    "hybrid_quality": 0.43,
+    "local_coverage": 0.99,
+    "selective_risk": 0.5757575757575758,
+    "threshold": 0.97
+  },
+  {
+    "escalation_rate": 0.01,
+    "hybrid_quality": 0.43,
+    "local_coverage": 0.99,
+    "selective_risk": 0.5757575757575758,
+    "threshold": 0.98
+  },
+  {
+    "escalation_rate": 0.01,
+    "hybrid_quality": 0.43,
+    "local_coverage": 0.99,
+    "selective_risk": 0.5757575757575758,
+    "threshold": 0.99
+  },
+  {
+    "escalation_rate": 0.0,
+    "hybrid_quality": 0.42,
+    "local_coverage": 1.0,
+    "selective_risk": 0.58,
+    "threshold": 1.0
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "title": "Punição e Recompensa: O Perigo dos Elogios",
+  "meta_description": "Por que Alfie Kohn argumenta contra o uso de recompensas, quadros de incentivo e punições na educação das crianças.",
+  "key_takeaways": [
+    "Tanto punições quanto recompensas (como estrelinhas ou doces) minam a motivação intrínseca da criança.",
+    "O uso de 'time-out' (cantinho do pensamento) é uma forma de retirada punitiva do amor parental.",
+    "O foco deve estar em resolver problemas junto com a criança (trabalhar *com*), em vez de controlá-la (fazer *a*)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Falácia do Comportamentalismo"
+    },
+    {
+      "level": 2,
+      "text": "O Problema das Recompensas"
+    },
+    {
+      "level": 2,
+      "text": "Educação Incondicional"
+    }
+  ],
+  "body": "# Punição e Recompensa\n\nAlfie Kohn contesta fortemente o modelo tradicional de educação baseado em prêmios e castigos. Em suas obras, ele argumenta que quadros de adesivos ou elogios excessivos condicionam a criança a buscar a aprovação externa, reduzindo o interesse genuíno pelo aprendizado ou pelo bom comportamento. Kohn defende a 'Parentalidade Incondicional', onde a criança se sente amada independentemente de suas ações.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual é a alternativa a castigos e recompensas?",
+      "answer": "O diálogo genuíno para entender a razão por trás do comportamento inadequado e a busca conjunta por soluções."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Punição e Recompensa: O Perigo dos Elogios",
+      "author": {
+        "@type": "Person",
+        "name": "Alfie Kohn"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.alfiekohn.org/",
+      "attribution": "Alfie Kohn - Parentalidade Incondicional"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mão de adulto oferecendo um doce para uma criança que parece desinteressada",
+    "Família sentada em roda resolvendo um problema juntos"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Founders at Work: Histórias do Início (Founders at Work)",
+  "meta_description": "Uma coletânea de entrevistas conduzidas por Jessica Livingston com fundadores de empresas como PayPal, Apple, Yahoo e Flickr.",
+  "key_takeaways": [
+    "Quase todas as startups de sucesso enfrentaram pelo menos uma crise de quase morte.",
+    "Pivôs drásticos são a regra, não a exceção; o produto final raramente é a ideia inicial.",
+    "Flexibilidade, obstinação e ingenuidade (não saber que era impossível) foram vitais nos primórdios.",
+    "Os fundadores faziam a maior parte do trabalho braçal no início das operações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os Primeiros Dias das Gigantes"
+    },
+    {
+      "level": 2,
+      "text": "A Inevitabilidade das Crises"
+    },
+    {
+      "level": 2,
+      "text": "O Poder da Flexibilidade"
+    }
+  ],
+  "body": "# Os Primeiros Dias das Gigantes\n\nJessica Livingston documentou a verdadeira história (não romantizada) de como as maiores empresas de tecnologia começaram. 'Founders at Work' mostra que, longe de terem um plano-mestre claro, a maioria das empresas famosas tropeçou de problema em problema até acertar.\n\n## A Inevitabilidade das Crises\n\nA leitura das entrevistas mostra um padrão claro: problemas legais, falta de dinheiro na véspera do pagamento e sócios fundadores brigando. A resiliência (a capacidade de não desistir na hora mais escura) é o traço em comum de todos os fundadores do livro.\n\n## O Poder da Flexibilidade\n\nO PayPal começou como uma empresa de criptografia para Palm Pilots e o Flickr era um jogo de RPG online. Os fundadores precisaram abandonar seu ego e as ideias originais em favor do que o mercado acidentalmente demonstrou querer.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Por que pivôs são comuns em startups?",
+      "answer": "Porque os mercados mudam e, frequentemente, os usuários encontram um uso secundário para a tecnologia que é mais valioso que a premissa inicial."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Founders at Work: Histórias do Início",
+      "author": {
+        "@type": "Person",
+        "name": "Jessica Livingston"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.foundersatwork.com/",
+      "attribution": "Founders at Work - Jessica Livingston"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Capa do livro Founders at Work",
+    "Foto antiga de fundadores do PayPal"
+  ]
+}

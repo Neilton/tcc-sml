@@ -1,0 +1,209 @@
+{
+  "downloaded_at": "2026-07-14",
+  "datasets": [
+    {
+      "repo_id": "jsdnrs/ICDAR2019-SROIE",
+      "revision": "bffe40c26759f3376ec2b3ae9031dbba54cd587c",
+      "source": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE",
+      "license": "CC-BY-4.0",
+      "local_path": "data/raw/sroie",
+      "downloaded_bytes": 509775152,
+      "records": 987,
+      "splits": {
+        "train": 626,
+        "test": 361
+      },
+      "missing_required_fields": {
+        "train.total": 1
+      },
+      "purpose": "OCR primary dataset",
+      "limitation": "English-language receipts from Malaysia; not evidence of PT-BR generalization."
+    },
+    {
+      "repo_id": "Francisco-Cruz/InvoicesReceiptsPT",
+      "revision": "a3f7a8ad4b8cfd37495293153f14e22d072327ea",
+      "source": "https://huggingface.co/datasets/Francisco-Cruz/InvoicesReceiptsPT",
+      "license": "Apache-2.0",
+      "local_path": "data/raw/invoices_receipts_pt",
+      "downloaded_bytes": 564138976,
+      "images": 1003,
+      "annotations": 1003,
+      "annotation_extension": ".txt",
+      "paired_records": 1003,
+      "invalid_json": 0,
+      "missing_required_fields": {
+        "company": 61,
+        "address": 48,
+        "date": 12,
+        "total": 1
+      },
+      "purpose": "Portuguese external validation dataset",
+      "limitation": "Portuguese invoice fields use NIF/IVA; discard tax identifiers and do not present this corpus as PT-BR evidence."
+    },
+    {
+      "repo_id": "ClinOCR-Bench/ClinOCR-Bench",
+      "revision": "cb7c0c48a4f3d1c9054fb6548ccef84768983472",
+      "source": "https://huggingface.co/datasets/ClinOCR-Bench/ClinOCR-Bench",
+      "github_source": "https://github.com/ClinOCR-Bench/ClinOCR-Bench",
+      "github_revision": "3b720a951bb7eec4a4f4fb34a636e7335a19981e",
+      "license": "MIT",
+      "local_path": "data/raw/clinocr_bench",
+      "downloaded_bytes": 123243856,
+      "records": 384,
+      "splits": {
+        "train": 56,
+        "test": 328
+      },
+      "subsets": [
+        "normal",
+        "handwriting",
+        "poor",
+        "rotated",
+        "tables",
+        "mixed"
+      ],
+      "templates": 16,
+      "task": "image-to-text",
+      "language": "English",
+      "purpose": "External robustness validation for visual OCR under clinical-document artifacts.",
+      "format": "Parquet with embedded images and human-audited ground-truth transcription",
+      "limitation": "Synthetic clinical documents; not receipt/item extraction, not CORD supervision, and not evidence of PT-BR quality. Keep this corpus separate from CORD training and report exact-text/WER-style OCR metrics.",
+      "raw_sources": {
+        "huggingface_snapshot": "data/raw/clinocr_bench/huggingface",
+        "github_repository": "data/raw/clinocr_bench/github"
+      }
+    },
+    {
+      "source": "https://www.kaggle.com/datasets/ziya07/seo-web-content-dataset",
+      "revision": "1",
+      "local_path": "data/raw/seo/seo_dataset.csv",
+      "zip_path": "data/raw/seo/seo-web-content-dataset.zip",
+      "downloaded_bytes": 10406,
+      "sha256": "32741dad841902866d45e372ab188870304a9aa6bc94e9a857fa55eecd8bfb33",
+      "records": 500,
+      "license": "CC0: Public Domain",
+      "purpose": "Fonte de dados para tarefa SEO",
+      "format": "csv"
+    },
+    {
+      "source": "https://www.kaggle.com/code/shashwat1001/seo-analysis",
+      "local_path": "data/raw/seo/kernels/shashwat1001/seo-analysis/notebook.ipynb",
+      "metadata_path": "data/raw/seo/kernels/shashwat1001/seo-analysis/kaggle_pull.json",
+      "output_path": "data/raw/seo/kernels/shashwat1001/seo-analysis/kaggle_output.json",
+      "downloaded_bytes": 9687,
+      "sha256": "eb7a9c689dbb46e84525b87f16e257410d9758126cbfc811551e957382d31f2b",
+      "source_type": "kaggle_notebook",
+      "license": "Unknown",
+      "purpose": "Referência de notebook Kaggle para tarefa SEO"
+    },
+    {
+      "source": "https://www.kaggle.com/code/muhammetvarl/seo-analysis",
+      "local_path": "data/raw/seo/kernels/muhammetvarl/seo-analysis/notebook.ipynb",
+      "metadata_path": "data/raw/seo/kernels/muhammetvarl/seo-analysis/kaggle_pull.json",
+      "output_path": "data/raw/seo/kernels/muhammetvarl/seo-analysis/kaggle_output.json",
+      "downloaded_bytes": 33126,
+      "sha256": "f2b265859de1cbee9dd65a7c4e8d7f2b8a0619ade7fb73bd11e90cef045929a2",
+      "source_type": "kaggle_notebook",
+      "license": "Unknown",
+      "purpose": "Referência de notebook Kaggle para tarefa SEO"
+    },
+    {
+      "source": "https://www.kaggle.com/code/eliasdabbas/seo-crawl-analysis-template",
+      "local_path": "data/raw/seo/kernels/eliasdabbas/seo-crawl-analysis-template/notebook.ipynb",
+      "metadata_path": "data/raw/seo/kernels/eliasdabbas/seo-crawl-analysis-template/kaggle_pull.json",
+      "output_path": "data/raw/seo/kernels/eliasdabbas/seo-crawl-analysis-template/kaggle_output.json",
+      "downloaded_bytes": 31544,
+      "sha256": "f0bf193762f032f3bc67b4b4f29d94f6ee943b94174744f34a0515376131a629",
+      "source_type": "kaggle_notebook",
+      "license": "Unknown",
+      "purpose": "Referência de notebook Kaggle para tarefa SEO"
+    },
+    {
+      "source": "https://guillaumejaume.github.io/FUNSD/",
+      "local_path": "data/raw/ocr/shaip/funsd",
+      "zip_path": "data/raw/ocr/shaip/funsd/funsd_dataset.zip",
+      "downloaded_bytes": 44718596,
+      "sha256": "c31735649e4f441bcbb4fd0f379574f7520b42286e80b01d80b445649d54761f",
+      "license": "Desconhecida (verificar no repo/site original)",
+      "purpose": "OCR documento/formulários (form understanding / key-value extraction)",
+      "format": "zip + json + images",
+      "records": "199 forms anotados",
+      "note": "Fonte original do SHAIP: item 1."
+    },
+    {
+      "source": "https://github.com/clovaai/cord",
+      "local_path": "data/raw/ocr/shaip/cord-v1",
+      "downloaded_bytes": 2307284186,
+      "license": "CC-BY-4.0",
+      "purpose": "OCR de recibos/comprovantes (document OCR)",
+      "splits": {
+        "train": 800,
+        "test": 100,
+        "validation": 100
+      },
+      "note": "Fonte original do SHAIP: item 3. Download via mirror HF (naver-clova-ix/cord-v1)."
+    },
+    {
+      "source": "https://yann.lecun.com/exdb/mnist/ (via NIST)",
+      "local_path": "data/raw/ocr/shaip/emnist/emnist_gzip.zip",
+      "downloaded_bytes": 561753746,
+      "sha256": "fb9bb67e33772a9cc0b895e4ecf36d2cf35be8b709693c3564cea2a019fcda8e",
+      "license": "NIST (verificar política de uso)",
+      "purpose": "OCR de dígitos/letras (classe em escala de caracteres)",
+      "format": "gzip",
+      "records": "vários subconjuntos (byclass, bymerge, letters, digits, mnist, balanced)",
+      "note": "Fonte do SHAIP: item 12."
+    },
+    {
+      "source": "https://www.nist.gov/srd/nist-special-database-19",
+      "local_path": "data/raw/ocr/sd19",
+      "downloaded_bytes": 3437520610,
+      "license": "NIST (uso conforme política do domínio .gov)",
+      "purpose": "NIST Special Database 19 (handprinted forms e caracteres), release 2nd + 1st edition",
+      "files": [
+        "by_class.zip",
+        "by_field.zip",
+        "by_merge.zip",
+        "by_write.zip",
+        "hsf_page.zip",
+        "1stEdition1995.zip"
+      ],
+      "note": "URLs públicos em S3 para a 2nd/1st edition apresentados na página SD19."
+    },
+    {
+      "source": "https://www.ee.surrey.ac.uk/CVSSP/demos/chars74k/",
+      "local_path": "data/raw/ocr/shaip/chars74k-eng-good",
+      "downloaded_bytes": 95523504,
+      "license": "Unknown",
+      "purpose": "OCR de caracteres isolados (alfanumérico)",
+      "splits": {
+        "train": 6136,
+        "validation": 1564
+      },
+      "note": "Fonte original do SHAIP: item 14. Download via mirror HF."
+    },
+    {
+      "source": "https://khatt.ideas2serve.net/",
+      "local_path": "data/raw/ocr/shaip/khatt",
+      "downloaded_bytes": 14481976,
+      "license": "Unknown",
+      "purpose": "OCR manuscrita em árabe (HTR)",
+      "splits": {
+        "train": 1400,
+        "validation": 233
+      },
+      "note": "Fonte original do SHAIP: item 21. Download via mirror HF (Fakhraddin/khatt)."
+    },
+    {
+      "source": "https://bgshih.github.io/cocotext/",
+      "local_path": "data/raw/ocr/shaip/coco-text",
+      "downloaded_bytes": 86192438,
+      "license": "Unknown",
+      "purpose": "Scene text / detecção e leitura de texto em imagens naturais",
+      "splits": {
+        "train": 1600
+      },
+      "note": "Fonte original do SHAIP: item 7. Download via mirror HF."
+    }
+  ]
+}

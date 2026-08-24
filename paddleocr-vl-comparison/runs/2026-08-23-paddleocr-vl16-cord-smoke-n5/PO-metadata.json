@@ -1,0 +1,31 @@
+{
+  "arm": "PO",
+  "backend": "paddleocr full pipeline",
+  "completed_at_utc": "2026-08-23T10:32:19.331069+00:00",
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "metrics_sha256": "f2b7fbda2b1545612b2d80d8d5181aba155ebff426fbd87325305e8aa480be4c",
+  "model": {
+    "model_id": "PaddleOCR-VL-1.6",
+    "pipeline_version": "v1.6"
+  },
+  "offline_inference_after_model_download": true,
+  "pipeline": {
+    "device": "gpu:0",
+    "receipt_parser": "fixed_regex_v1",
+    "use_doc_orientation_classify": false,
+    "use_doc_unwarping": false,
+    "use_layout_detection": true
+  },
+  "result_sha256": "8dadf285862631217374ddbf501a354b7929d0d002459b39753ce974d9fc2eeb",
+  "run_id": "2026-08-23-paddleocr-vl16-cord-smoke-n5",
+  "runtime_versions": {
+    "paddle": "3.2.1",
+    "paddleocr": "3.7.0"
+  },
+  "sample_sha256": "53a1dc5563fbd0db8e09d2a9bb75473b3a16fa9b4d5a15cc32e7a1f6b06ffad5",
+  "sample_size": 5,
+  "sample_source": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/runs/2026-08-23-cord-qwen3vl8b-base-diagnostic-n5/validation-sample.json",
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-23T10:24:16.701416+00:00",
+  "status": "complete"
+}

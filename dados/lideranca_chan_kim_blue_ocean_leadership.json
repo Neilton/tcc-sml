@@ -1,0 +1,46 @@
+{
+  "title": "A Estratégia do Oceano Azul Aplicada à Liderança",
+  "meta_description": "Como aplicar os princípios da Estratégia do Oceano Azul na gestão para desbloquear talento e energia inexplorados nas organizações.",
+  "key_takeaways": [
+    "Foque em quais atos e atividades de liderança devem ser eliminados, reduzidos, elevados e criados.",
+    "Liderança pode ser vista como um 'serviço' que os membros da equipe 'compram'.",
+    "Alinhar a liderança com a realidade do mercado e as necessidades de quem está na linha de frente."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Matriz ERRC na Liderança"
+    },
+    {
+      "level": 2,
+      "text": "Desbloqueando Energia Oculta"
+    }
+  ],
+  "body": "W. Chan Kim e Renée Mauborgne adaptaram a clássica Estratégia do Oceano Azul para a liderança. Em vez de focar apenas no desenvolvimento pessoal do líder, eles propõem olhar para as ações e responsabilidades cotidianas, eliminando o que não traz valor (oceano vermelho) e focando em práticas de liderança inovadoras que engajam a equipe (oceano azul).",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é a Liderança do Oceano Azul?",
+      "answer": "É uma abordagem metódica para conectar a ação da liderança com as realidades de trabalho dos funcionários de todos os níveis organizacionais, focando em atividades que aumentam o impacto e reduzem desperdícios de tempo."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Liderança do Oceano Azul",
+      "author": {
+        "@type": "Person",
+        "name": "W. Chan Kim & Renée Mauborgne"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.blueoceanstrategy.com/",
+      "attribution": "Blue Ocean Strategy Official"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Matriz Eliminar-Reduzir-Elevar-Criar (ERRC)"
+  ]
+}

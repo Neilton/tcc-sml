@@ -1,0 +1,52 @@
+{
+  "document_complete": {
+    "correct": 1,
+    "denominator": 1,
+    "rate": 1.0
+  },
+  "failure": {
+    "count": 0,
+    "denominator": 1,
+    "rate": 0.0
+  },
+  "generation_latency_seconds": {
+    "max": 29.798433249998197,
+    "median": 29.798433249998197,
+    "min": 29.798433249998197
+  },
+  "item_amount_string_em": {
+    "applicable": 1,
+    "correct": 1,
+    "rate": 1.0
+  },
+  "item_description_em": {
+    "applicable": 1,
+    "correct": 1,
+    "rate": 1.0
+  },
+  "item_quantity_em": {
+    "applicable": 1,
+    "correct": 1,
+    "rate": 1.0
+  },
+  "n_documents": 1,
+  "per_document": [
+    {
+      "document_complete": true,
+      "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "generation_seconds": 29.798433249998197,
+      "ordered_list_em": true,
+      "status": "success"
+    }
+  ],
+  "total_hallucination": {
+    "count": 0,
+    "non_applicable": 0,
+    "rate": null
+  },
+  "total_string_em": {
+    "applicable": 1,
+    "correct": 1,
+    "rate": 1.0
+  }
+}

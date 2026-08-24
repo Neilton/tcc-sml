@@ -1,0 +1,25 @@
+{
+  "arm": "PO",
+  "backend": "paddleocr full pipeline",
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "model": {
+    "model_id": "PaddleOCR-VL-1.6",
+    "pipeline_version": "v1.6"
+  },
+  "offline_inference_after_model_download": true,
+  "pipeline": {
+    "device": "gpu:0",
+    "max_new_tokens": 512,
+    "receipt_parser": "fixed_regex_v1",
+    "use_doc_orientation_classify": false,
+    "use_doc_unwarping": false,
+    "use_layout_detection": true
+  },
+  "run_id": "2026-08-23-paddleocr-vl16-cord-smoke-n5-parser-v2",
+  "sample_sha256": "53a1dc5563fbd0db8e09d2a9bb75473b3a16fa9b4d5a15cc32e7a1f6b06ffad5",
+  "sample_size": 5,
+  "sample_source": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/runs/2026-08-23-cord-qwen3vl8b-base-diagnostic-n5/validation-sample.json",
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-23T10:33:53.322149+00:00",
+  "status": "running"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Bésame Mucho: Como criar seus filhos com amor",
+  "meta_description": "Síntese de 'Bésame Mucho' de Carlos González, defendendo a criação com apego, o colo, o aleitamento em livre demanda e o respeito instintivo.",
+  "key_takeaways": [
+    "Não existe excesso de colo ou de amor; bebês necessitam de contato físico constante para se sentirem seguros.",
+    "O choro é um pedido de ajuda e não uma tentativa de manipulação por parte da criança.",
+    "Deve-se confiar no instinto materno/paterno, ignorando regras rígidas de manuais que pregam o distanciamento afetivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Defesa do Colo e do Carinho"
+    },
+    {
+      "level": 2,
+      "text": "Desconstruindo Mitos da Manipulação"
+    },
+    {
+      "level": 2,
+      "text": "A Natureza do Vínculo Afetivo"
+    }
+  ],
+  "body": "# Bésame Mucho\n\nO pediatra espanhol Carlos González argumenta com paixão a favor de uma educação baseada no instinto, no amor e no respeito pelas necessidades biológicas das crianças. Ele desmistifica a ideia de que crianças pequenas manipulam e defende que o colo, a atenção constante e a amamentação não 'estragam' a criança, mas sim promovem a formação de adultos seguros e independentes.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Dar muito colo deixa a criança mal acostumada?",
+      "answer": "Não. Crianças que recebem contato afetivo quando necessitam desenvolvem maior segurança e tendem a ser mais independentes no futuro."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Bésame Mucho: Como criar seus filhos com amor",
+      "author": {
+        "@type": "Person",
+        "name": "Carlos González"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Carlos_Gonz%C3%A1lez_(pediatra)",
+      "attribution": "Carlos González - Criação com Apego"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mãe carregando o bebê no sling (carregador de pano)",
+    "Pai dando muito carinho e colo ao seu bebê"
+  ]
+}

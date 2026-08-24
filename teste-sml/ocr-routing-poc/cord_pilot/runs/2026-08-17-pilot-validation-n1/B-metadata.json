@@ -1,0 +1,66 @@
+{
+  "arm": "B",
+  "command": [
+    "/home/neilton/dev/tcc-sml/teste-sml/.venv/bin/python",
+    "-m",
+    "cord_pilot.local_pilot",
+    "--arm",
+    "B",
+    "--size",
+    "1",
+    "--seed",
+    "20260816",
+    "--run-id",
+    "2026-08-17-pilot-validation-n1",
+    "--project-root",
+    "/home/neilton/dev/tcc-sml/teste-sml"
+  ],
+  "completed_at_utc": "2026-08-17T10:50:51.610306+00:00",
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "metrics_sha256": "d1658d6844355c2353b4e698d306dd30071cc7fefebd8756685d00eef6c02253",
+  "model": {
+    "adapter_path": null,
+    "adapter_sha256": null,
+    "arm": "B",
+    "base_path": "/home/neilton/.cache/huggingface/hub/models--unsloth--Qwen3-VL-4B-Instruct-unsloth-bnb-4bit/snapshots/24b9da6f9f8fddac102e2240fa0d073f98c65b75",
+    "base_snapshot": "24b9da6f9f8fddac102e2240fa0d073f98c65b75",
+    "generation": [
+      [
+        "do_sample",
+        false
+      ],
+      [
+        "max_new_tokens",
+        512
+      ],
+      [
+        "use_cache",
+        true
+      ]
+    ],
+    "local_files_only": true,
+    "processor_source": "/home/neilton/.cache/huggingface/hub/models--unsloth--Qwen3-VL-4B-Instruct-unsloth-bnb-4bit/snapshots/24b9da6f9f8fddac102e2240fa0d073f98c65b75",
+    "prompt_path": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/prompts/extract_total_items_v1.txt",
+    "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2"
+  },
+  "offline_only": true,
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+  "result_sha256": "f63f8520da797ecf3331c05c88dd934a06b15960afa6722e04e50cc1fddb41ba",
+  "run_id": "2026-08-17-pilot-validation-n1",
+  "sample": {
+    "document_ids": [
+      "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018"
+    ],
+    "flow": "imagem→Qwen3-VL multimodal",
+    "not_evidence_for": "OCR textual→SLM",
+    "pilot_status": "exploratory_preliminary",
+    "sample_sha256": "312905c9e5cba46169b80f1bfeb3f4703b2abb25f2743ae49d3d3f29af23f7b4",
+    "seed": 20260816,
+    "selection_algorithm": "sha256(str(seed)+document_id), ascending",
+    "size": 1,
+    "split": "validation"
+  },
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-17T10:49:59.058430+00:00",
+  "status": "complete"
+}

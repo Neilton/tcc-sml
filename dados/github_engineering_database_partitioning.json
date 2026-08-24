@@ -1,0 +1,42 @@
+{
+  "title": "Partitioning GitHub's Relational Databases",
+  "meta_description": "Estratégias do GitHub para particionar bancos de dados relacionais massivos, garantindo escalabilidade horizontal do MySQL.",
+  "key_takeaways": [
+    "O GitHub usa MySQL massivamente e precisou particionar (sharding) os dados para escalar.",
+    "Eles adotaram roteamento na camada de aplicação (Vitess-like) para direcionar queries ao shard correto.",
+    "Chaves de particionamento (Sharding keys) geralmente são baseadas no ID do repositório ou da organização.",
+    "Consultas cross-shard (scatter-gather) são minimizadas no design da aplicação."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Escalando o MySQL no GitHub"
+    },
+    {
+      "level": 2,
+      "text": "Desafios do Sharding"
+    }
+  ],
+  "body": "## Escalando o MySQL no GitHub\n\nQuando um único cluster MySQL não suporta mais o tráfego de leitura/escrita, o particionamento horizontal (sharding) torna-se mandatório. O GitHub compartilha como implementou o sharding agrupando dados por afinidade: issues, pull requests e comentários vivem no mesmo shard do repositório correspondente.\n\n## Desafios do Sharding\n\nO principal trade-off do sharding é a perda de transações ACID globais e JOINs SQL simples. A engenharia teve que mover a lógica de JOIN para a camada de aplicação e lidar com transações distribuídas ou adotar consistência eventual para dados que cruzam múltiplos shards.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Partitioning Databases",
+      "author": {
+        "@type": "Person",
+        "name": "GitHub Engineering"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://github.blog/engineering/",
+      "attribution": "GitHub Engineering"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de roteamento de queries para shards do MySQL"
+  ]
+}

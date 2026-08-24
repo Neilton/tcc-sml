@@ -1,0 +1,51 @@
+{
+  "title": "Como Falar para Seu Filho Ouvir e Como Ouvir para Seu Filho Falar",
+  "meta_description": "Resumo das estratégias de comunicação eficaz e empática de Adele Faber e Elaine Mazlish para melhorar a relação entre pais e filhos.",
+  "key_takeaways": [
+    "Acolher e validar os sentimentos da criança é o primeiro passo para obter sua colaboração.",
+    "Evitar rotular as crianças e elogiar descrevendo o esforço, em vez de avaliar com adjetivos gerais.",
+    "Oferecer escolhas, em vez de ordens diretas, reduz a resistência e ensina autonomia."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Arte da Comunicação Empática"
+    },
+    {
+      "level": 2,
+      "text": "Lidando com os Sentimentos"
+    },
+    {
+      "level": 2,
+      "text": "Encorajando a Autonomia"
+    }
+  ],
+  "body": "# Como Falar para Seu Filho Ouvir\n\nAdele Faber e Elaine Mazlish, discípulas de Haim Ginott, traduziram princípios psicológicos em ferramentas de comunicação práticas para os pais. A premissa central é que a criança não consegue se comportar bem quando se sente mal. Ao reconhecermos os sentimentos da criança com palavras, damos-lhe o conforto necessário para que ela possa voltar a cooperar sem precisar de punições.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Como responder quando a criança diz 'Eu odeio meu irmão'?",
+      "answer": "Ao invés de negar o sentimento dizendo 'Não odeia nada, é seu irmão', pode-se dizer 'Você está com muita raiva dele agora por ele ter quebrado seu brinquedo.'"
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Como Falar para Seu Filho Ouvir e Como Ouvir para Seu Filho Falar",
+      "author": {
+        "@type": "Person",
+        "name": "Adele Faber e Elaine Mazlish"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://fabermazlish.com/",
+      "attribution": "Faber & Mazlish - Comunicação Familiar"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Pai escutando atentamente sua filha chateada",
+    "Criança escolhendo sua própria roupa, estimulando a autonomia"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: The Philosophical Baby - Alison Gopnik",
+  "meta_description": "O que as mentes das crianças nos dizem sobre verdade, amor e o significado da vida.",
+  "key_takeaways": [
+    "Conceito central de Alison Gopnik.",
+    "O que as mentes das crianças nos dizem sobre verdade, amor e o significado da vida.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Philosophical Baby"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Alison Gopnik**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('O que as mentes das crianças nos dizem sobre verdade, amor e o significado da vida.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Philosophical Baby",
+      "author": {
+        "@type": "Person",
+        "name": "Alison Gopnik"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/ThePhilosophicalBaby",
+      "attribution": "Alison Gopnik"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

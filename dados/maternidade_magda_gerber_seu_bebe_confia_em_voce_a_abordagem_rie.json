@@ -1,0 +1,51 @@
+{
+  "title": "Seu Bebê Confia em Você: A Abordagem RIE",
+  "meta_description": "A filosofia de Magda Gerber e a abordagem Educadores Infantis de Respeito (RIE) focada na autonomia e observação do bebê.",
+  "key_takeaways": [
+    "Os bebês devem ser tratados com respeito como indivíduos competentes desde o nascimento.",
+    "O tempo de brincadeira independente e ininterrupta é crucial para o desenvolvimento motor e cognitivo.",
+    "Cuidadores devem atuar mais como observadores sensíveis do que como animadores."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Abordagem RIE"
+    },
+    {
+      "level": 2,
+      "text": "O Respeito como Base"
+    },
+    {
+      "level": 2,
+      "text": "Brincadeira Livre e Observação"
+    }
+  ],
+  "body": "# Seu Bebê Confia em Você\n\nMagda Gerber fundou a Resources for Infant Educarers (RIE) baseando-se no respeito profundo ao bebê. A abordagem desencoraja forçar o desenvolvimento (como colocar bebês em posições que não alcançam sozinhos) e encoraja a comunicação autêntica. Através de um ambiente seguro, o bebê é livre para explorar no seu próprio ritmo, desenvolvendo autoconfiança e competência motora.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Por que não colocar o bebê sentado antes dele aprender sozinho?",
+      "answer": "Porque limita o movimento livre e a aprendizagem das transições corporais, gerando dependência do adulto para mudar de posição."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Seu Bebê Confia em Você: A Abordagem RIE",
+      "author": {
+        "@type": "Person",
+        "name": "Magda Gerber"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://rie.org/",
+      "attribution": "Magda Gerber - RIE (Resources for Infant Educarers)"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Bebê deitado de costas brincando livremente no chão",
+    "Cuidadora observando um bebê de perto, sem interferir na sua atividade"
+  ]
+}

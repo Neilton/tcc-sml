@@ -1,0 +1,123 @@
+{
+  "candidate_minus_external": {
+    "ci95_high": -0.2,
+    "ci95_low": -1.0,
+    "difference": -0.6
+  },
+  "contingency": {
+    "both_correct": 2,
+    "both_incorrect": 0,
+    "external_only_correct": 3,
+    "local_only_correct": 0
+  },
+  "external_metrics": {
+    "api": {
+      "cost_usd": 0.003825,
+      "tokens": {
+        "in": 6450,
+        "out": 750
+      }
+    },
+    "document_complete": {
+      "correct": 5,
+      "denominator": 5,
+      "rate": 1.0
+    },
+    "failures": {
+      "by_status": {
+        "success": 5
+      },
+      "count": 0
+    },
+    "fields": {
+      "company": {
+        "applicable": 5,
+        "correct": 5,
+        "gold_unannotated": 0,
+        "predicted_when_gold_unannotated": 0,
+        "predicted_when_gold_unannotated_rate": null,
+        "rate": 1.0
+      },
+      "date": {
+        "applicable": 5,
+        "correct": 5,
+        "gold_unannotated": 0,
+        "predicted_when_gold_unannotated": 0,
+        "predicted_when_gold_unannotated_rate": null,
+        "rate": 1.0
+      },
+      "total": {
+        "applicable": 5,
+        "correct": 5,
+        "gold_unannotated": 0,
+        "predicted_when_gold_unannotated": 0,
+        "predicted_when_gold_unannotated_rate": null,
+        "rate": 1.0
+      }
+    },
+    "latency_seconds": {
+      "max": 6.136552709998796,
+      "mean": 5.131742813202436,
+      "median": 5.2135437880060636,
+      "min": 4.28788383200299,
+      "p95_nearest_rank": 6.136552709998796
+    },
+    "n_documents": 5
+  },
+  "local_metrics": {
+    "api": {
+      "cost_usd": 0.0,
+      "tokens": {
+        "in": 0,
+        "out": 0
+      }
+    },
+    "document_complete": {
+      "correct": 2,
+      "denominator": 5,
+      "rate": 0.4
+    },
+    "failures": {
+      "by_status": {
+        "success": 5
+      },
+      "count": 0
+    },
+    "fields": {
+      "company": {
+        "applicable": 5,
+        "correct": 2,
+        "gold_unannotated": 0,
+        "predicted_when_gold_unannotated": 0,
+        "predicted_when_gold_unannotated_rate": null,
+        "rate": 0.4
+      },
+      "date": {
+        "applicable": 5,
+        "correct": 5,
+        "gold_unannotated": 0,
+        "predicted_when_gold_unannotated": 0,
+        "predicted_when_gold_unannotated_rate": null,
+        "rate": 1.0
+      },
+      "total": {
+        "applicable": 5,
+        "correct": 5,
+        "gold_unannotated": 0,
+        "predicted_when_gold_unannotated": 0,
+        "predicted_when_gold_unannotated_rate": null,
+        "rate": 1.0
+      }
+    },
+    "latency_seconds": {
+      "max": 13.02830110200739,
+      "mean": 5.012030624199542,
+      "median": 3.1292744929960463,
+      "min": 2.729069858993171,
+      "p95_nearest_rank": 13.02830110200739
+    },
+    "n_documents": 5
+  },
+  "mcnemar_exact_two_sided_pvalue": 0.25,
+  "n_documents": 5
+}

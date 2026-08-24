@@ -1,0 +1,46 @@
+{
+  "title": "First, Break All the Rules (Primeiro, Quebre Todas as Regras)",
+  "meta_description": "Marcus Buckingham analisa os dados do Gallup para provar que os melhores gerentes ignoram o conhecimento convencional sobre liderança.",
+  "key_takeaways": [
+    "As pessoas não deixam empresas, deixam gerentes.",
+    "Os melhores gerentes focam nos pontos fortes dos funcionários em vez de tentar consertar suas fraquezas.",
+    "Cada indivíduo é diferente e deve ser gerenciado com base no que o motiva e em suas habilidades inatas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Focando nos Pontos Fortes"
+    },
+    {
+      "level": 2,
+      "text": "O Impacto do Gerente Imediato"
+    }
+  ],
+  "body": "Baseado em milhares de entrevistas do Instituto Gallup, o livro revela que os gerentes de ponta desafiam regras sagradas de gestão. Em vez de se concentrarem nas fraquezas dos funcionários para melhorá-las, eles investem a maior parte de seu tempo identificando e desenvolvendo talentos naturais.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Por que focar nos pontos fortes em vez das fraquezas?",
+      "answer": "Porque o potencial máximo de crescimento e excelência de uma pessoa reside nas áreas em que ela já tem um talento natural, e não onde ela tem dificuldades crônicas."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: First, Break All the Rules",
+      "author": {
+        "@type": "Person",
+        "name": "Marcus Buckingham"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.gallup.com/",
+      "attribution": "Gallup Inc."
+    }
+  ],
+  "image_alt_suggestions": [
+    "Lupa focando em pontos fortes, ignorando fraquezas"
+  ]
+}

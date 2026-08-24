@@ -1,0 +1,46 @@
+{
+  "title": "Primal Leadership (O Poder da Inteligência Emocional na Liderança)",
+  "meta_description": "Daniel Goleman demonstra como a inteligência emocional dos líderes determina o clima organizacional e, consequentemente, os resultados financeiros.",
+  "key_takeaways": [
+    "Líderes definem o tom emocional; suas emoções são contagiosas.",
+    "A inteligência emocional (autoconsciência, autogestão, consciência social, gestão de relacionamentos) é crucial.",
+    "Existem seis estilos de liderança: visionário, coach, afiliativo, democrático, marcador de ritmo e autoritário."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Liderança Ressonante"
+    },
+    {
+      "level": 2,
+      "text": "Os Quatro Domínios da Inteligência Emocional"
+    }
+  ],
+  "body": "Goleman argumenta que a tarefa fundamental de um líder é emocional. A liderança ressonante ocorre quando os líderes direcionam as emoções de forma positiva, engajando e motivando a equipe, resultando em melhor desempenho organizacional.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é Liderança Ressonante?",
+      "answer": "É o tipo de liderança que sintoniza com as emoções das pessoas e as direciona de forma positiva para alcançar os objetivos."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Primal Leadership",
+      "author": {
+        "@type": "Person",
+        "name": "Daniel Goleman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.danielgoleman.info/",
+      "attribution": "Daniel Goleman Official"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagrama dos quatro domínios da Inteligência Emocional"
+  ]
+}

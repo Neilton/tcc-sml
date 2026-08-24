@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: The Power of Full Engagement - Tony Schwartz",
+  "meta_description": "Gerenciar energia, não tempo, é a chave para o alto desempenho contínuo.",
+  "key_takeaways": [
+    "Conceito central de Tony Schwartz.",
+    "Gerenciar energia, não tempo, é a chave para o alto desempenho contínuo.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Power of Full Engagement"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Tony Schwartz**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('Gerenciar energia, não tempo, é a chave para o alto desempenho contínuo.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Power of Full Engagement",
+      "author": {
+        "@type": "Person",
+        "name": "Tony Schwartz"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/ThePowerofFullEngagement",
+      "attribution": "Tony Schwartz"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

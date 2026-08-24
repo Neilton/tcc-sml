@@ -1,0 +1,42 @@
+{
+  "title": "O Gestor Eficaz",
+  "meta_description": "Princípios de Peter Drucker sobre eficácia gerencial, gestão do tempo e tomada de decisões nas organizações.",
+  "key_takeaways": [
+    "Eficácia pode e deve ser aprendida.",
+    "Gestores devem focar na contribuição e nos resultados, não apenas no esforço.",
+    "A gestão do tempo é o recurso mais escasso e crítico para a eficácia."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Conheça o seu tempo"
+    },
+    {
+      "level": 1,
+      "text": "O que eu posso contribuir?"
+    }
+  ],
+  "body": "Peter Drucker destaca que a eficácia é o trabalho do executivo. Ele foca na necessidade de gerenciar o tempo, focar em contribuições, capitalizar sobre os pontos fortes e tomar decisões eficazes.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Gestor Eficaz",
+      "author": {
+        "@type": "Person",
+        "name": "Peter Drucker"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/drucker",
+      "attribution": "Drucker Institute"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Relógio representando gestão de tempo",
+    "Executivo em foco"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "arm": "C",
+  "device_audit": {
+    "buffer_devices": {
+      "cuda:0": 3
+    },
+    "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+    "hf_device_map": {},
+    "parameter_devices": {
+      "cuda:0": 1409
+    },
+    "passed": true,
+    "tensor_devices": {
+      "attention_mask": "cuda:0",
+      "image_grid_thw": "cuda:0",
+      "input_ids": "cuda:0",
+      "mm_token_type_ids": "cuda:0",
+      "pixel_values": "cuda:0"
+    }
+  },
+  "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+  "error": null,
+  "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU",
+  "flow": "imagem→Qwen3-VL multimodal",
+  "generation_seconds": 22.748314682001364,
+  "included_in_denominator": true,
+  "load_seconds": 6.351654737001809,
+  "memory": [
+    {
+      "monotonic_seconds": 18304.611425668,
+      "nvml_used_bytes": 3372220416,
+      "stage": "before_load",
+      "torch_allocated_bytes": 0,
+      "torch_max_allocated_bytes": 0,
+      "torch_max_reserved_bytes": 0,
+      "torch_reserved_bytes": 0
+    },
+    {
+      "monotonic_seconds": 18319.563394144,
+      "nvml_used_bytes": 8087666688,
+      "stage": "after_load",
+      "torch_allocated_bytes": 4469298688,
+      "torch_max_allocated_bytes": 4626585088,
+      "torch_max_reserved_bytes": 4628414464,
+      "torch_reserved_bytes": 4628414464
+    },
+    {
+      "monotonic_seconds": 18334.180346825,
+      "nvml_used_bytes": 8664383488,
+      "sample_count": 156,
+      "stage": "during_generation",
+      "torch_allocated_bytes": 4681719296,
+      "torch_max_allocated_bytes": 4817613312,
+      "torch_max_reserved_bytes": 5026873344,
+      "torch_reserved_bytes": 5026873344
+    },
+    {
+      "monotonic_seconds": 18342.438846204,
+      "nvml_used_bytes": 8511291392,
+      "stage": "after_generation",
+      "torch_allocated_bytes": 4482948096,
+      "torch_max_allocated_bytes": 4817613312,
+      "torch_max_reserved_bytes": 5026873344,
+      "torch_reserved_bytes": 5026873344
+    },
+    {
+      "monotonic_seconds": 18342.889588708,
+      "nvml_used_bytes": 8448376832,
+      "stage": "after_release",
+      "torch_allocated_bytes": 4482948096,
+      "torch_max_allocated_bytes": 4817613312,
+      "torch_max_reserved_bytes": 5026873344,
+      "torch_reserved_bytes": 4485808128
+    }
+  ],
+  "not_evidence_for": "OCR textual→SLM",
+  "parsed_output": {
+    "items": [
+      {
+        "amount": "26,000",
+        "description": "CHOCOLATE ECLAIR",
+        "quantity": "2"
+      }
+    ],
+    "total": "26,000"
+  },
+  "pilot_status": "exploratory_preliminary",
+  "provenance": {
+    "adapter_sha256": "bace4499372ff2652f92360b9b43583064567a10dc26904ed48606cbb712e235",
+    "base_snapshot": "24b9da6f9f8fddac102e2240fa0d073f98c65b75",
+    "image_sha256": "8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+    "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+    "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2"
+  },
+  "raw_output": "{\"total\": \"26,000\", \"items\": [{\"description\": \"CHOCOLATE ECLAIR\", \"quantity\": \"2\", \"amount\": \"26,000\"}]}",
+  "status": "success"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "A Técnica Pomodoro",
+  "meta_description": "Descubra como a Técnica Pomodoro de Francesco Cirillo pode aumentar sua concentração, dividindo o trabalho em blocos de tempo estruturados.",
+  "key_takeaways": [
+    "Trabalhe em blocos focados de 25 minutos seguidos de uma pausa de 5 minutos.",
+    "O timer impõe um senso de urgência que combate a procrastinação.",
+    "Pausas regulares melhoram a agilidade mental e evitam a exaustão (burnout).",
+    "Anotar as interrupções ajuda a manter o fluxo de trabalho intacto."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Que é a Técnica Pomodoro?"
+    },
+    {
+      "level": 2,
+      "text": "Como Funciona"
+    }
+  ],
+  "body": "# A Técnica Pomodoro\n\nCriada por Francesco Cirillo no final dos anos 1980, a Técnica Pomodoro utiliza um cronômetro para dividir o trabalho em intervalos, tradicionalmente de 25 minutos de duração, separados por breves pausas.\n\n## O Que é a Técnica Pomodoro?\nO nome vem do cronômetro de cozinha em formato de tomate (pomodoro em italiano) que Cirillo usava quando era universitário. O método ensina o cérebro a focar intensamente por períodos curtos.\n\n## Como Funciona\n1. Escolha a tarefa a ser realizada.\n2. Ajuste o cronômetro para 25 minutos (um 'Pomodoro').\n3. Trabalhe na tarefa ininterruptamente até o cronômetro tocar.\n4. Faça uma pausa curta de 5 minutos.\n5. Após quatro Pomodoros, faça uma pausa mais longa de 15 a 30 minutos.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "E se eu for interrompido durante um Pomodoro?",
+      "answer": "Se a interrupção for inevitável, o Pomodoro é anulado. Se puder ser adiada, anote a interrupção, avise a pessoa que você retornará em breve e volte ao foco até o timer tocar."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Técnica Pomodoro",
+      "author": {
+        "@type": "Person",
+        "name": "Francesco Cirillo"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://francescocirillo.com/pages/pomodoro-technique",
+      "attribution": "Francesco Cirillo"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Cronômetro de cozinha em formato de tomate"
+  ]
+}

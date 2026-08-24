@@ -1,0 +1,36 @@
+{
+  "title": "Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned",
+  "meta_description": "Netflix's engineering journey of developing a real-time service dependency map for its massive infrastructure using a streaming-first architecture.",
+  "key_takeaways": [
+    "Moving from batch processing to a streaming-first architecture is necessary for real-time observability during production incidents.",
+    "A multi-layer architecture with physical separation allows for independent optimization of system components.",
+    "Time-windowed aggregators with mutation tracking enable time-travel capabilities to reconstruct system topology at specific points in time.",
+    "Scale changes everything: optimization must be continuous, solving one bottleneck at a time (e.g., Kafka lag, GC pressure)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Architectural Trade-offs in Real-time Topology"
+    }
+  ],
+  "body": "Netflix's transition from a batch-oriented approach to a real-time, streaming-first architecture highlights significant trade-offs in building observability tools. The primary trade-off is the increased complexity of managing a Three-Stage Distributed Aggregation Pipeline versus the simplicity of daily snapshots. While real-time data is crucial during incidents, it introduces distributed systems challenges such as Kafka consumer lag, data amplification, and heavy garbage collection pressure. To mitigate these, Netflix adopted physical separation in their multi-layer architecture, prioritizing independent component optimization. This approach trades infrastructure overhead and stream processing complexity for high-fidelity, real-time observability and time-travel capabilities.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Building Service Topology at Scale: Architecture, Challenges, and Lessons Learned",
+      "author": {
+        "@type": "Person",
+        "name": "Netflix Engineering"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://netflixtechblog.com",
+      "attribution": "Netflix TechBlog"
+    }
+  ],
+  "image_alt_suggestions": []
+}

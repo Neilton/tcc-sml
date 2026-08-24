@@ -1,0 +1,51 @@
+{
+  "title": "O Desenvolvimento do Bebê: Pontos de Transição",
+  "meta_description": "Os Touchpoints (Pontos de Transição) de T. Berry Brazelton, que marcam os surtos de desenvolvimento seguidos de regressões temporárias.",
+  "key_takeaways": [
+    "O desenvolvimento infantil não é linear, mas sim composto por surtos que podem ser precedidos por períodos de desorganização (regressão).",
+    "Os 'Touchpoints' são momentos-chave em que a criança adquire uma nova habilidade (como andar), muitas vezes acompanhada de distúrbios de sono ou apetite.",
+    "Compreender esses períodos ajuda os pais a não se desesperarem e a apoiarem o bebê através da transição."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Conceito de Touchpoints"
+    },
+    {
+      "level": 2,
+      "text": "Desorganização Antes do Avanço"
+    },
+    {
+      "level": 2,
+      "text": "Apoiando a Criança nas Transições"
+    }
+  ],
+  "body": "# O Desenvolvimento do Bebê\n\nT. Berry Brazelton, um dos pediatras mais influentes do século XX, introduziu a teoria dos 'Touchpoints'. Ele demonstrou que antes de cada grande salto de desenvolvimento motor, cognitivo ou emocional, o bebê passa por uma fase de retrocesso temporário nas áreas que já dominava. Entender este padrão previsível capacita os pais a responderem com paciência em vez de frustração.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Por que meu bebê parou de dormir bem quando começou a engatinhar?",
+      "answer": "Isso é um Touchpoint. A intensa carga cognitiva e motora da nova habilidade gera uma desorganização passageira, afetando o sono e a alimentação."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Desenvolvimento do Bebê: Pontos de Transição",
+      "author": {
+        "@type": "Person",
+        "name": "T. Berry Brazelton"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/T._Berry_Brazelton",
+      "attribution": "T. Berry Brazelton - Escala Neonatal"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Bebê dando os primeiros passos apoiado nos móveis",
+    "Gráfico não linear representando saltos de desenvolvimento"
+  ]
+}

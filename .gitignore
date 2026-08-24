@@ -1,0 +1,31 @@
+# pesos, datasets e adapters (ficam fora do git)
+models/
+data/
+adapters/
+*.safetensors
+*.bin
+*.pt
+*.gguf
+*.onnx
+
+# ambientes
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+unsloth_compiled_cache/
+
+# segredos
+.env
+*.key
+
+# lixo
+.DS_Store
+*.log
+wandb/
+outputs/
+.claude-flow/
+
+# imagens de dataset dentro de runs (ver DATASETS.md)
+**/runs/**/images/

@@ -1,0 +1,37 @@
+{
+  "title": "Irrational Exuberance",
+  "meta_description": "Síntese da análise de Robert Shiller sobre bolhas especulativas nos mercados financeiros e imobiliários.",
+  "key_takeaways": [
+    "A 'exuberância irracional' descreve o otimismo especulativo impulsionado por fatores psicológicos e contágio social.",
+    "Mercados nem sempre são eficientes ou precificam corretamente o risco de longo prazo.",
+    "Bolhas são inevitáveis e frequentemente impulsionadas por novas tecnologias ou narrativas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Bolhas e Otimismo Especulativo"
+    }
+  ],
+  "body": "# Irrational Exuberance\n\nShiller analisa as bolhas do mercado de ações e imobiliário, alertando que os preços frequentemente se desvinculam dos fundamentos reais...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Irrational Exuberance",
+      "author": {
+        "@type": "Person",
+        "name": "Robert Shiller"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Irrational_Exuberance_(book)",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico financeiro inflando como um balão de sabão"
+  ]
+}

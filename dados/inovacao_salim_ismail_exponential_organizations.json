@@ -1,0 +1,51 @@
+{
+  "title": "Organizações Exponenciais (ExO)",
+  "meta_description": "Salim Ismail apresenta o modelo das Organizações Exponenciais, que alcançam impactos 10x maiores que seus pares aproveitando tecnologias de aceleração.",
+  "key_takeaways": [
+    "Organizações Exponenciais crescem, produzem e inovam 10x mais rápido que empresas tradicionais.",
+    "O segredo é alavancar a informação em vez da posse de ativos físicos rígidos.",
+    "Elas utilizam atributos como o MTP (Propósito Massivo Transformador) e estruturas SCALE e IDEAS."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Paradigma Exponencial"
+    },
+    {
+      "level": 2,
+      "text": "Propósito Transformador Massivo (MTP)"
+    },
+    {
+      "level": 2,
+      "text": "Atributos SCALE e IDEAS"
+    }
+  ],
+  "body": "## O Paradigma Exponencial\n\nO modelo tradicional de empresa linear, projetado para eficiência e previsibilidade no século 20, falha em um ambiente de mudança tecnológica acelerada. O novo modelo, ExO, abraça a incerteza e alavanca redes.\n\n## Propósito Transformador Massivo (MTP)\n\nToda ExO possui um propósito muito maior que o simples lucro (ex: Google: 'Organizar a informação do mundo'). O MTP atrai as melhores mentes da multidão e motiva a equipe principal.\n\n## Atributos SCALE e IDEAS\n\nAs empresas utilizam ativos externos (SCALE - Staff on demand, Community, Algorithms, Leased assets, Engagement) e mecanismos internos de controle ágil (IDEAS - Interfaces, Dashboards, Experimentation, Autonomy, Social).",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é uma Organização Exponencial (ExO)?",
+      "answer": "É uma organização cujo impacto (ou produção) é desproporcionalmente grande (pelo menos 10x) em comparação aos seus pares, devido ao uso de novas técnicas organizacionais e aceleração tecnológica."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Organizações Exponenciais (ExO)",
+      "author": {
+        "@type": "Person",
+        "name": "Salim Ismail"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/exponential-organizations",
+      "attribution": "Diversion Books"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico mostrando o crescimento linear vs exponencial",
+    "Ícones que representam MTP, SCALE e IDEAS"
+  ]
+}

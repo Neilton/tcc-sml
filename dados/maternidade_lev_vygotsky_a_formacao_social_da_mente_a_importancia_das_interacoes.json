@@ -1,0 +1,51 @@
+{
+  "title": "A Formação Social da Mente: A Importância das Interações",
+  "meta_description": "A teoria de Lev Vygotsky focada na Zona de Desenvolvimento Proximal (ZDP) e no papel da interação social na aprendizagem infantil.",
+  "key_takeaways": [
+    "O aprendizado precede e impulsiona o desenvolvimento cognitivo, ocorrendo primariamente através das interações sociais.",
+    "A Zona de Desenvolvimento Proximal (ZDP) é a distância entre o que a criança sabe fazer sozinha e o que pode fazer com ajuda.",
+    "O adulto ou um colega mais experiente atua como 'andaime' (scaffolding) para a criança."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Teoria Sociocultural"
+    },
+    {
+      "level": 2,
+      "text": "A Zona de Desenvolvimento Proximal (ZDP)"
+    },
+    {
+      "level": 2,
+      "text": "Linguagem e Pensamento"
+    }
+  ],
+  "body": "# A Formação Social da Mente\n\nLev Vygotsky defendeu que o desenvolvimento humano é intrinsecamente ligado à sociedade e à cultura. Para ele, as crianças adquirem novas ferramentas cognitivas através da mediação de adultos ou pares mais experientes. O conceito de Zona de Desenvolvimento Proximal destaca o potencial da criança, indicando a importância de desafios adequados que exigem assistência para que a aprendizagem ocorra.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'andaime' ou scaffolding?",
+      "answer": "É o suporte temporário e ajustado que um adulto fornece à criança para ajudá-la a realizar uma tarefa na sua ZDP, sendo retirado gradualmente."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Formação Social da Mente: A Importância das Interações",
+      "author": {
+        "@type": "Person",
+        "name": "Lev Vygotsky"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Lev_Vygotsky",
+      "attribution": "Lev Vygotsky - Psicologia Histórico-Cultural"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mãe ajudando uma criança a montar um quebra-cabeça",
+    "Duas crianças brincando juntas e aprendendo uma com a outra"
+  ]
+}

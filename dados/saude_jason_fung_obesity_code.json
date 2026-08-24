@@ -1,0 +1,42 @@
+{
+  "title": "O Código da Obesidade: Desvendando a Perda de Peso",
+  "meta_description": "Dr. Jason Fung derruba o mito da contagem de calorias e prova que a obesidade é um distúrbio hormonal impulsionado pela insulina.",
+  "key_takeaways": [
+    "A insulina é o hormônio que diz ao corpo para armazenar energia na forma de gordura. Reduzir a insulina é o segredo para perder peso.",
+    "Não é apenas sobre 'calorias que entram vs calorias que saem' (CICO). Alimentos diferentes desencadeiam respostas hormonais diferentes.",
+    "O Jejum Intermitente é a ferramenta terapêutica mais poderosa e acessível para reverter a resistência à insulina."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Falácia das Calorias"
+    },
+    {
+      "level": 2,
+      "text": "O Poder do Jejum"
+    }
+  ],
+  "body": "# A Falácia das Calorias\n\nJason Fung argumenta que focar apenas nas calorias ignora a fisiologia humana. O corpo ajusta o metabolismo de acordo com a ingestão. Se houver resistência à insulina, o corpo sempre priorizará o armazenamento de gordura.\n\n## O Poder do Jejum\nAo contrário de dietas de restrição calórica severa, o jejum abaixa drasticamente os níveis de insulina, permitindo que o corpo acesse a gordura armazenada, curando assim o diabetes tipo 2 e a obesidade.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "O Código da Obesidade",
+      "author": {
+        "@type": "Person",
+        "name": "Jason Fung"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://thefastingmethod.com/",
+      "attribution": "Dr. Jason Fung, The Obesity Code"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mecanismo da Insulina e Armazenamento de Gordura",
+    "Calendário de Jejum Intermitente"
+  ]
+}

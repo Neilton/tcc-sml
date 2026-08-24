@@ -1,0 +1,51 @@
+{
+  "title": "A Quarta Revolução Industrial",
+  "meta_description": "Klaus Schwab detalha as tecnologias disruptivas que compõem a 4ª Revolução Industrial e como a fusão dos mundos físico, digital e biológico mudará a humanidade.",
+  "key_takeaways": [
+    "A 4ª Revolução Industrial distingue-se por sua velocidade exponencial, escopo amplo e impacto em sistemas sistêmicos.",
+    "Tecnologias-chave incluem IA, IoT, veículos autônomos, impressão 3D, nanotecnologia e biologia sintética.",
+    "Traz desafios enormes para o emprego (automação), a desigualdade e a governança."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Definindo a Quarta Revolução Industrial"
+    },
+    {
+      "level": 2,
+      "text": "A Fusão de Megatendências"
+    },
+    {
+      "level": 2,
+      "text": "Impactos Sociais e Econômicos"
+    }
+  ],
+  "body": "## Definindo a Quarta Revolução Industrial\n\nApós a energia a vapor (1ª), eletricidade (2ª) e computação (3ª), a 4ª Revolução Industrial é definida por um salto qualitativo que interconecta o físico (robôs), digital (algoritmos) e biológico (DNA).\n\n## A Fusão de Megatendências\n\nA convergência dessas tecnologias potencializa cada uma delas. A Inteligência Artificial ajuda no sequenciamento genético mais rápido; a impressão 3D integra sensores conectados à internet das coisas.\n\n## Impactos Sociais e Econômicos\n\nEmbora prometa enormes ganhos de produtividade, a revolução ameaça exacerbar a desigualdade se os lucros do capital (proprietários das máquinas) superarem a remuneração do trabalho. Exige novas formas de adaptação do contrato social.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual é a principal diferença da Quarta Revolução Industrial?",
+      "answer": "É a fusão de tecnologias borrando as linhas entre as esferas física, digital e biológica, com uma velocidade e impacto sistêmico sem precedentes."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Quarta Revolução Industrial",
+      "author": {
+        "@type": "Person",
+        "name": "Klaus Schwab"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/fourth-industrial-revolution",
+      "attribution": "World Economic Forum"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Engrenagens digitais fundindo com DNA biológico",
+    "Infográfico das 4 revoluções industriais"
+  ]
+}

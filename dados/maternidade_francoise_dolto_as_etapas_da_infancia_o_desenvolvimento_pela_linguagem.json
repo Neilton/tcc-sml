@@ -1,0 +1,51 @@
+{
+  "title": "As Etapas da Infância: O Desenvolvimento pela Linguagem",
+  "meta_description": "A visão de Françoise Dolto sobre como a linguagem e o desejo moldam o desenvolvimento psíquico da criança desde o nascimento.",
+  "key_takeaways": [
+    "A criança é um sujeito de linguagem e desejo desde o nascimento e compreende a verdade quando dita de forma adequada.",
+    "As 'castrações simbolígenas' (limites naturais do desenvolvimento como o desmame) são essenciais para o crescimento.",
+    "A importância de falar a verdade à criança, explicando os acontecimentos da vida para evitar traumas não elaborados."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Criança como Sujeito de Desejo"
+    },
+    {
+      "level": 2,
+      "text": "O Papel da Linguagem"
+    },
+    {
+      "level": 2,
+      "text": "As Castrações Simbolígenas"
+    }
+  ],
+  "body": "# As Etapas da Infância\n\nFrançoise Dolto, psicanalista francesa, transformou a pediatria ao afirmar que os bebês são seres de linguagem que compreendem muito do que se passa ao seu redor se as coisas lhes forem explicadas de forma verdadeira e respeitosa. Para Dolto, o desenvolvimento passa por 'castrações' simbólicas necessárias, como o corte do cordão umbilical e o desmame, que impulsionam a criança à autonomia.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Devemos falar sobre problemas difíceis com bebês?",
+      "answer": "Sim. Dolto acreditava que esconder a verdade, como o luto ou problemas familiares, é mais prejudicial do que explicar os fatos à criança com palavras simples."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "As Etapas da Infância: O Desenvolvimento pela Linguagem",
+      "author": {
+        "@type": "Person",
+        "name": "Françoise Dolto"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Fran%C3%A7oise_Dolto",
+      "attribution": "Françoise Dolto - Psicanálise Infantil"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mãe conversando de frente e na altura do bebê",
+    "Criança expressando suas emoções enquanto um adulto escuta atentamente"
+  ]
+}

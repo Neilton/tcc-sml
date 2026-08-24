@@ -1,0 +1,43 @@
+{
+  "title": "Building Your Own MCP Server in .NET",
+  "meta_description": "A guide on the NimblePros blog by Barret Blake on constructing a Model Context Protocol (MCP) server using .NET, exploring the architectural implications.",
+  "key_takeaways": [
+    "Building an MCP server in .NET requires understanding the tradeoffs of the framework's concurrency models.",
+    "Implementing MCP enables standardized communication between AI models and local tools.",
+    ".NET provides a robust ecosystem for server architecture, balancing performance with ease of integration."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "MCP Server Architecture in .NET"
+    },
+    {
+      "level": 2,
+      "text": "Standardizing AI Tool Communication"
+    },
+    {
+      "level": 2,
+      "text": ".NET Framework Tradeoffs"
+    }
+  ],
+  "body": "# MCP Server Architecture in .NET\n\nThe Model Context Protocol (MCP) represents a significant architectural shift in how AI models interact with external systems. Building an MCP server in .NET involves specific design decisions.\n\n## Standardizing AI Tool Communication\n\nThe primary architectural benefit of MCP is standardization. The tradeoff is the initial overhead of implementing the protocol versus the long-term flexibility it provides. Instead of building custom, ad-hoc API integrations for every AI agent, an MCP server provides a uniform interface. This reduces coupling between the AI model and the underlying tools, making the architecture more resilient to changes in either component.\n\n## .NET Framework Tradeoffs\n\nUtilizing .NET for this architecture offers a robust ecosystem and strong typing, which improves maintainability. However, the architectural tradeoff involves managing the framework's concurrency and dependency injection models. While .NET provides high performance, it may require a heavier footprint compared to lightweight Node.js or Go implementations, a factor to consider depending on deployment constraints.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Building Your Own MCP Server in .NET",
+      "author": {
+        "@type": "Person",
+        "name": "Barret Blake"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ardalis.com/building-your-own-mcp-server-in-net/",
+      "attribution": "Ardalis (NimblePros)"
+    }
+  ],
+  "image_alt_suggestions": []
+}

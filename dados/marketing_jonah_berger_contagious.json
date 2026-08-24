@@ -1,0 +1,51 @@
+{
+  "title": "Contagious: Why Things Catch On",
+  "meta_description": "Jonah Berger explains the 6 STEPPS that make ideas, products, and marketing campaigns contagious and viral.",
+  "key_takeaways": [
+    "Virality isn't luck; it's engineered using specific psychological principles.",
+    "The 6 principles (STEPPS) are: Social Currency, Triggers, Emotion, Public, Practical Value, and Stories.",
+    "Word-of-mouth is more effective than traditional advertising because it's targeted and trusted."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Anatomy of Virality"
+    },
+    {
+      "level": 2,
+      "text": "The STEPPS Framework"
+    },
+    {
+      "level": 2,
+      "text": "Social Currency and Triggers"
+    }
+  ],
+  "body": "In *Contagious*, Jonah Berger demystifies the phenomenon of virality. He argues that things catch on not by chance, but because they possess certain characteristics that make people want to share them. He introduces the STEPPS framework. For instance, 'Social Currency' means people share things that make them look smart or cool. 'Triggers' are everyday reminders that keep the product top-of-mind. By embedding these elements into your marketing, you can significantly increase the chances of your message spreading organically.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What does STEPPS stand for in marketing?",
+      "answer": "Social Currency, Triggers, Emotion, Public, Practical Value, and Stories."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Contagious: Why Things Catch On",
+      "author": {
+        "@type": "Person",
+        "name": "Jonah Berger"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://jonahberger.com/",
+      "attribution": "Jonah Berger's Contagious"
+    }
+  ],
+  "image_alt_suggestions": [
+    "The STEPPS framework diagram",
+    "A viral content graph"
+  ]
+}

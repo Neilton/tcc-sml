@@ -1,0 +1,26 @@
+{
+  "feature_names": [
+    "amount_missing_count",
+    "description_missing_count",
+    "image_aspect_ratio",
+    "image_height",
+    "image_width",
+    "numeric_consistency_available",
+    "numeric_consistency_error",
+    "parsed_output_present",
+    "predicted_item_count",
+    "quantity_missing_count",
+    "status_success",
+    "total_present"
+  ],
+  "final_model_fit": "all calibration rows after threshold selection",
+  "max_selective_risk": 0.1,
+  "model_type": "StandardScaler+LogisticRegression(class_weight=balanced)",
+  "probability_source": "5-fold stratified out-of-fold calibration",
+  "q_min": 0.59,
+  "q_min_ratio": 0.95,
+  "random_state": 20260823,
+  "routing_rule": "route_to_L_when_probability_gte_threshold",
+  "status": "frozen_before_final_test",
+  "threshold": 0.0
+}

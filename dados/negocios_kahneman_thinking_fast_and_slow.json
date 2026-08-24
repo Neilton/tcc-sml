@@ -1,0 +1,41 @@
+{
+  "title": "Rápido e Devagar",
+  "meta_description": "Análise de Daniel Kahneman sobre como pensamos e como os vieses cognitivos afetam as decisões de negócios e economia.",
+  "key_takeaways": [
+    "Temos dois sistemas de pensamento: o Sistema 1 (rápido, intuitivo, emocional) e o Sistema 2 (lento, deliberativo, lógico).",
+    "Somos sistematicamente propensos a erros de julgamento (vieses heurísticos) quando confiamos demais no Sistema 1.",
+    "A aversão à perda faz com que as pessoas prefiram evitar perdas do que adquirir ganhos equivalentes."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os Dois Sistemas do Cérebro"
+    },
+    {
+      "level": 1,
+      "text": "Heurísticas e Vieses na Economia Comportamental"
+    }
+  ],
+  "body": "Daniel Kahneman, vencedor do Nobel de Economia, revolucionou a teoria da decisão mostrando que agentes econômicos não são sempre racionais e que entender a psicologia do julgamento é crucial para a estratégia empresarial e o marketing.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Rápido e Devagar",
+      "author": {
+        "@type": "Person",
+        "name": "Daniel Kahneman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/kahneman",
+      "attribution": "Daniel Kahneman"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Sistema 1 vs Sistema 2 do Cérebro"
+  ]
+}

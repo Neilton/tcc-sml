@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Make Your Worrier a Warrior - Dan Peters",
+  "meta_description": "Um guia para pais ajudarem crianças a superarem ansiedade e medos.",
+  "key_takeaways": [
+    "Conceito central de Dan Peters.",
+    "Um guia para pais ajudarem crianças a superarem ansiedade e medos.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Make Your Worrier a Warrior"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Dan Peters**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('Um guia para pais ajudarem crianças a superarem ansiedade e medos.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Make Your Worrier a Warrior",
+      "author": {
+        "@type": "Person",
+        "name": "Dan Peters"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/MakeYourWorrieraWarrior",
+      "attribution": "Dan Peters"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

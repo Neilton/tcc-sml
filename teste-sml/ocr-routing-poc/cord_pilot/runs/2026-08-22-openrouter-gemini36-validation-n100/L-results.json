@@ -1,0 +1,2751 @@
+{
+  "arm": "L",
+  "external_egress": true,
+  "flow": "imagem→OpenRouter→google/gemini-3.6-flash multimodal",
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "metrics": {
+    "document_complete": {
+      "correct": 17,
+      "denominator": 29,
+      "rate": 0.5862068965517241
+    },
+    "failure": {
+      "count": 2,
+      "denominator": 29,
+      "rate": 0.06896551724137931
+    },
+    "generation_latency_seconds": {
+      "max": 6.91788,
+      "median": 3.8639099999999997,
+      "min": 2.97322
+    },
+    "item_amount_string_em": {
+      "applicable": 64,
+      "correct": 58,
+      "rate": 0.90625
+    },
+    "item_description_em": {
+      "applicable": 64,
+      "correct": 57,
+      "rate": 0.890625
+    },
+    "item_quantity_em": {
+      "applicable": 61,
+      "correct": 56,
+      "rate": 0.9180327868852459
+    },
+    "n_documents": 29,
+    "per_document": [
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+        "generation_seconds": 3.6638699999999997,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:87:c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+        "generation_seconds": 3.5626599999999997,
+        "ordered_list_em": false,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:84:9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+        "generation_seconds": 6.15767,
+        "ordered_list_em": false,
+        "status": "invalid_json"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:15:20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+        "generation_seconds": 3.14244,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:49:b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+        "generation_seconds": 4.54266,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:48:2fc4bd8b25710009ae14f35dc0f708933027c8e2caf9b07ccc4ab1cdef6dfb90",
+        "generation_seconds": 4.114,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:29:63f142c28bc3d87a0a2c26f574ebda11224049477a36c9d7d9de5aa5904eccee",
+        "generation_seconds": 3.53342,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:13:ea239a07e2d5e7afe77c15d7854ce32e340be3c50561ec0d4c4bb504a99a965e",
+        "generation_seconds": 3.5805100000000003,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:43:dec4bd8c98933a8851afa823b46facc2776bff95e9ffd1cc0a370b555680d386",
+        "generation_seconds": 3.32292,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:6:76a8ab6bc5d3baa31643474a851277fccacb13dd9a4915c5c0e82be4b63fecf6",
+        "generation_seconds": 3.8639099999999997,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:51:b15d79923e4d6bd8ba130f0d285b58073d86e1db0bacd183f6c88b88c7cea3c6",
+        "generation_seconds": 3.76512,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:95:c581efe94a4259bef3cfbd63fd4046af0d04dea99bda50826cc037679c5957dd",
+        "generation_seconds": 2.99813,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:82:4d6aacd5fdec31064aea696f6f5ba21cf96fa6367e926ed5604fa8556a8d1e5b",
+        "generation_seconds": 3.4574000000000003,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:72:76304bf24b0d2e21f3fe92dbe17d33e9ca6c2d54861fcb7c386e6987d89072b4",
+        "generation_seconds": 4.03654,
+        "ordered_list_em": false,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:69:0aa907c8d6ff72348e61efe5837c0466821de4a0cd9e28c5fa0a92d13183abf2",
+        "generation_seconds": 3.75574,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:85:9f63e5132da4941508f4b59f196f208d806a03840e1491089bd8c9e21eefb25d",
+        "generation_seconds": 6.16449,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:61:aa2de89a0a51024f43ed5a0579453354447fba47b7714f4a19605fd96a0a67c4",
+        "generation_seconds": 3.6066700000000003,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:18:10639cb8a73f71b011825f2f556b70d850735aeb05e39fd0c5e047a225c90be7",
+        "generation_seconds": 2.97322,
+        "ordered_list_em": false,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:44:d38a1512b73c6da8ff078ff3471f449b6e75d342a63552c77f4dfba2cdcaac5f",
+        "generation_seconds": 5.90011,
+        "ordered_list_em": false,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:1:945e505a3416b7578abeed11ad6a112b6600b24816dfb75bddbc369000b1eef9",
+        "generation_seconds": 4.49212,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:73:02f17da34250397105032b16db107a0252a01e9f0d6e093d154e258dbeaf3c8a",
+        "generation_seconds": 5.93542,
+        "ordered_list_em": false,
+        "status": "invalid_json"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:26:a03502f2366af2a6ec2800c6fd762a92866481de9e126139a47a92ec2017d748",
+        "generation_seconds": 4.62455,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:42:2e1ac01fd896e662eaa7cf672b6335d20ab182877395793fcdb1e8378b44fbec",
+        "generation_seconds": 3.63175,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:20:e83ff52e4945fb7204f6d99be70f952a0bcd2684d4afc5eef6806c53ca6bbad2",
+        "generation_seconds": 5.84262,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:24:9556c172f4be7b787c51fad33740dea7034714455034567f4a33ea53bea05e99",
+        "generation_seconds": 4.69382,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:38:bd1325e1856bc3f9cffb0a2f69412194e17dc98ac4f2bff30eb1768f08a1c2e9",
+        "generation_seconds": 5.75879,
+        "ordered_list_em": false,
+        "status": "success"
+      },
+      {
+        "document_complete": false,
+        "document_id": "cord-v1:validation:37:aa8483fa6093e197414d29896c1f683e34f642cd5b5ce1db9891043032deb1cf",
+        "generation_seconds": 4.09943,
+        "ordered_list_em": false,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:35:bc81cfc99b061ba24ac97d5a411d118baaa2aa84b071f18354bfa8d2a4a631d0",
+        "generation_seconds": 6.91788,
+        "ordered_list_em": true,
+        "status": "success"
+      },
+      {
+        "document_complete": true,
+        "document_id": "cord-v1:validation:4:395a4aada020d241e38ab175c6b2c230897d0197b3e78a14a6de763ad192ea2a",
+        "generation_seconds": 3.44771,
+        "ordered_list_em": true,
+        "status": "success"
+      }
+    ],
+    "total_hallucination": {
+      "count": 2,
+      "non_applicable": 2,
+      "rate": 1.0
+    },
+    "total_string_em": {
+      "applicable": 27,
+      "correct": 23,
+      "rate": 0.8518518518518519
+    }
+  },
+  "model": "google/gemini-3.6-flash",
+  "not_evidence_for": "equivalência final SLM/LLM ou generalização fora do CORD-v1",
+  "pilot_status": "exploratory_preliminary",
+  "predictions": [
+    {
+      "api": {
+        "cost_usd": 0.001524,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 152
+        },
+        "tpot_ms": 0.79,
+        "ttft_ms": 3545.18
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "error": null,
+      "generation_seconds": 3.6638699999999997,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "26,000",
+            "description": "CHOCOLATE ECLAIR",
+            "quantity": "2"
+          }
+        ],
+        "total": "26,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "26,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "26,000"
+              },
+              "description": "CHOCOLATE ECLAIR",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "26,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "26,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=50:ground_truth",
+        "image_sha256": "8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 50,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\": \"26,000\", \"items\": [{\"description\": \"CHOCOLATE ECLAIR\", \"quantity\": \"2\", \"amount\": \"26,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0010815,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 34
+        },
+        "tpot_ms": 4.79,
+        "ttft_ms": 3404.75
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:87:c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+      "error": null,
+      "generation_seconds": 3.5626599999999997,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "29,000",
+            "description": "M-Passion Fruit Mac",
+            "quantity": "1"
+          }
+        ],
+        "total": "29,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "29,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "29,000"
+              },
+              "description": "M-Passion Fruit Mac",
+              "quantity": "1X"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "29,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "29,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=87:ground_truth",
+        "image_sha256": "c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 87,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"29,000\",\"items\":[{\"description\":\"M-Passion Fruit Mac\",\"quantity\":\"1\",\"amount\":\"29,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.002814,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 496
+        },
+        "tpot_ms": 2.28,
+        "ttft_ms": 5028.88
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:84:9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+      "error": "Unterminated string starting at: line 1 column 11 (char 10)",
+      "generation_seconds": 6.15767,
+      "included_in_denominator": true,
+      "parsed_output": null,
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "24,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "24,000"
+              },
+              "description": "HAZELNUT CHOCO MT (R)",
+              "quantity": "1 x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "24,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "24,000"
+              },
+              "description": "HAZELNUT CHOCO MT (R)",
+              "quantity": "1 x"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "52,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "52,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=84:ground_truth",
+        "image_sha256": "9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 84,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\": \"52,0",
+      "status": "invalid_json"
+    },
+    {
+      "api": {
+        "cost_usd": 0.001062,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1256,
+          "out": 32
+        },
+        "tpot_ms": 6.51,
+        "ttft_ms": 2940.74
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:15:20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+      "error": null,
+      "generation_seconds": 3.14244,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "24.000",
+            "description": "Arem Arem",
+            "quantity": "2"
+          },
+          {
+            "amount": "30.000",
+            "description": "Pepenero Pastel",
+            "quantity": "2"
+          }
+        ],
+        "total": "Rp 59.400"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "24.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "24.000"
+              },
+              "description": "Arem Arem",
+              "quantity": "2"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "30.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "30.000"
+              },
+              "description": "Pepenero Pastel",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "59.400",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "59.400"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=15:ground_truth",
+        "image_sha256": "20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 15,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"Rp 59.400\",\"items\":[{\"description\":\"Arem Arem\",\"quantity\":\"2\",\"amount\":\"24.000\"},{\"description\":\"Pepenero Pastel\",\"quantity\":\"2\",\"amount\":\"30.000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.001266,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1423,
+          "out": 53
+        },
+        "tpot_ms": 8.45,
+        "ttft_ms": 4103.44
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:49:b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+      "error": null,
+      "generation_seconds": 4.54266,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "52.000",
+            "description": "Nasi CampurBali",
+            "quantity": "1x"
+          },
+          {
+            "amount": "22.000",
+            "description": "Lemon",
+            "quantity": "1x"
+          }
+        ],
+        "total": "81.400"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "52.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "52.000"
+              },
+              "description": "Nasi CampurBali",
+              "quantity": "1x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "22.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "22.000"
+              },
+              "description": "Lemon",
+              "quantity": "1x"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": false,
+            "normalization_error": "missing",
+            "normalized_value": null,
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": null
+          },
+          "total_present": false
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=49:ground_truth",
+        "image_sha256": "b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 49,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"81.400\",\"items\":[{\"description\":\"Nasi CampurBali\",\"quantity\":\"1x\",\"amount\":\"52.000\"},{\"description\":\"Lemon\",\"quantity\":\"1x\",\"amount\":\"22.000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0013965,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 118
+        },
+        "tpot_ms": 2.01,
+        "ttft_ms": 3878.81
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:48:2fc4bd8b25710009ae14f35dc0f708933027c8e2caf9b07ccc4ab1cdef6dfb90",
+      "error": null,
+      "generation_seconds": 4.114,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "28,636",
+            "description": "SB 1 OR",
+            "quantity": "1"
+          },
+          {
+            "amount": "13,636",
+            "description": "Chokocha Flt",
+            "quantity": "1"
+          },
+          {
+            "amount": "13,636",
+            "description": "Bbq Bento",
+            "quantity": "1"
+          }
+        ],
+        "total": "61,500"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "28,636",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "28,636"
+              },
+              "description": "SB 1 OR",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "13,636",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "13,636"
+              },
+              "description": "Chokocha Flt",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "13,636",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "13,636"
+              },
+              "description": "Bbq Bento",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "61,500",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "61,500"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=48:ground_truth",
+        "image_sha256": "2fc4bd8b25710009ae14f35dc0f708933027c8e2caf9b07ccc4ab1cdef6dfb90",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 48,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"61,500\",\"items\":[{\"description\":\"SB 1 OR\",\"quantity\":\"1\",\"amount\":\"28,636\"},{\"description\":\"Chokocha Flt\",\"quantity\":\"1\",\"amount\":\"13,636\"},{\"description\":\"Bbq Bento\",\"quantity\":\"1\",\"amount\":\"13,636\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0011955,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1439,
+          "out": 31
+        },
+        "tpot_ms": 12.14,
+        "ttft_ms": 3169.17
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:29:63f142c28bc3d87a0a2c26f574ebda11224049477a36c9d7d9de5aa5904eccee",
+      "error": null,
+      "generation_seconds": 3.53342,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "30000",
+            "description": "Sabun Beras",
+            "quantity": "1"
+          }
+        ],
+        "total": "30000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": null,
+                "normalized_value": "30000",
+                "numeric_applicable": true,
+                "numeric_value": "30000",
+                "raw_value": "30000"
+              },
+              "description": "Sabun Beras",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": false,
+            "normalization_error": "missing",
+            "normalized_value": null,
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": null
+          },
+          "total_present": false
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=29:ground_truth",
+        "image_sha256": "63f142c28bc3d87a0a2c26f574ebda11224049477a36c9d7d9de5aa5904eccee",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 29,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"30000\",\"items\":[{\"description\":\"Sabun Beras\",\"quantity\":\"1\",\"amount\":\"30000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00128475,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1423,
+          "out": 58
+        },
+        "tpot_ms": 5.75,
+        "ttft_ms": 3252.71
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:13:ea239a07e2d5e7afe77c15d7854ce32e340be3c50561ec0d4c4bb504a99a965e",
+      "error": null,
+      "generation_seconds": 3.5805100000000003,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "7,727",
+            "description": "MINERAL 600 ML",
+            "quantity": "1"
+          },
+          {
+            "amount": "33,636",
+            "description": "BULGOGI RICE R",
+            "quantity": "1"
+          }
+        ],
+        "total": "45,500"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "7,727",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "7,727"
+              },
+              "description": "MINERAL 600 ML",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "33,636",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "33,636"
+              },
+              "description": "BULGOGI RICE R",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "45,500",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "45,500"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=13:ground_truth",
+        "image_sha256": "ea239a07e2d5e7afe77c15d7854ce32e340be3c50561ec0d4c4bb504a99a965e",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 13,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"45,500\",\"items\":[{\"description\":\"MINERAL 600 ML\",\"quantity\":\"1\",\"amount\":\"7,727\"},{\"description\":\"BULGOGI RICE R\",\"quantity\":\"1\",\"amount\":\"33,636\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0011557499999999999,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1256,
+          "out": 57
+        },
+        "tpot_ms": 3.28,
+        "ttft_ms": 3139.49
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:43:dec4bd8c98933a8851afa823b46facc2776bff95e9ffd1cc0a370b555680d386",
+      "error": null,
+      "generation_seconds": 3.32292,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "272.000",
+            "description": "ROTI UNYIL",
+            "quantity": "170"
+          },
+          {
+            "amount": "6.000",
+            "description": "PAPER BAG BESAR",
+            "quantity": "1"
+          }
+        ],
+        "total": "278.000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "272.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "272.000"
+              },
+              "description": "ROTI UNYIL",
+              "quantity": "170"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "6.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "6.000"
+              },
+              "description": "PAPER BAG BESAR",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "278.000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "278.000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=43:ground_truth",
+        "image_sha256": "dec4bd8c98933a8851afa823b46facc2776bff95e9ffd1cc0a370b555680d386",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 43,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"278.000\",\"items\":[{\"description\":\"ROTI UNYIL\",\"quantity\":\"170\",\"amount\":\"272.000\"},{\"description\":\"PAPER BAG BESAR\",\"quantity\":\"1\",\"amount\":\"6.000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0013904999999999998,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1439,
+          "out": 83
+        },
+        "tpot_ms": 5.75,
+        "ttft_ms": 3392.46
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:6:76a8ab6bc5d3baa31643474a851277fccacb13dd9a4915c5c0e82be4b63fecf6",
+      "error": null,
+      "generation_seconds": 3.8639099999999997,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "19,000",
+            "description": "POTATO SAUSAGE BREAD",
+            "quantity": "1"
+          },
+          {
+            "amount": "52,000",
+            "description": "OREO GREEN TEA SPREAD",
+            "quantity": "1"
+          },
+          {
+            "amount": "52,000",
+            "description": "WHITE CHOCO BANANA SPREAD",
+            "quantity": "1"
+          }
+        ],
+        "total": "123,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "19,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "19,000"
+              },
+              "description": "POTATO SAUSAGE BREAD",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "52,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "52,000"
+              },
+              "description": "OREO GREEN TEA SPREAD",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "52,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "52,000"
+              },
+              "description": "WHITE CHOCO BANANA SPREAD",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "123,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "123,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=6:ground_truth",
+        "image_sha256": "76a8ab6bc5d3baa31643474a851277fccacb13dd9a4915c5c0e82be4b63fecf6",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 6,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"123,000\",\"items\":[{\"description\":\"POTATO SAUSAGE BREAD\",\"quantity\":\"1\",\"amount\":\"19,000\"},{\"description\":\"OREO GREEN TEA SPREAD\",\"quantity\":\"1\",\"amount\":\"52,000\"},{\"description\":\"WHITE CHOCO BANANA SPREAD\",\"quantity\":\"1\",\"amount\":\"52,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0012885000000000001,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1423,
+          "out": 59
+        },
+        "tpot_ms": 8.12,
+        "ttft_ms": 3294.16
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:51:b15d79923e4d6bd8ba130f0d285b58073d86e1db0bacd183f6c88b88c7cea3c6",
+      "error": null,
+      "generation_seconds": 3.76512,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "47.200",
+            "description": "Round Wagyu (1gr)",
+            "quantity": "118"
+          },
+          {
+            "amount": "10.000",
+            "description": "Wagyu Rice Box",
+            "quantity": "1"
+          }
+        ],
+        "total": "57.200"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "47.200",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "47.200"
+              },
+              "description": "Round Wagyu (1gr)",
+              "quantity": "118"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "10.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "10.000"
+              },
+              "description": "Wagyu Rice Box",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "57.200",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "57.200"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=51:ground_truth",
+        "image_sha256": "b15d79923e4d6bd8ba130f0d285b58073d86e1db0bacd183f6c88b88c7cea3c6",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 51,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"57.200\",\"items\":[{\"description\":\"Round Wagyu (1gr)\",\"quantity\":\"118\",\"amount\":\"47.200\"},{\"description\":\"Wagyu Rice Box\",\"quantity\":\"1\",\"amount\":\"10.000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0012929999999999999,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1459,
+          "out": 53
+        },
+        "tpot_ms": 5.18,
+        "ttft_ms": 2728.62
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:95:c581efe94a4259bef3cfbd63fd4046af0d04dea99bda50826cc037679c5957dd",
+      "error": null,
+      "generation_seconds": 2.99813,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "13,636",
+            "description": "SAYAP",
+            "quantity": "1"
+          },
+          {
+            "amount": "13,636",
+            "description": "PAHA BAWAH",
+            "quantity": "1"
+          }
+        ],
+        "total": "30,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "13,636",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "13,636"
+              },
+              "description": "SAYAP",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "13,636",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "13,636"
+              },
+              "description": "PAHA BAWAH",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "30,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "30,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=95:ground_truth",
+        "image_sha256": "c581efe94a4259bef3cfbd63fd4046af0d04dea99bda50826cc037679c5957dd",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 95,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"30,000\",\"items\":[{\"description\":\"SAYAP\",\"quantity\":\"1\",\"amount\":\"13,636\"},{\"description\":\"PAHA BAWAH\",\"quantity\":\"1\",\"amount\":\"13,636\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00119475,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1273,
+          "out": 64
+        },
+        "tpot_ms": 5.27,
+        "ttft_ms": 3125.49
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:82:4d6aacd5fdec31064aea696f6f5ba21cf96fa6367e926ed5604fa8556a8d1e5b",
+      "error": null,
+      "generation_seconds": 3.4574000000000003,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "17.000",
+            "description": "PEARL CHOCO TEA",
+            "quantity": "1"
+          },
+          {
+            "amount": "18.000",
+            "description": "GREEN TEA LYCHEE",
+            "quantity": "1"
+          },
+          {
+            "amount": "0",
+            "description": "TUTUP SEAL",
+            "quantity": "2"
+          },
+          {
+            "amount": "0",
+            "description": "CUP 14 OZ",
+            "quantity": "2"
+          }
+        ],
+        "total": "35.000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "17.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "17.000"
+              },
+              "description": "PEARL CHOCO TEA",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "18.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "18.000"
+              },
+              "description": "GREEN TEA LYCHEE",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": null,
+                "normalized_value": "0",
+                "numeric_applicable": true,
+                "numeric_value": "0",
+                "raw_value": "0"
+              },
+              "description": "TUTUP SEAL",
+              "quantity": "2"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": null,
+                "normalized_value": "0",
+                "numeric_applicable": true,
+                "numeric_value": "0",
+                "raw_value": "0"
+              },
+              "description": "CUP 14 OZ",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "35.000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "35.000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=82:ground_truth",
+        "image_sha256": "4d6aacd5fdec31064aea696f6f5ba21cf96fa6367e926ed5604fa8556a8d1e5b",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 82,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"35.000\",\"items\":[{\"description\":\"PEARL CHOCO TEA\",\"quantity\":\"1\",\"amount\":\"17.000\"},{\"description\":\"GREEN TEA LYCHEE\",\"quantity\":\"1\",\"amount\":\"18.000\"},{\"description\":\"TUTUP SEAL\",\"quantity\":\"2\",\"amount\":\"0\"},{\"description\":\"CUP 14 OZ\",\"quantity\":\"2\",\"amount\":\"0\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00145275,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 133
+        },
+        "tpot_ms": 1.76,
+        "ttft_ms": 3804.7
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:72:76304bf24b0d2e21f3fe92dbe17d33e9ca6c2d54861fcb7c386e6987d89072b4",
+      "error": null,
+      "generation_seconds": 4.03654,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "19,000",
+            "description": "STIX CINNAMON",
+            "quantity": "1"
+          },
+          {
+            "amount": "17,000",
+            "description": "TRIPPLE CHEESE",
+            "quantity": "1"
+          }
+        ],
+        "total": "36,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "19,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "19,000"
+              },
+              "description": "STIX CINNAMON",
+              "quantity": "x 1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "17,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "17,000"
+              },
+              "description": "TRIPPLE CHEESE",
+              "quantity": "x 1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "36,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "36,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=72:ground_truth",
+        "image_sha256": "76304bf24b0d2e21f3fe92dbe17d33e9ca6c2d54861fcb7c386e6987d89072b4",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 72,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"36,000\",\"items\":[{\"description\":\"STIX CINNAMON\",\"quantity\":\"1\",\"amount\":\"19,000\"},{\"description\":\"TRIPPLE CHEESE\",\"quantity\":\"1\",\"amount\":\"17,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00116775,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 57
+        },
+        "tpot_ms": 4.94,
+        "ttft_ms": 3479.31
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:69:0aa907c8d6ff72348e61efe5837c0466821de4a0cd9e28c5fa0a92d13183abf2",
+      "error": null,
+      "generation_seconds": 3.75574,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "59.500",
+            "description": "SOTO MEDAN+NASI",
+            "quantity": "1"
+          },
+          {
+            "amount": "34.500",
+            "description": "GADO-GADO",
+            "quantity": "1"
+          },
+          {
+            "amount": "57.500",
+            "description": "SOTO BETAWI + NASI",
+            "quantity": "1"
+          }
+        ],
+        "total": "174.983"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "59.500",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "59.500"
+              },
+              "description": "SOTO MEDAN+NASI",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "34.500",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "34.500"
+              },
+              "description": "GADO-GADO",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "57.500",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "57.500"
+              },
+              "description": "SOTO BETAWI + NASI",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "174.983",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "174.983"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=69:ground_truth",
+        "image_sha256": "0aa907c8d6ff72348e61efe5837c0466821de4a0cd9e28c5fa0a92d13183abf2",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 69,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"174.983\",\"items\":[{\"description\":\"SOTO MEDAN+NASI\",\"quantity\":\"1\",\"amount\":\"59.500\"},{\"description\":\"GADO-GADO\",\"quantity\":\"1\",\"amount\":\"34.500\"},{\"description\":\"SOTO BETAWI + NASI\",\"quantity\":\"1\",\"amount\":\"57.500\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.001218,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1459,
+          "out": 33
+        },
+        "tpot_ms": 13.24,
+        "ttft_ms": 5740.87
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:85:9f63e5132da4941508f4b59f196f208d806a03840e1491089bd8c9e21eefb25d",
+      "error": null,
+      "generation_seconds": 6.16449,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "13,636",
+            "description": "Peanut & Cheese",
+            "quantity": "1"
+          }
+        ],
+        "total": "15,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "13,636",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "13,636"
+              },
+              "description": "Peanut & Cheese",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "15,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "15,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=85:ground_truth",
+        "image_sha256": "9f63e5132da4941508f4b59f196f208d806a03840e1491089bd8c9e21eefb25d",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 85,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"15,000\",\"items\":[{\"description\":\"Peanut & Cheese\",\"quantity\":\"1\",\"amount\":\"13,636\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0011415,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1267,
+          "out": 51
+        },
+        "tpot_ms": 3.91,
+        "ttft_ms": 3411.11
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:61:aa2de89a0a51024f43ed5a0579453354447fba47b7714f4a19605fd96a0a67c4",
+      "error": null,
+      "generation_seconds": 3.6066700000000003,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "4,500",
+            "description": "Populaire Chocolate",
+            "quantity": "1"
+          },
+          {
+            "amount": "3,000",
+            "description": "Paddle Pop Choco Magma",
+            "quantity": "1"
+          }
+        ],
+        "total": "8,250"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "4,500",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "4,500"
+              },
+              "description": "Populaire Chocolate",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "3,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "3,000"
+              },
+              "description": "Paddle Pop Choco Magma",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "8,250",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "8,250"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=61:ground_truth",
+        "image_sha256": "aa2de89a0a51024f43ed5a0579453354447fba47b7714f4a19605fd96a0a67c4",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 61,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"8,250\",\"items\":[{\"description\":\"Populaire Chocolate\",\"quantity\":\"1\",\"amount\":\"4,500\"},{\"description\":\"Paddle Pop Choco Magma\",\"quantity\":\"1\",\"amount\":\"3,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00115275,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 53
+        },
+        "tpot_ms": 3.26,
+        "ttft_ms": 2803.49
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:18:10639cb8a73f71b011825f2f556b70d850735aeb05e39fd0c5e047a225c90be7",
+      "error": null,
+      "generation_seconds": 2.97322,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "10,000",
+            "description": "beef c roll 3pcs",
+            "quantity": "1"
+          },
+          {
+            "amount": "15,000",
+            "description": "kaya bred",
+            "quantity": "1"
+          }
+        ],
+        "total": "25,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "10,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "10,000"
+              },
+              "description": "beef C roll 3pcs",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "15,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "15,000"
+              },
+              "description": "kaya bred",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "25,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "25,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=18:ground_truth",
+        "image_sha256": "10639cb8a73f71b011825f2f556b70d850735aeb05e39fd0c5e047a225c90be7",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 18,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"25,000\",\"items\":[{\"description\":\"beef c roll 3pcs\",\"quantity\":\"1\",\"amount\":\"10,000\"},{\"description\":\"kaya bred\",\"quantity\":\"1\",\"amount\":\"15,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00125925,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1459,
+          "out": 44
+        },
+        "tpot_ms": 8.13,
+        "ttft_ms": 5550.46
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:44:d38a1512b73c6da8ff078ff3471f449b6e75d342a63552c77f4dfba2cdcaac5f",
+      "error": null,
+      "generation_seconds": 5.90011,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "16,363",
+            "description": "THAI ICED TEA (L)",
+            "quantity": "1"
+          }
+        ],
+        "total": "17,999"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "16.363",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "16.363"
+              },
+              "description": "THAI ICED TEA (L)",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "17,999",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "17,999"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=44:ground_truth",
+        "image_sha256": "d38a1512b73c6da8ff078ff3471f449b6e75d342a63552c77f4dfba2cdcaac5f",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 44,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\": \"17,999\", \"items\": [{\"description\": \"THAI ICED TEA (L)\", \"quantity\": \"1\", \"amount\": \"16,363\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00120225,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1423,
+          "out": 36
+        },
+        "tpot_ms": 9.29,
+        "ttft_ms": 4166.83
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:1:945e505a3416b7578abeed11ad6a112b6600b24816dfb75bddbc369000b1eef9",
+      "error": null,
+      "generation_seconds": 4.49212,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "23.000",
+            "description": "Kopi Susu Kolonel",
+            "quantity": "1"
+          }
+        ],
+        "total": "23.000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "23.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "23.000"
+              },
+              "description": "Kopi Susu Kolonel",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "23.000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "23.000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=1:ground_truth",
+        "image_sha256": "945e505a3416b7578abeed11ad6a112b6600b24816dfb75bddbc369000b1eef9",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 1,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"23.000\",\"items\":[{\"description\":\"Kopi Susu Kolonel\",\"quantity\":\"1\",\"amount\":\"23.000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00281775,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1272,
+          "out": 497
+        },
+        "tpot_ms": 3.37,
+        "ttft_ms": 4262.9
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:73:02f17da34250397105032b16db107a0252a01e9f0d6e093d154e258dbeaf3c8a",
+      "error": "Unterminated string starting at: line 1 column 10 (char 9)",
+      "generation_seconds": 5.93542,
+      "included_in_denominator": true,
+      "parsed_output": null,
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "20,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "20,000"
+              },
+              "description": "ICED TT",
+              "quantity": null
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "20,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "20,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=73:ground_truth",
+        "image_sha256": "02f17da34250397105032b16db107a0252a01e9f0d6e093d154e258dbeaf3c8a",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 73,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"20,000",
+      "status": "invalid_json"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00152475,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1423,
+          "out": 122
+        },
+        "tpot_ms": 5.93,
+        "ttft_ms": 3907.49
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:26:a03502f2366af2a6ec2800c6fd762a92866481de9e126139a47a92ec2017d748",
+      "error": null,
+      "generation_seconds": 4.62455,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "5.000",
+            "description": "NASI MERAH/PUTIH",
+            "quantity": "1x"
+          },
+          {
+            "amount": "8.000",
+            "description": "SAYUR",
+            "quantity": "2x"
+          },
+          {
+            "amount": "2.000",
+            "description": "KERUPUK/SAMBEL",
+            "quantity": "1x"
+          },
+          {
+            "amount": "14.000",
+            "description": "AYAM",
+            "quantity": "1x"
+          },
+          {
+            "amount": "6.000",
+            "description": "MINUMAN KEMASAN/REFILL",
+            "quantity": "1x"
+          }
+        ],
+        "total": "35.000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "5.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "5.000"
+              },
+              "description": "NASI MERAH/PUTIH",
+              "quantity": "1x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "8.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "8.000"
+              },
+              "description": "SAYUR",
+              "quantity": "2x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "2.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "2.000"
+              },
+              "description": "KERUPUK/SAMBEL",
+              "quantity": "1x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "14.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "14.000"
+              },
+              "description": "AYAM",
+              "quantity": "1x"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "6.000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "6.000"
+              },
+              "description": "MINUMAN KEMASAN/REFILL",
+              "quantity": "1x"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "35.000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "35.000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=26:ground_truth",
+        "image_sha256": "a03502f2366af2a6ec2800c6fd762a92866481de9e126139a47a92ec2017d748",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 26,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"35.000\",\"items\":[{\"description\":\"NASI MERAH/PUTIH\",\"quantity\":\"1x\",\"amount\":\"5.000\"},{\"description\":\"SAYUR\",\"quantity\":\"2x\",\"amount\":\"8.000\"},{\"description\":\"KERUPUK/SAMBEL\",\"quantity\":\"1x\",\"amount\":\"2.000\"},{\"description\":\"AYAM\",\"quantity\":\"1x\",\"amount\":\"14.000\"},{\"description\":\"MINUMAN KEMASAN/REFILL\",\"quantity\":\"1x\",\"amount\":\"6.000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00136425,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1439,
+          "out": 76
+        },
+        "tpot_ms": 4.92,
+        "ttft_ms": 3263.09
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:42:2e1ac01fd896e662eaa7cf672b6335d20ab182877395793fcdb1e8378b44fbec",
+      "error": null,
+      "generation_seconds": 3.63175,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "19,000",
+            "description": "STIX CINNAMON",
+            "quantity": "1"
+          },
+          {
+            "amount": "17,000",
+            "description": "CINNAMON SUGAR",
+            "quantity": "1"
+          },
+          {
+            "amount": "17,000",
+            "description": "TRIPPLE CHEESE",
+            "quantity": "1"
+          }
+        ],
+        "total": "53,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "19,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "19,000"
+              },
+              "description": "STIX CINNAMON",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "17,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "17,000"
+              },
+              "description": "CINNAMON SUGAR",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "17,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "17,000"
+              },
+              "description": "TRIPPLE CHEESE",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "53,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "53,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=42:ground_truth",
+        "image_sha256": "2e1ac01fd896e662eaa7cf672b6335d20ab182877395793fcdb1e8378b44fbec",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 42,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"53,000\",\"items\":[{\"description\":\"STIX CINNAMON\",\"quantity\":\"1\",\"amount\":\"19,000\"},{\"description\":\"CINNAMON SUGAR\",\"quantity\":\"1\",\"amount\":\"17,000\"},{\"description\":\"TRIPPLE CHEESE\",\"quantity\":\"1\",\"amount\":\"17,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0013304999999999999,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1459,
+          "out": 63
+        },
+        "tpot_ms": 9.49,
+        "ttft_ms": 5254.26
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:20:e83ff52e4945fb7204f6d99be70f952a0bcd2684d4afc5eef6806c53ca6bbad2",
+      "error": null,
+      "generation_seconds": 5.84262,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "10,000",
+            "description": "JAMUR",
+            "quantity": "2"
+          },
+          {
+            "amount": "5,000",
+            "description": "TAHU",
+            "quantity": "1"
+          }
+        ],
+        "total": "16, 500"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "10,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "10,000"
+              },
+              "description": "JAMUR",
+              "quantity": "2"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "5,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "5,000"
+              },
+              "description": "TAHU",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "16,500",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "16,500"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=20:ground_truth",
+        "image_sha256": "e83ff52e4945fb7204f6d99be70f952a0bcd2684d4afc5eef6806c53ca6bbad2",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 20,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\": \"16, 500\", \"items\": [{\"description\": \"JAMUR\", \"quantity\": \"2\", \"amount\": \"10,000\"}, {\"description\": \"TAHU\", \"quantity\": \"1\", \"amount\": \"5,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.001638,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1459,
+          "out": 145
+        },
+        "tpot_ms": 5.97,
+        "ttft_ms": 3834.12
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:24:9556c172f4be7b787c51fad33740dea7034714455034567f4a33ea53bea05e99",
+      "error": null,
+      "generation_seconds": 4.69382,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "11,000",
+            "description": "PAIN AU CHOCOLATE",
+            "quantity": "1"
+          },
+          {
+            "amount": "12,000",
+            "description": "CHOCO CUSTARD PASTRY",
+            "quantity": "1"
+          },
+          {
+            "amount": "9,000",
+            "description": "MILK PASTRY ROLL",
+            "quantity": "1"
+          },
+          {
+            "amount": "13,500",
+            "description": "REAL CHEESE INSIDE BREAD",
+            "quantity": "1"
+          },
+          {
+            "amount": "15,000",
+            "description": "SAUSAGE BREAD",
+            "quantity": "1"
+          },
+          {
+            "amount": "20,000",
+            "description": "HAM CHEESE FLAT BREAD",
+            "quantity": "1"
+          }
+        ],
+        "total": "80,500"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "11,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "11,000"
+              },
+              "description": "PAIN AU CHOCOLATE",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "12,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "12,000"
+              },
+              "description": "CHOCO CUSTARD PASTRY",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "9,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "9,000"
+              },
+              "description": "MILK PASTRY ROLL",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "13,500",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "13,500"
+              },
+              "description": "REAL CHEESE INSIDE BREAD",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "15,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "15,000"
+              },
+              "description": "SAUSAGE BREAD",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "20,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "20,000"
+              },
+              "description": "HAM CHEESE FLAT BREAD",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "80,500",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "80,500"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=24:ground_truth",
+        "image_sha256": "9556c172f4be7b787c51fad33740dea7034714455034567f4a33ea53bea05e99",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 24,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"80,500\",\"items\":[{\"description\":\"PAIN AU CHOCOLATE\",\"quantity\":\"1\",\"amount\":\"11,000\"},{\"description\":\"CHOCO CUSTARD PASTRY\",\"quantity\":\"1\",\"amount\":\"12,000\"},{\"description\":\"MILK PASTRY ROLL\",\"quantity\":\"1\",\"amount\":\"9,000\"},{\"description\":\"REAL CHEESE INSIDE BREAD\",\"quantity\":\"1\",\"amount\":\"13,500\"},{\"description\":\"SAUSAGE BREAD\",\"quantity\":\"1\",\"amount\":\"15,000\"},{\"description\":\"HAM CHEESE FLAT BREAD\",\"quantity\":\"1\",\"amount\":\"20,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.00120675,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1459,
+          "out": 30
+        },
+        "tpot_ms": 14.18,
+        "ttft_ms": 5347.56
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:38:bd1325e1856bc3f9cffb0a2f69412194e17dc98ac4f2bff30eb1768f08a1c2e9",
+      "error": null,
+      "generation_seconds": 5.75879,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "20,000",
+            "description": null,
+            "quantity": "1"
+          }
+        ],
+        "total": "20,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "20,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "20,000"
+              },
+              "description": "TT",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "20,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "20,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=38:ground_truth",
+        "image_sha256": "bd1325e1856bc3f9cffb0a2f69412194e17dc98ac4f2bff30eb1768f08a1c2e9",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 38,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"20,000\",\"items\":[{\"description\":null,\"quantity\":\"1\",\"amount\":\"20,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0011407499999999998,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1256,
+          "out": 53
+        },
+        "tpot_ms": 4.25,
+        "ttft_ms": 3878.31
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:37:aa8483fa6093e197414d29896c1f683e34f642cd5b5ce1db9891043032deb1cf",
+      "error": null,
+      "generation_seconds": 4.09943,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "13,636",
+            "description": "Ice Lemon Tea",
+            "quantity": null
+          },
+          {
+            "amount": "50,000",
+            "description": "Gyro Platter - Regular",
+            "quantity": null
+          }
+        ],
+        "total": "70,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "50,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "50,000"
+              },
+              "description": "- Gyro Platter Regular",
+              "quantity": null
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "13,636",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "13,636"
+              },
+              "description": "Ice Lemon Tea",
+              "quantity": null
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "70,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "70,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=37:ground_truth",
+        "image_sha256": "aa8483fa6093e197414d29896c1f683e34f642cd5b5ce1db9891043032deb1cf",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 37,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"70,000\",\"items\":[{\"description\":\"Ice Lemon Tea\",\"quantity\":null,\"amount\":\"13,636\"},{\"description\":\"Gyro Platter - Regular\",\"quantity\":null,\"amount\":\"50,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0012652499999999999,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1292,
+          "out": 79
+        },
+        "tpot_ms": 4.97,
+        "ttft_ms": 6530.29
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:35:bc81cfc99b061ba24ac97d5a411d118baaa2aa84b071f18354bfa8d2a4a631d0",
+      "error": null,
+      "generation_seconds": 6.91788,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "76,500",
+            "description": "BLACK PEPPER MEATBALL",
+            "quantity": "1"
+          },
+          {
+            "amount": "82,500",
+            "description": "QUARTO FORMANGGI PASTA",
+            "quantity": "1"
+          },
+          {
+            "amount": "56,000",
+            "description": "GREEN TEA WITH CRUMBLE",
+            "quantity": "1"
+          },
+          {
+            "amount": "46,000",
+            "description": "ORIGINAL BREWED TEA",
+            "quantity": "2"
+          }
+        ],
+        "total": "304,326"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "76,500",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "76,500"
+              },
+              "description": "BLACK PEPPER MEATBALL",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "82,500",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "82,500"
+              },
+              "description": "QUARTO FORMANGGI PASTA",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "56,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "56,000"
+              },
+              "description": "GREEN TEA WITH CRUMBLE",
+              "quantity": "1"
+            },
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "46,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "46,000"
+              },
+              "description": "ORIGINAL BREWED TEA",
+              "quantity": "2"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "304,326",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "304,326"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=35:ground_truth",
+        "image_sha256": "bc81cfc99b061ba24ac97d5a411d118baaa2aa84b071f18354bfa8d2a4a631d0",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 35,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"304,326\",\"items\":[{\"description\":\"BLACK PEPPER MEATBALL\",\"quantity\":\"1\",\"amount\":\"76,500\"},{\"description\":\"QUARTO FORMANGGI PASTA\",\"quantity\":\"1\",\"amount\":\"82,500\"},{\"description\":\"GREEN TEA WITH CRUMBLE\",\"quantity\":\"1\",\"amount\":\"56,000\"},{\"description\":\"ORIGINAL BREWED TEA\",\"quantity\":\"2\",\"amount\":\"46,000\"}]}",
+      "status": "success"
+    },
+    {
+      "api": {
+        "cost_usd": 0.0011992499999999998,
+        "model": "google/gemini-3.6-flash",
+        "tokens": {
+          "in": 1439,
+          "out": 32
+        },
+        "tpot_ms": 16.21,
+        "ttft_ms": 2945.15
+      },
+      "arm": "L",
+      "document_id": "cord-v1:validation:4:395a4aada020d241e38ab175c6b2c230897d0197b3e78a14a6de763ad192ea2a",
+      "error": null,
+      "generation_seconds": 3.44771,
+      "included_in_denominator": true,
+      "parsed_output": {
+        "items": [
+          {
+            "amount": "41,000",
+            "description": "BBQ Chicken",
+            "quantity": "1"
+          }
+        ],
+        "total": "41,000"
+      },
+      "provenance": {
+        "gold": {
+          "gold_derivation": "cord-v1",
+          "items": [
+            {
+              "amount": {
+                "applicable": true,
+                "normalization_error": "ambiguous_single_separator",
+                "normalized_value": "41,000",
+                "numeric_applicable": false,
+                "numeric_value": null,
+                "raw_value": "41,000"
+              },
+              "description": "BBQ Chicken",
+              "quantity": "1"
+            }
+          ],
+          "items_present": true,
+          "scope": "total+items/menu",
+          "total": {
+            "applicable": true,
+            "normalization_error": "ambiguous_single_separator",
+            "normalized_value": "41,000",
+            "numeric_applicable": false,
+            "numeric_value": null,
+            "raw_value": "41,000"
+          },
+          "total_present": true
+        },
+        "gold_ref": "validation-00000-of-00001-9031a89e666533f9.parquet#row_group=0&row_offset=4:ground_truth",
+        "image_sha256": "395a4aada020d241e38ab175c6b2c230897d0197b3e78a14a6de763ad192ea2a",
+        "parquet_relpath": "data/validation-00000-of-00001-9031a89e666533f9.parquet",
+        "row_group": 0,
+        "row_offset": 4,
+        "source": "naver-clova-ix/cord-v1",
+        "split": "validation"
+      },
+      "raw_output": "{\"total\":\"41,000\",\"items\":[{\"description\":\"BBQ Chicken\",\"quantity\":\"1\",\"amount\":\"41,000\"}]}",
+      "status": "success"
+    }
+  ],
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+  "run_id": "2026-08-22-openrouter-gemini36-validation-n100",
+  "run_status": "running",
+  "sample_sha256": "d73bc7e354c73256948327d920f3306a22ea7b9c9b242c16b3058d081fb2405c",
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-22T15:24:20.757602+00:00"
+}

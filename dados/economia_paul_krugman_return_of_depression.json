@@ -1,0 +1,37 @@
+{
+  "title": "The Return of Depression Economics",
+  "meta_description": "Síntese da obra de Paul Krugman sobre as crises financeiras modernas e o ressurgimento da economia da depressão.",
+  "key_takeaways": [
+    "As armadilhas de liquidez, que se pensava estarem no passado, retornaram nas economias modernas.",
+    "Sistemas financeiros desregulamentados tendem à fragilidade e ao pânico.",
+    "Políticas macroeconômicas ativas são necessárias para escapar de recessões profundas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Armadilhas de Liquidez e Crise"
+    }
+  ],
+  "body": "# The Return of Depression Economics\n\nKrugman examina as crises financeiras da década de 1990 e 2008, alertando para falhas sistêmicas estruturais...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Return of Depression Economics",
+      "author": {
+        "@type": "Person",
+        "name": "Paul Krugman"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Return_of_Depression_Economics",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico em queda livre com moedas em colapso"
+  ]
+}

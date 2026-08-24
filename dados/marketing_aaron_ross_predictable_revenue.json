@@ -1,0 +1,51 @@
+{
+  "title": "Predictable Revenue: Turn Your Business Into a Sales Machine",
+  "meta_description": "Aaron Ross details the Cold Calling 2.0 process that helped Salesforce add $100 million in recurring revenue.",
+  "key_takeaways": [
+    "Salespeople should not prospect; specialize your roles (SDRs, Account Executives).",
+    "Cold Calling 2.0 relies on short, targeted emails to find the right decision-maker, not aggressive cold calls.",
+    "Revenue growth requires a predictable, scalable system, not just 'superstar' salespeople."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Specialization of Sales Roles"
+    },
+    {
+      "level": 2,
+      "text": "Cold Calling 2.0"
+    },
+    {
+      "level": 2,
+      "text": "Building a Predictable Machine"
+    }
+  ],
+  "body": "In *Predictable Revenue*, Aaron Ross completely restructured modern B2B sales. His core thesis is that forcing Account Executives (AEs) to do their own prospecting is wildly inefficient. Instead, sales teams must specialize. Sales Development Reps (SDRs) handle inbound leads and outbound prospecting (Cold Calling 2.0), while AEs focus purely on closing. Cold Calling 2.0 abandons the traditional cold call in favor of short, referral-seeking emails aimed high up in an organization to get introduced to the correct decision-maker. This creates a scalable, predictable pipeline.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is Cold Calling 2.0?",
+      "answer": "An outbound sales process that uses short, targeted emails to navigate an organization and get referred to the actual decision-maker."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Predictable Revenue: Turn Your Business Into a Sales Machine",
+      "author": {
+        "@type": "Person",
+        "name": "Aaron Ross"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://predictablerevenue.com/",
+      "attribution": "Predictable Revenue"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A diagram showing SDR and AE roles",
+    "A predictable sales funnel chart"
+  ]
+}

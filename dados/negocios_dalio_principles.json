@@ -1,0 +1,42 @@
+{
+  "title": "Princípios",
+  "meta_description": "Os princípios de vida e trabalho de Ray Dalio, focados na verdade radical, transparência e meritocracia de ideias.",
+  "key_takeaways": [
+    "Abraçar a realidade e lidar com ela de forma pragmática e objetiva.",
+    "A Verdade Radical e a Transparência Radical são a base para a evolução corporativa e pessoal.",
+    "A Meritocracia de Ideias garante que as melhores decisões vençam, não as decisões de quem tem mais poder."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Verdade e Transparência Radical"
+    },
+    {
+      "level": 1,
+      "text": "Meritocracia de Ideias"
+    }
+  ],
+  "body": "Ray Dalio, fundador da Bridgewater Associates, compartilha os princípios nada convencionais que desenvolveu ao longo de décadas, estruturando a tomada de decisão através de algoritmos mentais claros e comunicação aberta.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Princípios",
+      "author": {
+        "@type": "Person",
+        "name": "Ray Dalio"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/dalio",
+      "attribution": "Principles by Ray Dalio"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico da evolução através de princípios",
+    "Diagrama de meritocracia de ideias"
+  ]
+}

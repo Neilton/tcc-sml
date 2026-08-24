@@ -1,0 +1,46 @@
+{
+  "title": "The Fearless Organization (A Organização Sem Medo)",
+  "meta_description": "Amy Edmondson explora a importância da Segurança Psicológica no local de trabalho para fomentar aprendizado, inovação e crescimento.",
+  "key_takeaways": [
+    "Segurança psicológica é a crença de que o ambiente é seguro para o risco interpessoal.",
+    "As equipes precisam sentir que não serão punidas ou humilhadas por falar sobre ideias, perguntas ou erros.",
+    "A segurança não significa baixar os padrões de desempenho, mas criar o ambiente para alcançá-los."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O que é Segurança Psicológica?"
+    },
+    {
+      "level": 2,
+      "text": "Como os Líderes Podem Construí-la"
+    }
+  ],
+  "body": "Em um mundo onde a inovação e o trabalho baseado em conhecimento são primordiais, o medo é o maior obstáculo para o progresso. Edmondson detalha como os líderes podem reformular o trabalho, convidar o engajamento e responder de forma produtiva para construir uma cultura sem medo.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Segurança psicológica significa ser sempre legal?",
+      "answer": "Não. Trata-se de franqueza, honestidade e respeito, permitindo conflitos produtivos em vez de harmonia artificial."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: A Organização Sem Medo",
+      "author": {
+        "@type": "Person",
+        "name": "Amy Edmondson"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://amycedmondson.com/",
+      "attribution": "Amy Edmondson Official"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Matriz de segurança psicológica versus padrões de desempenho"
+  ]
+}

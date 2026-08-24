@@ -1,0 +1,79 @@
+{
+  "status": "pass_light_gates_load_not_started",
+  "pilot_status": "exploratory_preliminary",
+  "flow": "imagem→Qwen3-VL multimodal",
+  "not_evidence_for": "OCR textual→SLM",
+  "dataset": {
+    "source": "naver-clova-ix/cord-v1",
+    "homepage": "https://github.com/clovaai/cord",
+    "license": "CC-BY-4.0",
+    "original_counts": {"train": 800, "validation": 100, "test": 100},
+    "eligible_counts": {"train": 796, "validation": 100, "test": 100},
+    "excluded_conflicting_rows": 4,
+    "decoded_images": 1000,
+    "image_formats": {"PNG": 1000},
+    "unique_document_ids": true,
+    "cross_split_hash_overlap": [],
+    "manifest_schema_errors": 0,
+    "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2"
+  },
+  "parquet_sha256": {
+    "data/test-00000-of-00001-f6c27485d73a0328.parquet": "f223e444f0e5d44a053afcaafb23bfed161cbf66e13ee1060ae797ea6061b388",
+    "data/train-00000-of-00004-4ecdadef88e06e74.parquet": "683cd1f96275e87bcb3b228ba2f81faabbde266237bcc972adb4866ba69bae83",
+    "data/train-00001-of-00004-746b6acd0207b060.parquet": "6beabdfa8030d069ec1da2f87897acdea3a93314a4da42b04f5eb9f0e1b3a54e",
+    "data/train-00002-of-00004-1e1b4c8af5ce0485.parquet": "c03d5c81a565d5d1984bff57679d7498d4525c9b01adf5c9ac736ccdffaa10da",
+    "data/train-00003-of-00004-56f1d505044d2c20.parquet": "c2c405799bbb51f2ba519574e35e55ef2cf00649be743e9deaf07173dc086c97",
+    "data/validation-00000-of-00001-9031a89e666533f9.parquet": "11e7fda81e959384cc2ce045ab7499a17d9bd31fa4525493a310b4865d827fda"
+  },
+  "contracts": {
+    "manifest_schema_sha256": "f157846ce376b172f9f40e79bdfa93e210a723a0c46ef79aa084764156729917",
+    "prediction_schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+    "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+    "validation_sample_n": 5,
+    "validation_sample_seed": 20260816,
+    "validation_sample_sha256": "53a1dc5563fbd0db8e09d2a9bb75473b3a16fa9b4d5a15cc32e7a1f6b06ffad5"
+  },
+  "offline_gate": {
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1",
+    "HF_HUB_DISABLE_TELEMETRY": "1",
+    "DO_NOT_TRACK": "1",
+    "local_files_only": true,
+    "forbidden_integrations": ["openrouter", "ollama"]
+  },
+  "cuda_light_gate": {
+    "passed": true,
+    "torch_version": "2.10.0+cu128",
+    "torch_cuda_version": "12.8",
+    "device_name": "NVIDIA GeForce RTX 5060 Ti",
+    "driver_version": "610.47",
+    "capability": "12.0",
+    "total_memory_bytes": 17102864384,
+    "torch_allocated_before_load_bytes": 0,
+    "torch_reserved_before_load_bytes": 0,
+    "nvml_used_before_load_mib": 2911,
+    "execution_language": "inferência do modelo em GPU; pré/pós-processamento e I/O em CPU"
+  },
+  "software": {
+    "bitsandbytes": "0.49.2",
+    "unsloth": "2026.5.9",
+    "transformers": "5.5.0",
+    "peft": "0.19.1",
+    "pyarrow": "24.0.0",
+    "pillow": "12.2.0",
+    "jsonschema": "4.26.0"
+  },
+  "model": {
+    "base_snapshot": "24b9da6f9f8fddac102e2240fa0d073f98c65b75",
+    "base_model_sha256": "69c94bb8382216e327c6a08064497609042d69baeeea6540348a8770f43c417c",
+    "base_config_sha256": "c8153c5e5fed5ac6a1fb875386a6a97cc8761ab2ef383f8add8c2e2b020aa920",
+    "adapter_sha256": "bace4499372ff2652f92360b9b43583064567a10dc26904ed48606cbb712e235",
+    "adapter_config_sha256": "6fba6cc025b88d08f820ee26973fe23b8f24027fedda43f2f7bad1d6613322b7",
+    "load_attempted": false,
+    "device_audit_pending": true,
+    "vram_after_load_pending": true,
+    "vram_during_generation_pending": true,
+    "vram_after_generation_pending": true
+  },
+  "tests": {"command": ".venv/bin/python -m pytest ocr-routing-poc/cord_pilot/tests -q", "result": "16 passed in 8.27s"}
+}

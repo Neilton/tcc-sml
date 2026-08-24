@@ -1,0 +1,46 @@
+{
+  "title": "The Effective Executive (O Gestor Eficaz)",
+  "meta_description": "Peter Drucker ensina que a eficácia na gestão não é um dom, mas um conjunto de práticas e hábitos que podem ser aprendidos.",
+  "key_takeaways": [
+    "A eficácia é a habilidade de realizar a coisa certa (get the right things done).",
+    "O recurso mais limitante de um gestor é o tempo. Conheça e gerencie seu tempo.",
+    "As decisões eficazes baseiam-se em focar nas contribuições fundamentais e nas prioridades corretas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Gerenciando o Tempo e as Prioridades"
+    },
+    {
+      "level": 2,
+      "text": "O Foco na Contribuição"
+    }
+  ],
+  "body": "Drucker estabelece as fundações da gestão moderna. Ele afirma que o trabalho do executivo é ser eficaz, o que requer autogerenciamento, alocação disciplinada de tempo, e uma orientação clara para resultados e contribuição para a organização, em vez de se perder nas atividades diárias.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual é a principal premissa de 'O Gestor Eficaz'?",
+      "answer": "Que a eficácia pode e deve ser aprendida; trata-se de um conjunto de práticas (como controle do tempo, foco em contribuição e alavancagem de pontos fortes)."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: The Effective Executive",
+      "author": {
+        "@type": "Person",
+        "name": "Peter Drucker"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://drucker.institute/",
+      "attribution": "Drucker Institute"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Relógio e lista de prioridades ilustrando a gestão eficaz do tempo"
+  ]
+}

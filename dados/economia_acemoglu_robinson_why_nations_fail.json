@@ -1,0 +1,37 @@
+{
+  "title": "Why Nations Fail",
+  "meta_description": "Síntese da obra de Acemoglu e Robinson sobre as origens do poder, prosperidade e pobreza das nações.",
+  "key_takeaways": [
+    "Instituições políticas e econômicas inclusivas promovem a prosperidade e a inovação.",
+    "Instituições extrativistas concentram o poder e a riqueza nas mãos de uma elite, levando à estagnação.",
+    "A geografia e a cultura não são os principais determinantes do desenvolvimento econômico."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Instituições Inclusivas vs. Extrativistas"
+    }
+  ],
+  "body": "# Why Nations Fail\n\nAcemoglu e Robinson utilizam a história mundial para demonstrar como o arcabouço institucional de um país dita seu destino econômico...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Why Nations Fail",
+      "author": {
+        "@type": "Person",
+        "name": "Daron Acemoglu & James Robinson"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Why_Nations_Fail",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Duas cidades separadas por um muro, uma próspera e a outra pobre"
+  ]
+}

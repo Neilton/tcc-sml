@@ -1,0 +1,46 @@
+{
+  "title": "Leading Change (Liderando a Mudança)",
+  "meta_description": "John Kotter define o processo de 8 passos fundamental para liderar transformações bem-sucedidas em qualquer organização.",
+  "key_takeaways": [
+    "Estabelecer um senso de urgência é o passo inicial e mais crítico da mudança.",
+    "É necessário criar uma coalizão orientadora forte e comunicar a visão da mudança repetidamente.",
+    "A mudança organizacional não é um evento, mas um processo de várias fases."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Os 8 Passos para a Mudança"
+    },
+    {
+      "level": 2,
+      "text": "Por que as Transformações Falham"
+    }
+  ],
+  "body": "Kotter analisou dezenas de empresas em processos de reestruturação. Ele descobriu que a mudança bem-sucedida requer uma liderança que siga etapas rigorosas, começando pelo estabelecimento da urgência e terminando com a ancoragem da nova cultura nas práticas corporativas.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual é a principal razão pela qual os esforços de mudança falham?",
+      "answer": "Segundo Kotter, é a falha em estabelecer um senso de urgência forte o suficiente no início do processo."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Leading Change",
+      "author": {
+        "@type": "Person",
+        "name": "John Kotter"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.kotterinc.com/",
+      "attribution": "Kotter International"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Escada ilustrando os 8 passos da mudança de Kotter"
+  ]
+}

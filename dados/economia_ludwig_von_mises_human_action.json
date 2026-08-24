@@ -1,0 +1,37 @@
+{
+  "title": "Human Action",
+  "meta_description": "Síntese do magnum opus de Ludwig von Mises que estabelece a praxiologia como a base da ciência econômica.",
+  "key_takeaways": [
+    "A economia é uma subdisciplina da praxiologia, o estudo da ação humana propositada.",
+    "A ação humana é sempre direcionada para a remoção de um desconforto sentido pelo indivíduo.",
+    "O cálculo econômico racional é impossível sob o socialismo, tornando-o inviável."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Praxiologia e Ação Humana"
+    }
+  ],
+  "body": "# Human Action\n\nVon Mises argumenta que todas as leis econômicas derivam do fato fundamental de que o homem age com propósito...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Human Action",
+      "author": {
+        "@type": "Person",
+        "name": "Ludwig von Mises"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_Action",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Indivíduo tomando uma decisão com múltiplas opções"
+  ]
+}

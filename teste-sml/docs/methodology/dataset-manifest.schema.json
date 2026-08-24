@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://teste-sml.local/methodology/dataset-manifest.schema.json",
+  "title": "OCR Receipt Dataset Manifest Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "document_id", "original_sha256", "normalized_sha256", "source",
+    "license", "document_type", "merchant_id", "template_id", "split",
+    "gold_ref", "pii_status", "external_egress_allowed", "review_status"
+  ],
+  "properties": {
+    "document_id": {"type": "string", "pattern": "^sha256:[a-f0-9]{64}$"},
+    "original_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "normalized_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "source": {"type": "string", "minLength": 1},
+    "license": {"type": "string", "minLength": 1},
+    "permission_ref": {"type": ["string", "null"]},
+    "document_type": {"enum": ["receipt", "invoice", "payment_proof", "other"]},
+    "merchant_id": {"type": "string", "minLength": 1},
+    "template_id": {"type": "string", "minLength": 1},
+    "duplicate_group_id": {"type": ["string", "null"]},
+    "split": {"enum": ["quarantine", "train", "model_val", "router_calibration", "pilot", "final_test"]},
+    "template_exposure": {"enum": ["not_applicable", "known", "unseen"]},
+    "gold_ref": {"type": ["string", "null"]},
+    "gold_version": {"type": ["string", "null"]},
+    "pii_status": {"enum": ["none_detected", "present", "unknown"]},
+    "external_egress_allowed": {"type": "boolean"},
+    "training_allowed": {"type": "boolean"},
+    "local_evaluation_allowed": {"type": "boolean"},
+    "review_status": {"enum": ["quarantine", "reviewed", "approved", "rejected"]},
+    "provenance_notes": {"type": "string"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"split": {"const": "final_test"}}},
+      "then": {
+        "properties": {"review_status": {"const": "approved"}, "gold_ref": {"type": "string", "minLength": 1}},
+        "required": ["gold_version"]
+      }
+    },
+    {
+      "if": {"properties": {"review_status": {"const": "approved"}}},
+      "then": {"properties": {"local_evaluation_allowed": {"const": true}}}
+    }
+  ]
+}
+

@@ -1,0 +1,67 @@
+{
+  "title": "Microservices: Um Guia sobre a Arquitetura Distribuída",
+  "meta_description": "Entenda os fundamentos da arquitetura de microsserviços por Martin Fowler, como eles se diferenciam de monólitos, suas vantagens de deploy independente e os trade-offs envolvidos.",
+  "key_takeaways": [
+    "A arquitetura de microsserviços aborda a criação de um aplicativo como um conjunto de pequenos serviços que rodam em seus próprios processos.",
+    "A comunicação é feita através de protocolos leves, frequentemente APIs baseadas em recursos HTTP (REST).",
+    "Estes serviços são organizados em torno de capacidades de negócio e são implantáveis de forma totalmente independente.",
+    "Promovem forte descentralização da gestão de dados, onde cada serviço idealmente possui seu próprio banco de dados.",
+    "A complexidade é deslocada do código da aplicação para a infraestrutura, exigindo automação pesada (DevOps)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Microservices: Além da Buzzword"
+    },
+    {
+      "level": 2,
+      "text": "O Estilo Monolítico"
+    },
+    {
+      "level": 2,
+      "text": "Características Comuns de Microsserviços"
+    },
+    {
+      "level": 2,
+      "text": "Descentralização e Gestão de Dados"
+    },
+    {
+      "level": 2,
+      "text": "A Regra do 'Monolith First'"
+    }
+  ],
+  "body": "## O Estilo Monolítico\n\nTradicionalmente, a indústria construiu aplicações corporativas como um único sistema lógico escalável. Embora um monólito possa ser bem estruturado e ter módulos internos bem definidos (como sugerido por abordagens Clean Architecture), ele ainda é empacotado e implantado como um único artefato. Qualquer alteração em um pequeno componente requer a compilação e deploy da aplicação inteira, gerando ciclos de feedback lentos e dificultando o dimensionamento ágil.\n\n## Características Comuns de Microsserviços\n\nA abordagem de microsserviços decompõe esse monólito em vários serviços autônomos. Em vez de componentes em memória (como bibliotecas ou JARs), os componentes são serviços que comunicam via rede. Eles apresentam:\n\n- **Componentização por Serviços**: Permite escalabilidade independente e substituição transparente de peças de software.\n- **Organização por Capacidades de Negócio**: Times cross-funcionais (design, UI, backend, banco) cuidam de um domínio inteiro (ex: Recomendação, Catálogo).\n- **Endpoints Inteligentes e Pipes Burros**: Evitam-se ESBs (Enterprise Service Buses) pesados; os serviços aplicam a lógica e comunicam-se via REST ou mensageria leve (ex: RabbitMQ).\n\n## Descentralização e Gestão de Dados\n\nUm dos pontos mais disruptivos é a gestão de dados. Em vez de um grande banco de dados relacional compartilhado, cada microsserviço gerencia seu próprio banco. Isso introduz complexidade em transações que cruzam múltiplos limites de serviço, exigindo abordagens como Eventual Consistency ou o padrão Saga para lidar com transações distribuídas.\n\n## A Regra do 'Monolith First'\n\nApesar dos benefícios, Fowler adverte que a infraestrutura para rodar microsserviços (CI/CD, observabilidade, orquestração) tem um alto custo inicial de setup. Muitos sistemas falham por adotarem microsserviços precocemente. A melhor heurística é quase sempre começar com um monólito bem modularizado (modular monolith) e dividi-lo apenas quando as dores organizacionais ou técnicas exigirem.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Devo começar meu novo projeto já usando microsserviços?",
+      "answer": "Não. Na grande maioria dos casos, comece com um monólito bem modularizado. A complexidade inicial dos microsserviços pode atrasar seriamente a validação do produto."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Microservices",
+      "description": "Entenda os fundamentos da arquitetura de microsserviços por Martin Fowler...",
+      "author": {
+        "@type": "Person",
+        "name": "Martin Fowler"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MartinFowler.com"
+      },
+      "datePublished": "2014-03-25"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://martinfowler.com/articles/microservices.html",
+      "attribution": "Martin Fowler - martinfowler.com"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagrama comparativo ilustrando o Monólito único versus a rede de Microsserviços",
+    "Diagrama ilustrando equipes isoladas por camada de tecnologia vs equipes cross-funcionais por domínio de negócio"
+  ]
+}

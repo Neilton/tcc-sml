@@ -1,0 +1,51 @@
+{
+  "title": "A Segunda Era das Máquinas: Trabalho, Progresso e Prosperidade em Época de Tecnologias Brilhantes",
+  "meta_description": "Erik Brynjolfsson analisa como a tecnologia digital transformará o trabalho e a economia, destacando o crescimento exponencial e as máquinas que aprendem.",
+  "key_takeaways": [
+    "Estamos entrando numa era impulsionada pela força mental automatizada, comparável a como a revolução industrial aumentou a força física.",
+    "O poder computacional exponencial, grande volume de dados digitalizados e inovações em combinações são os motores dessa era.",
+    "Embora crie imensa riqueza, também traz o risco profundo de exclusão tecnológica e desemprego estrutural."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Ascensão das Máquinas Cognitivas"
+    },
+    {
+      "level": 2,
+      "text": "Crescimento Exponencial e Digitalização"
+    },
+    {
+      "level": 2,
+      "text": "A Grande Separação (Bounty and Spread)"
+    }
+  ],
+  "body": "## A Ascensão das Máquinas Cognitivas\n\nA Primeira Era das Máquinas automatizou a força muscular. A Segunda automatiza a capacidade cognitiva, criando tecnologias antes vistas apenas em ficção científica, como carros que dirigem sozinhos.\n\n## Crescimento Exponencial e Digitalização\n\nNós entramos na 'segunda metade do tabuleiro de xadrez', onde o crescimento exponencial da Lei de Moore começa a produzir saltos tecnológicos maciços. Tudo (textos, sons, interações) está se tornando dados digitais.\n\n## A Grande Separação (Bounty and Spread)\n\nA tecnologia está criando uma cornucópia (bounty) de bens e serviços mais baratos. Simultaneamente, está criando uma grande desigualdade (spread) entre quem tem habilidades complementares às máquinas e quem é substituível por elas.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual é a analogia da 'segunda metade do tabuleiro de xadrez'?",
+      "answer": "Referencia a lenda sobre o inventor do xadrez, onde grãos de arroz dobram a cada casa. Na primeira metade do tabuleiro os números são grandes; na segunda metade, o crescimento exponencial torna-se estupendamente massivo, alterando a realidade."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Segunda Era das Máquinas",
+      "author": {
+        "@type": "Person",
+        "name": "Erik Brynjolfsson"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/second-machine-age",
+      "attribution": "W. W. Norton & Company"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Robô jogando xadrez",
+    "Gráfico de desigualdade de renda versus produtividade tecnológica"
+  ]
+}

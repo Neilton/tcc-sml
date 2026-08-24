@@ -1,0 +1,51 @@
+{
+  "title": "Os Superficiais: O Que a Internet Está Fazendo com Nossos Cérebros",
+  "meta_description": "Nicholas Carr analisa os efeitos neurológicos e psicológicos da internet, argumentando que a rede está nos tornando menos capazes de foco e pensamento profundo.",
+  "key_takeaways": [
+    "A neuroplasticidade significa que nossas ferramentas afetam fisicamente como nossos cérebros são estruturados.",
+    "A internet é desenhada para nos distrair, não para focar.",
+    "A leitura profunda está sendo substituída por navegação superficial (skimming)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Preço da Conectividade Contínua"
+    },
+    {
+      "level": 2,
+      "text": "A Plasticidade Cerebral"
+    },
+    {
+      "level": 2,
+      "text": "O Fim da Leitura Profunda"
+    }
+  ],
+  "body": "## O Preço da Conectividade Contínua\n\nNicholas Carr expande seu ensaio 'O Google está nos tornando estúpidos?' para examinar como a arquitetura hipertextual da internet afeta a cognição.\n\n## A Plasticidade Cerebral\n\nNossos cérebros são altamente maleáveis. Ferramentas do passado, como o livro impresso, treinaram nosso cérebro para manter atenção constante. A internet nos treina para buscar novidades contínuas e interrupções rápidas.\n\n## O Fim da Leitura Profunda\n\nA transição da página impressa para a tela sacrifica nossa capacidade de leitura profunda e reflexão crítica, em favor de uma ingestão rápida e superficial de informações fragmentadas.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "A internet muda fisicamente o cérebro?",
+      "answer": "Sim, segundo Carr, graças à neuroplasticidade, os hábitos constantes de multitarefa online reforçam vias neurais específicas e enfraquecem aquelas ligadas à concentração profunda."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Os Superficiais: O Que a Internet Está Fazendo com Nossos Cérebros",
+      "author": {
+        "@type": "Person",
+        "name": "Nicholas Carr"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/the-shallows",
+      "attribution": "W. W. Norton & Company"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Representação das sinapses cerebrais",
+    "Uma pessoa cercada por distrações digitais"
+  ]
+}

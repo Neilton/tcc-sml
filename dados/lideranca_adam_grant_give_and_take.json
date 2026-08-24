@@ -1,0 +1,46 @@
+{
+  "title": "Give and Take (Dar e Receber)",
+  "meta_description": "Adam Grant explora como as interações interpessoais—e o estilo de dar versus receber—moldam o sucesso de um líder e de sua organização.",
+  "key_takeaways": [
+    "Existem três estilos de reciprocidade: Takers (Tomadores), Matchers (Compensadores) e Givers (Doadores).",
+    "Doadores verdadeiros que sabem proteger seu tempo alcançam os maiores níveis de sucesso e impacto na liderança.",
+    "Cultura de 'doadores' cria ambientes corporativos com maior inovação e retenção de talentos."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Takers, Matchers e Givers"
+    },
+    {
+      "level": 2,
+      "text": "O Paradoxo do Sucesso do Doador"
+    }
+  ],
+  "body": "Adam Grant desafia o mito de que os líderes precisam ser implacáveis para vencer. Na verdade, os líderes mais bem-sucedidos a longo prazo são frequentemente os 'Doadores'—pessoas que se concentram em contribuir para os outros sem esperar nada em troca, construindo enormes redes de confiança e colaboração ao longo do tempo.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Por que os doadores estão tanto no topo quanto na base das métricas de sucesso?",
+      "answer": "Doadores sem limites (que não cuidam de si) tendem a se esgotar e ficar na base. Doadores inteligentes (que contribuem estrategicamente e evitam 'takers') são os que chegam ao topo."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Give and Take",
+      "author": {
+        "@type": "Person",
+        "name": "Adam Grant"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://adamgrant.net/",
+      "attribution": "Adam Grant Official"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ilustração dos três perfis: Giver, Taker e Matcher"
+  ]
+}

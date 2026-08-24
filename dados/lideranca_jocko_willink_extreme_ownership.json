@@ -1,0 +1,46 @@
+{
+  "title": "Extreme Ownership (Responsabilidade Extrema)",
+  "meta_description": "Jocko Willink e Leif Babin trazem os princípios de liderança dos Navy SEALs para o mundo corporativo através da Responsabilidade Extrema.",
+  "key_takeaways": [
+    "O líder deve assumir a responsabilidade total por tudo em seu mundo. Não há desculpas.",
+    "Não existem equipes ruins, apenas líderes ruins.",
+    "Liderar para cima e para baixo na cadeia de comando."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Conceito de Responsabilidade Extrema"
+    },
+    {
+      "level": 2,
+      "text": "A Dicotomia da Liderança"
+    }
+  ],
+  "body": "Baseado em experiências de combate no Iraque, os autores argumentam que o princípio mais importante de qualquer líder é assumir 100% de responsabilidade pelo sucesso ou fracasso da equipe. Quando um líder aponta o dedo, a equipe faz o mesmo; quando assume a culpa, a equipe foca na solução.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'Simples, não fácil' na liderança SEAL?",
+      "answer": "Os planos e a comunicação devem ser mantidos simples para que todos compreendam, embora a execução sob pressão raramente seja fácil."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Extreme Ownership",
+      "author": {
+        "@type": "Person",
+        "name": "Jocko Willink & Leif Babin"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://echelonfront.com/",
+      "attribution": "Echelon Front"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Imagem representando união e foco em equipe sob pressão"
+  ]
+}

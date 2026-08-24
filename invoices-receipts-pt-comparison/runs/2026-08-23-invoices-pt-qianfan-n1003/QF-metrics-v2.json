@@ -1,0 +1,58 @@
+{
+  "api": {
+    "cost_usd": 0.0,
+    "tokens": {
+      "in": 0,
+      "out": 0
+    }
+  },
+  "document_complete": {
+    "correct": 417,
+    "denominator": 1003,
+    "rate": 0.41575274177467597
+  },
+  "failures": {
+    "by_status": {
+      "success": 1003
+    },
+    "count": 0
+  },
+  "fields": {
+    "company": {
+      "applicable": 942,
+      "correct": 388,
+      "gold_unannotated": 61,
+      "gold_unnormalizable": 0,
+      "predicted_when_gold_unannotated": 60,
+      "predicted_when_gold_unannotated_rate": 0.9836065573770492,
+      "rate": 0.4118895966029724,
+      "token_f1_mean": 0.6306945363380357
+    },
+    "date": {
+      "applicable": 990,
+      "correct": 955,
+      "gold_unannotated": 12,
+      "gold_unnormalizable": 1,
+      "predicted_when_gold_unannotated": 9,
+      "predicted_when_gold_unannotated_rate": 0.75,
+      "rate": 0.9646464646464646
+    },
+    "total": {
+      "applicable": 1002,
+      "correct": 958,
+      "gold_unannotated": 1,
+      "gold_unnormalizable": 0,
+      "predicted_when_gold_unannotated": 1,
+      "predicted_when_gold_unannotated_rate": 1.0,
+      "rate": 0.9560878243512974
+    }
+  },
+  "latency_seconds": {
+    "max": 7.124716386999353,
+    "mean": 3.0182293398042996,
+    "median": 2.9612567849981133,
+    "min": 2.3912765340064652,
+    "p95_nearest_rank": 3.4862911889940733
+  },
+  "n_documents": 1003
+}

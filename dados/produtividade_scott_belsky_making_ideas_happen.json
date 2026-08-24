@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Making Ideas Happen - Scott Belsky",
+  "meta_description": "Foco na execução: organizando projetos em Passos de Ação, Referências e Itens Futuros.",
+  "key_takeaways": [
+    "Conceito central de Scott Belsky.",
+    "Foco na execução: organizando projetos em Passos de Ação, Referências e Itens Futuros.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Making Ideas Happen"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Scott Belsky**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('Foco na execução: organizando projetos em Passos de Ação, Referências e Itens Futuros.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Making Ideas Happen",
+      "author": {
+        "@type": "Person",
+        "name": "Scott Belsky"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/MakingIdeasHappen",
+      "attribution": "Scott Belsky"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

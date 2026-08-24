@@ -1,0 +1,36 @@
+{
+  "title": "How to Build More Resilient Local-First Applications With AT Protocol Infrastructure",
+  "meta_description": "Architectural insights on leveraging the AT Protocol for local-first applications to eliminate single points of failure and improve resilience.",
+  "key_takeaways": [
+    "Applications should leverage shared protocol infrastructure (like AT Protocol) rather than app-specific backends.",
+    "Personal Data Servers (PDSs) allow users to maintain their own data, preventing data loss if a service provider shuts down.",
+    "Building on shared, generic infrastructure reduces the fragility of multi-device synchronization.",
+    "Network traversal and reliable peer-to-peer connections remain practical challenges in local-first development."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Architectural Trade-offs in Local-First Design"
+    }
+  ],
+  "body": "The shift towards local-first applications using the AT Protocol (atproto) presents a fundamental architectural trade-off: moving from centralized, managed sync servers to decentralized Personal Data Servers (PDSs). While centralized backends simplify development and network traversal, they introduce severe fragility—if the provider shuts down, the app breaks. By adopting shared, fungible protocol infrastructure, developers trade the convenience of turnkey managed services for long-term application viability and user data sovereignty. This decentralized approach requires solving complex peer-to-peer connection issues (e.g., using TURN infrastructure) but ultimately builds more resilient systems that survive corporate acquisitions and service closures.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "How to Build More Resilient Local-First Applications With AT Protocol Infrastructure",
+      "author": {
+        "@type": "Person",
+        "name": "Jake Lazaroff"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.infoq.com/architecture/",
+      "attribution": "InfoQ"
+    }
+  ],
+  "image_alt_suggestions": []
+}

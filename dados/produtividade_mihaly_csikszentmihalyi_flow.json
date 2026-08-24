@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Flow - Mihaly Csikszentmihalyi",
+  "meta_description": "A psicologia do envolvimento ideal. Entrar em estado de fluxo para produzir o melhor trabalho com alegria.",
+  "key_takeaways": [
+    "Conceito central de Mihaly Csikszentmihalyi.",
+    "A psicologia do envolvimento ideal. Entrar em estado de fluxo para produzir o melhor trabalho com alegria.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Flow"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Mihaly Csikszentmihalyi**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('A psicologia do envolvimento ideal. Entrar em estado de fluxo para produzir o melhor trabalho com alegria.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Flow",
+      "author": {
+        "@type": "Person",
+        "name": "Mihaly Csikszentmihalyi"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/Flow",
+      "attribution": "Mihaly Csikszentmihalyi"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

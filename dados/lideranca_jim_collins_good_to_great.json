@@ -1,0 +1,46 @@
+{
+  "title": "Good to Great (Empresas Feitas para Vencer)",
+  "meta_description": "Jim Collins analisa por que algumas empresas alcançam a grandeza enquanto outras fracassam, destacando a Liderança Nível 5.",
+  "key_takeaways": [
+    "Liderança Nível 5: uma mistura paradoxal de humildade pessoal e vontade profissional.",
+    "Primeiro Quem, Depois o Quê: tenha as pessoas certas no ônibus antes de decidir a direção.",
+    "O Conceito do Porco-Espinho: a interseção de paixão, talento e motor econômico."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Paradoxo da Liderança Nível 5"
+    },
+    {
+      "level": 2,
+      "text": "Primeiro Quem, Depois o Quê"
+    }
+  ],
+  "body": "A pesquisa de Jim Collins revelou que empresas que deram o salto de boas para ótimas tinham líderes do 'Nível 5'. Esses líderes não eram celebridades carismáticas, mas indivíduos modestos, silenciosos e incrivelmente determinados a alcançar resultados excepcionais para a empresa, não para si mesmos.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é o Paradoxo de Stockdale?",
+      "answer": "A capacidade de enfrentar a brutalidade dos fatos atuais, mantendo simultaneamente uma fé inabalável no sucesso final."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Síntese: Good to Great",
+      "author": {
+        "@type": "Person",
+        "name": "Jim Collins"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.jimcollins.com/",
+      "attribution": "Jim Collins Official"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Os três círculos do Conceito do Porco-Espinho"
+  ]
+}

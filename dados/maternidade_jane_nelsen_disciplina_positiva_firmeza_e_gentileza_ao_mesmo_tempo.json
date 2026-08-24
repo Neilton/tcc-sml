@@ -1,0 +1,51 @@
+{
+  "title": "Disciplina Positiva: Firmeza e Gentileza ao Mesmo Tempo",
+  "meta_description": "Os princípios da Disciplina Positiva de Jane Nelsen baseados no respeito mútuo, encorajamento e senso de pertencimento.",
+  "key_takeaways": [
+    "As crianças se comportam mal quando sentem que não pertencem ou não têm importância.",
+    "A educação deve ser firme e gentil simultaneamente, evitando tanto a permissividade quanto o autoritarismo.",
+    "Erros são grandes oportunidades de aprendizado e as reuniões de família são cruciais."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Fundações da Disciplina Positiva"
+    },
+    {
+      "level": 2,
+      "text": "A Necessidade de Pertencimento"
+    },
+    {
+      "level": 2,
+      "text": "Firmeza e Gentileza"
+    }
+  ],
+  "body": "# Disciplina Positiva\n\nBaseada no trabalho de Alfred Adler e Rudolf Dreikurs, Jane Nelsen estruturou a Disciplina Positiva. Ela foca no desenvolvimento de habilidades sociais e de vida através de métodos que encorajam e respeitam as crianças. Quando uma criança se comporta mal, ela está frequentemente comunicando um 'objetivo equivocado' para encontrar seu lugar de pertencimento. A chave é ser empático (gentil) enquanto se mantêm os limites (firme).",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Como ser firme e gentil ao mesmo tempo?",
+      "answer": "Validando o sentimento da criança enquanto mantém a regra. Exemplo: 'Eu sei que você quer continuar brincando, mas agora é hora de dormir.'"
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Disciplina Positiva: Firmeza e Gentileza ao Mesmo Tempo",
+      "author": {
+        "@type": "Person",
+        "name": "Jane Nelsen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.positivediscipline.com/",
+      "attribution": "Jane Nelsen - Positive Discipline"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mãe segurando a mão da filha com expressão amorosa, mas firme",
+    "Crianças colaborando para organizar a sala"
+  ]
+}

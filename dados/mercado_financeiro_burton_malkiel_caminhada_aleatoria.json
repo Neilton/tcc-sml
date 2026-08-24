@@ -1,0 +1,42 @@
+{
+  "title": "Uma Caminhada Aleatória em Wall Street",
+  "meta_description": "Explore a visão de Burton Malkiel sobre a teoria dos mercados eficientes e por que um chimpanzé atirando dardos pode montar bons portfólios.",
+  "key_takeaways": [
+    "Os movimentos de mercado no curto prazo são tão imprevisíveis quanto um passeio aleatório (random walk).",
+    "Analistas técnicos (grafistas) e fundamentalistas, na média, falham em bater os índices de forma consistente.",
+    "Estratégia 'Comprar e Segurar' (Buy & Hold) usando fundos de índices bem diversificados é o melhor para a maioria."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Teoria dos Mercados Eficientes (EMH)"
+    }
+  ],
+  "body": "Burton Malkiel argumenta de forma acessível a Teoria do Mercado Eficiente (EMH): a ideia de que os preços das ações refletem imediatamente todas as informações disponíveis e, portanto, é quase impossível superá-los apenas com análises públicas. Ele popularizou o conceito de que o preço das ações segue um 'passeio aleatório' e que 'um chimpanzé com os olhos vendados atirando dardos' poderia selecionar uma carteira que se sai tão bem quanto os especialistas. O conselho prático? Invista em índices abrangentes e fuja de fundos geridos ativamente.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é um Random Walk (Passeio Aleatório)?",
+      "answer": "O princípio de que os movimentos de preços no mercado financeiro são não-correlacionados, logo o passado não serve para prever o futuro no curto prazo."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Uma Caminhada Aleatória em Wall Street",
+      "author": {
+        "@type": "Person",
+        "name": "Burton Malkiel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/A_Random_Walk_Down_Wall_Street",
+      "attribution": "Burton Malkiel"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Chimpanzé jogando dardos no mural de cotações financeiras"
+  ]
+}

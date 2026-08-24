@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Attachment Theory - John Bowlby",
+  "meta_description": "A fundação da teoria do apego e como a segurança na primeira infância molda adultos saudáveis.",
+  "key_takeaways": [
+    "Conceito central de John Bowlby.",
+    "A fundação da teoria do apego e como a segurança na primeira infância molda adultos saudáveis.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Attachment Theory"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **John Bowlby**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('A fundação da teoria do apego e como a segurança na primeira infância molda adultos saudáveis.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Attachment Theory",
+      "author": {
+        "@type": "Person",
+        "name": "John Bowlby"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/AttachmentTheory",
+      "attribution": "John Bowlby"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "An Ex-Meta L8's Agentic Engineering Setup",
+  "meta_description": "A deep dive into a terminal-first agentic workflow using Claude Code, Codex, and parallel Git worktrees for software engineering.",
+  "key_takeaways": [
+    "Terminal-centric workflows using tools like Tmux and Neovim are highly effective for managing AI agents.",
+    "Parallel Git worktrees allow for concurrent agent execution without state conflicts.",
+    "Agentic setups trade upfront tooling complexity for massive parallelization of tasks.",
+    "Maintaining an auditable, deterministic validation step is critical before merging agent-generated code."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Architectural Trade-offs in Agentic Workflows"
+    }
+  ],
+  "body": "Implementing an agentic engineering setup involves distinct architectural trade-offs at the developer environment level. By adopting a terminal-first approach with parallel Git worktrees and multiple agent harnesses (like Claude Code and Codex), engineers trade the out-of-the-box convenience of monolithic IDEs for extreme parallelism and customizability. The primary trade-off is managing the orchestration complexity: tracking multiple agent streams requires custom terminal multiplexer plugins and rigorous, deterministic validation pipelines to prevent hallucinated code from being merged. However, this structure allows AI to handle the execution layer asynchronously while the human engineer focuses on high-level architectural intent and review.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "An Ex-Meta L8's Agentic Engineering Setup",
+      "author": {
+        "@type": "Person",
+        "name": "Kun Chen"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://blog.bytebytego.com",
+      "attribution": "ByteByteGo"
+    }
+  ],
+  "image_alt_suggestions": []
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Getting Everything You Can Out of All You've Got",
+  "meta_description": "Jay Abraham's strategies for exponential business growth through strategic partnerships and maximizing current assets.",
+  "key_takeaways": [
+    "There are only three ways to grow a business: increase clients, increase transaction size, increase purchase frequency.",
+    "Use Joint Ventures (JVs) to access other people's customer lists.",
+    "Implement a strategy of preeminence: always act in the client's best interest."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Three Ways to Grow"
+    },
+    {
+      "level": 2,
+      "text": "The Strategy of Preeminence"
+    },
+    {
+      "level": 2,
+      "text": "Leveraging Hidden Assets"
+    }
+  ],
+  "body": "Jay Abraham's *Getting Everything You Can Out of All You've Got* focuses on finding hidden assets, overlooked opportunities, and underperforming resources in a business. He famously reduced business growth down to three geometric variables: increasing the number of clients, increasing the average transaction value, and increasing the frequency of repurchase. He also champions the 'Strategy of Preeminence', an ethical framework where the business positions itself as a trusted advisor to the client.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What are the three ways to grow a business according to Jay Abraham?",
+      "answer": "1. Get more clients. 2. Increase the average sale size. 3. Increase the number of times clients buy."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Getting Everything You Can Out of All You've Got",
+      "author": {
+        "@type": "Person",
+        "name": "Jay Abraham"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.abraham.com/",
+      "attribution": "The Abraham Group"
+    }
+  ],
+  "image_alt_suggestions": [
+    "The 3 ways to grow a business diagram",
+    "Jay Abraham speaking"
+  ]
+}

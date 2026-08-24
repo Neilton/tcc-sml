@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://teste-sml/schemas/seo_article.schema.json",
+  "title": "SEO Article (Tarefa A — copy)",
+  "description": "Esquema-alvo da geração de conteúdo otimizado para SEO. A conformidade a este esquema define a SAS da Tarefa A; os campos derivam de docs/template-case-study.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "meta_description",
+    "key_takeaways",
+    "headings",
+    "body",
+    "tables",
+    "faq",
+    "jsonld"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 70,
+      "description": "Título H1. Comprimento típico de title SEO."
+    },
+    "keywords": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Palavras-chave alvo (opcional)."
+    },
+    "meta_description": {
+      "type": "string",
+      "minLength": 50,
+      "maxLength": 155,
+      "description": "Meta description; limite duro de 155 caracteres."
+    },
+    "key_takeaways": {
+      "type": "array",
+      "minItems": 4,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Caixa de Key Takeaways (>= 4 pontos)."
+    },
+    "headings": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Hierarquia de títulos; exatamente um H1.",
+      "minContains": 1,
+      "maxContains": 1,
+      "contains": {
+        "type": "object",
+        "properties": { "level": { "const": 1 } },
+        "required": ["level"]
+      },
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["level", "text"],
+        "properties": {
+          "level": { "type": "integer", "minimum": 1, "maximum": 3 },
+          "text": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "body": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Corpo do artigo em Markdown."
+    },
+    "tables": {
+      "type": "array",
+      "description": "Tabelas apenas quando facilitarem comparação; toda tabela deve atribuir fonte.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["caption", "source", "rows"],
+        "properties": {
+          "caption": { "type": "string", "minLength": 1 },
+          "source": { "type": "string", "minLength": 1 },
+          "rows": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "faq": {
+      "type": "array",
+      "description": "Perguntas frequentes somente quando responderem dúvidas reais do leitor.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question", "answer"],
+        "properties": {
+          "question": { "type": "string", "minLength": 1 },
+          "answer": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "jsonld": {
+      "type": "array",
+      "description": "Blocos JSON-LD coerentes com o conteúdo visível; Article é obrigatório.",
+      "minItems": 1,
+      "allOf": [
+        {
+          "contains": {
+            "type": "object",
+            "required": ["@type"],
+            "properties": { "@type": { "const": "Article" } }
+          }
+        }
+      ],
+      "items": {
+        "type": "object",
+        "required": ["@type"],
+        "properties": { "@type": { "type": "string" } }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "description": "Fontes verificáveis usadas no artigo; não inventar URLs.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "url"],
+        "properties": {
+          "title": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "image_alt_suggestions": {
+      "type": "array",
+      "description": "Sugestões descritivas de texto alternativo para imagens realmente usadas.",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}

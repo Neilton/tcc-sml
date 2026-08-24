@@ -1,0 +1,14 @@
+{
+  "fields": [
+    "company",
+    "date",
+    "total"
+  ],
+  "manifest_sha256": "1fdef64efa4c6bbf5c15a34df57371921010827d3e91466957cb3223f8fd6174",
+  "missing_gold": {
+    "company": 61,
+    "date": 12,
+    "total": 1
+  },
+  "n_documents": 1003
+}

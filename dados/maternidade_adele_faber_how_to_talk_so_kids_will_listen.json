@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: How to Talk So Kids Will Listen - Adele Faber",
+  "meta_description": "Estratégias de comunicação prática para resolver conflitos sem gritos.",
+  "key_takeaways": [
+    "Conceito central de Adele Faber.",
+    "Estratégias de comunicação prática para resolver conflitos sem gritos.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "How to Talk So Kids Will Listen"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Adele Faber**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('Estratégias de comunicação prática para resolver conflitos sem gritos.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "How to Talk So Kids Will Listen",
+      "author": {
+        "@type": "Person",
+        "name": "Adele Faber"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/HowtoTalkSoKidsWillListen",
+      "attribution": "Adele Faber"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

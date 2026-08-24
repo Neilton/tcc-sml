@@ -1,0 +1,826 @@
+{
+  "failure": {
+    "count": 0,
+    "denominator": 100,
+    "rate": 0.0
+  },
+  "generation_latency_seconds": {
+    "max": 62.10557032699944,
+    "median": 13.21368873600295,
+    "min": 6.709159057998477
+  },
+  "missing_predicted_total": {
+    "count": 0,
+    "denominator": 100,
+    "rate": 0.0
+  },
+  "n_documents": 100,
+  "per_document": [
+    {
+      "document_id": "sroie:X51006414592",
+      "generation_seconds": 47.97202352699969,
+      "gold_total_normalized": "7.60",
+      "predicted_total": "$7.60",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006556723",
+      "generation_seconds": 6.975590057998488,
+      "gold_total_normalized": "-5.09",
+      "predicted_total": "-5.09",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006620437",
+      "generation_seconds": 9.233390879999206,
+      "gold_total_normalized": "14.20",
+      "predicted_total": "RM 14.20",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006414717",
+      "generation_seconds": 51.33280600999933,
+      "gold_total_normalized": "24.10",
+      "predicted_total": "24.10",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005230605",
+      "generation_seconds": 10.32323468300092,
+      "gold_total_normalized": "4.90",
+      "predicted_total": "4.90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005663274",
+      "generation_seconds": 8.119113519001985,
+      "gold_total_normalized": "10.50",
+      "predicted_total": "10.50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005675103",
+      "generation_seconds": 18.776121701001102,
+      "gold_total_normalized": "100.17",
+      "predicted_total": "100.17",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005301666",
+      "generation_seconds": 18.570571456002654,
+      "gold_total_normalized": "278.80",
+      "predicted_total": "RM 278.80",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005230648",
+      "generation_seconds": 9.262061792000168,
+      "gold_total_normalized": "6.35",
+      "predicted_total": "6.35",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005724624",
+      "generation_seconds": 13.262539585000923,
+      "gold_total_normalized": "135.68",
+      "predicted_total": "135.68",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005663307",
+      "generation_seconds": 41.50240863699946,
+      "gold_total_normalized": "56.80",
+      "predicted_total": "56.80",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006556610",
+      "generation_seconds": 12.621864198001276,
+      "gold_total_normalized": "393.00",
+      "predicted_total": "393.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006466070",
+      "generation_seconds": 12.047882418999507,
+      "gold_total_normalized": "42.88",
+      "predicted_total": "RM42.88",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51007339116",
+      "generation_seconds": 8.637642235000385,
+      "gold_total_normalized": "21.90",
+      "predicted_total": "21.90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006389894",
+      "generation_seconds": 10.618938007999532,
+      "gold_total_normalized": "70.00",
+      "predicted_total": "70.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006619503",
+      "generation_seconds": 16.620497032999992,
+      "gold_total_normalized": "8.00",
+      "predicted_total": "8.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006619757",
+      "generation_seconds": 47.40062521499931,
+      "gold_total_normalized": "71.60",
+      "predicted_total": "RM 71.60",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006401940",
+      "generation_seconds": 8.987793311000132,
+      "gold_total_normalized": "15.40",
+      "predicted_total": "15.40",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005605287",
+      "generation_seconds": 12.337024320997443,
+      "gold_total_normalized": "12.25",
+      "predicted_total": "12.25",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006387660",
+      "generation_seconds": 11.843605075999221,
+      "gold_total_normalized": "4.30",
+      "predicted_total": "5.00",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "sroie:X51005361906",
+      "generation_seconds": 24.542824133000977,
+      "gold_total_normalized": "27.35",
+      "predicted_total": "27.35",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005582745",
+      "generation_seconds": 12.218752164000762,
+      "gold_total_normalized": "150.00",
+      "predicted_total": "150.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005711449",
+      "generation_seconds": 11.174717264002538,
+      "gold_total_normalized": "4.80",
+      "predicted_total": "4.80",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51007846304",
+      "generation_seconds": 50.79803847099902,
+      "gold_total_normalized": "7.50",
+      "predicted_total": "RM7.50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006414593",
+      "generation_seconds": 43.718341641000734,
+      "gold_total_normalized": "8.90",
+      "predicted_total": "$8.90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005741929",
+      "generation_seconds": 8.763128255002812,
+      "gold_total_normalized": "5.50",
+      "predicted_total": "5.50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006008166",
+      "generation_seconds": 7.161261126999307,
+      "gold_total_normalized": "750.00",
+      "predicted_total": "750.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005676548",
+      "generation_seconds": 11.156528867002635,
+      "gold_total_normalized": "11.13",
+      "predicted_total": "11.13",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006619779",
+      "generation_seconds": 8.002664761999768,
+      "gold_total_normalized": "7.95",
+      "predicted_total": "RM7.95",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006555833",
+      "generation_seconds": 18.28071295799964,
+      "gold_total_normalized": "1.52",
+      "predicted_total": "1.52",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005676542",
+      "generation_seconds": 7.640994848999981,
+      "gold_total_normalized": "10.60",
+      "predicted_total": "10.60",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005763999",
+      "generation_seconds": 59.276582580998365,
+      "gold_total_normalized": "674.00",
+      "predicted_total": "674.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006619345",
+      "generation_seconds": 8.84739219200128,
+      "gold_total_normalized": "9.80",
+      "predicted_total": "9.80",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006328345",
+      "generation_seconds": 7.3708812030017725,
+      "gold_total_normalized": "7.20",
+      "predicted_total": "7.20",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005568885",
+      "generation_seconds": 8.765721168998425,
+      "gold_total_normalized": "56.00",
+      "predicted_total": "56.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005724609",
+      "generation_seconds": 9.944268063998607,
+      "gold_total_normalized": "100.00",
+      "predicted_total": "RM 100.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005433518",
+      "generation_seconds": 14.96482115499748,
+      "gold_total_normalized": "8.20",
+      "predicted_total": "$8.20",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006619569",
+      "generation_seconds": 12.626168890001281,
+      "gold_total_normalized": "26.40",
+      "predicted_total": "RM 26.40",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51008099100",
+      "generation_seconds": 23.0546090429998,
+      "gold_total_normalized": "46.90",
+      "predicted_total": "46.89",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "sroie:X51005621482",
+      "generation_seconds": 8.12577783300003,
+      "gold_total_normalized": "13.40",
+      "predicted_total": "13.40",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006387931",
+      "generation_seconds": 10.376542558999063,
+      "gold_total_normalized": "3.00",
+      "predicted_total": "RM3.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51009008095",
+      "generation_seconds": 7.479423229000531,
+      "gold_total_normalized": "31.80",
+      "predicted_total": "31.80",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51007339638",
+      "generation_seconds": 7.835573905998899,
+      "gold_total_normalized": "28.00",
+      "predicted_total": "28.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005442375",
+      "generation_seconds": 14.71504478800125,
+      "gold_total_normalized": "8.50",
+      "predicted_total": "$8.50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006008105",
+      "generation_seconds": 16.06903546099784,
+      "gold_total_normalized": "65.10",
+      "predicted_total": "65.10",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006008092",
+      "generation_seconds": 25.39900463400045,
+      "gold_total_normalized": "30.70",
+      "predicted_total": "-30.70",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "sroie:X51005806692",
+      "generation_seconds": 60.42314708899721,
+      "gold_total_normalized": "367.30",
+      "predicted_total": "367.30",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51008099047",
+      "generation_seconds": 15.788742258999264,
+      "gold_total_normalized": "4.60",
+      "predicted_total": "4.60",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51009568881",
+      "generation_seconds": 13.21368873600295,
+      "gold_total_normalized": "10.40",
+      "predicted_total": "10.40",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006414512",
+      "generation_seconds": 29.752609871997265,
+      "gold_total_normalized": "50.00",
+      "predicted_total": "RM 50.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006414600",
+      "generation_seconds": 46.54138790499928,
+      "gold_total_normalized": "50.90",
+      "predicted_total": "50.90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005288570",
+      "generation_seconds": 10.912303766999685,
+      "gold_total_normalized": "1.00",
+      "predicted_total": "1.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51007339127",
+      "generation_seconds": 10.5248615720011,
+      "gold_total_normalized": "3.00",
+      "predicted_total": "3.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006912959",
+      "generation_seconds": 29.562263940002595,
+      "gold_total_normalized": "10.90",
+      "predicted_total": "10.90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006619570",
+      "generation_seconds": 26.02181606600061,
+      "gold_total_normalized": "30.90",
+      "predicted_total": "RM 30.90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006619567",
+      "generation_seconds": 14.666270924000855,
+      "gold_total_normalized": "676.00",
+      "predicted_total": "676.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006334819",
+      "generation_seconds": 14.280603992996475,
+      "gold_total_normalized": "203.00",
+      "predicted_total": "203.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X00016469670",
+      "generation_seconds": 8.06656167699839,
+      "gold_total_normalized": "193.00",
+      "predicted_total": "193.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006856982",
+      "generation_seconds": 39.667707549000625,
+      "gold_total_normalized": "108.21",
+      "predicted_total": "108.21",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51007846397",
+      "generation_seconds": 37.51549632200113,
+      "gold_total_normalized": "7.70",
+      "predicted_total": "RM7.70",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005715007",
+      "generation_seconds": 18.174871802999405,
+      "gold_total_normalized": "18.70",
+      "predicted_total": "18.70",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006557507",
+      "generation_seconds": 14.742924492002203,
+      "gold_total_normalized": "35.88",
+      "predicted_total": "35.88",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51009008091",
+      "generation_seconds": 7.9042878139989625,
+      "gold_total_normalized": "9.90",
+      "predicted_total": "9.90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005806696",
+      "generation_seconds": 15.69433846800166,
+      "gold_total_normalized": "7.20",
+      "predicted_total": "7.65",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "sroie:X51006502534",
+      "generation_seconds": 6.795806283000275,
+      "gold_total_normalized": "5.80",
+      "predicted_total": "5.20",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "sroie:X51007846403",
+      "generation_seconds": 29.615993295999942,
+      "gold_total_normalized": "13.10",
+      "predicted_total": "13.10",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006414708",
+      "generation_seconds": 62.10557032699944,
+      "gold_total_normalized": "91.50",
+      "predicted_total": "91.50",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005757292",
+      "generation_seconds": 9.633106381999823,
+      "gold_total_normalized": "6.60",
+      "predicted_total": "RM 6.60",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006557196",
+      "generation_seconds": 15.817003542000748,
+      "gold_total_normalized": "27.10",
+      "predicted_total": "27.10",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006619346",
+      "generation_seconds": 24.763685668000107,
+      "gold_total_normalized": "96.90",
+      "predicted_total": "RM 96.90",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X00016469671",
+      "generation_seconds": 8.367858145000355,
+      "gold_total_normalized": "170.00",
+      "predicted_total": "170.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51007339109",
+      "generation_seconds": 8.195607413999824,
+      "gold_total_normalized": "8.70",
+      "predicted_total": "8.70",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005745298",
+      "generation_seconds": 13.679024393000873,
+      "gold_total_normalized": "4.00",
+      "predicted_total": "RM 3.99",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "sroie:X51006619507",
+      "generation_seconds": 11.413250936999248,
+      "gold_total_normalized": "14.70",
+      "predicted_total": "14.70",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006349081",
+      "generation_seconds": 8.700920159000816,
+      "gold_total_normalized": "84.80",
+      "predicted_total": "84.80",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51008030561",
+      "generation_seconds": 18.9436596609994,
+      "gold_total_normalized": "17.60",
+      "predicted_total": "17.60",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51007231346",
+      "generation_seconds": 31.014480177000223,
+      "gold_total_normalized": "60.00",
+      "predicted_total": "60.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005710963",
+      "generation_seconds": 9.361421428999165,
+      "gold_total_normalized": "7.40",
+      "predicted_total": "7.40",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005719855",
+      "generation_seconds": 15.532840679999936,
+      "gold_total_normalized": "181.55",
+      "predicted_total": "181.55",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006401853",
+      "generation_seconds": 12.962028223999368,
+      "gold_total_normalized": "37.45",
+      "predicted_total": "RM37.45",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006556603",
+      "generation_seconds": 14.444562489999953,
+      "gold_total_normalized": "35.03",
+      "predicted_total": "35.03",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006334927",
+      "generation_seconds": 13.195391163997556,
+      "gold_total_normalized": "6.40",
+      "predicted_total": "RM 6.04",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "sroie:X51006387737",
+      "generation_seconds": 7.7957926119997865,
+      "gold_total_normalized": "165.00",
+      "predicted_total": "165.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005724625",
+      "generation_seconds": 16.634098966998863,
+      "gold_total_normalized": "283.55",
+      "predicted_total": "283.55",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005568894",
+      "generation_seconds": 30.82572405800238,
+      "gold_total_normalized": "46.65",
+      "predicted_total": "46.65",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006556657",
+      "generation_seconds": 19.06703760200253,
+      "gold_total_normalized": "59.31",
+      "predicted_total": "59.31",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006554841",
+      "generation_seconds": 7.641913835002924,
+      "gold_total_normalized": "9.00",
+      "predicted_total": "RM9.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005763958",
+      "generation_seconds": 8.39570028900198,
+      "gold_total_normalized": "59.00",
+      "predicted_total": "RM59.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005676534",
+      "generation_seconds": 13.262236382000992,
+      "gold_total_normalized": "72.08",
+      "predicted_total": "72.08",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006334766",
+      "generation_seconds": 30.109355951000907,
+      "gold_total_normalized": "59.35",
+      "predicted_total": "59.35",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005568889",
+      "generation_seconds": 8.961753839997982,
+      "gold_total_normalized": "19.60",
+      "predicted_total": "19.60",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005442382",
+      "generation_seconds": 9.667205552999803,
+      "gold_total_normalized": "6.60",
+      "predicted_total": "$6.60",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006556740",
+      "generation_seconds": 30.9047683960016,
+      "gold_total_normalized": "23.35",
+      "predicted_total": "23.35",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005711443",
+      "generation_seconds": 15.241795194000588,
+      "gold_total_normalized": "6.70",
+      "predicted_total": "6.70",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006311714",
+      "generation_seconds": 9.123804378999921,
+      "gold_total_normalized": "22.45",
+      "predicted_total": "22.45",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51007846288",
+      "generation_seconds": 37.881762302000425,
+      "gold_total_normalized": "7.25",
+      "predicted_total": "RM7.25",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51006327960",
+      "generation_seconds": 6.709159057998477,
+      "gold_total_normalized": "9.90",
+      "predicted_total": "50.00",
+      "status": "success",
+      "total_numeric_em": false
+    },
+    {
+      "document_id": "sroie:X51005746206",
+      "generation_seconds": 12.872597699002654,
+      "gold_total_normalized": "105.00",
+      "predicted_total": "105.00",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51007846266",
+      "generation_seconds": 36.96065080600238,
+      "gold_total_normalized": "8.75",
+      "predicted_total": "RM8.75",
+      "status": "success",
+      "total_numeric_em": true
+    },
+    {
+      "document_id": "sroie:X51005719898",
+      "generation_seconds": 9.746132202999434,
+      "gold_total_normalized": "11.90",
+      "predicted_total": "RM 11.90",
+      "status": "success",
+      "total_numeric_em": true
+    }
+  ],
+  "protocol": "external_total_only_v1",
+  "total_numeric_em": {
+    "applicable": 100,
+    "correct": 92,
+    "rate": 0.92
+  }
+}

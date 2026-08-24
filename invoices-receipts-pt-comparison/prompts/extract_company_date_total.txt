@@ -1,0 +1,12 @@
+Read the invoice or receipt image and extract only the explicitly visible fields.
+
+Return exactly one JSON object with this schema:
+{"company":"string","date":"string","total":"string"}
+
+Rules:
+- company: the seller or issuer name exactly as visible.
+- date: use YYYY-MM-DD only when the date is unambiguous; otherwise preserve the visible date text.
+- total: the final amount payable, without a currency symbol.
+- If a field is absent or illegible, return an empty string.
+- Do not infer, calculate, repair, or invent missing values.
+- Do not include explanations, Markdown, OCR transcription, or additional keys.

@@ -1,0 +1,20 @@
+{
+  "cross_split_hash_overlap": [],
+  "eligible_counts": {
+    "test": 100,
+    "train": 796,
+    "validation": 100
+  },
+  "excluded_counts": {
+    "test": 0,
+    "train": 4,
+    "validation": 0
+  },
+  "missing_total_price_count": 26,
+  "original_counts": {
+    "test": 100,
+    "train": 800,
+    "validation": 100
+  },
+  "unique_document_ids": true
+}

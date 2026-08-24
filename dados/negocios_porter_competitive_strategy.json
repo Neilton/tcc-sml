@@ -1,0 +1,51 @@
+{
+  "title": "Estratégia Competitiva: Criando e Sustentando um Desempenho Superior",
+  "meta_description": "Resumo das ideias de Michael Porter sobre vantagem competitiva, as cinco forças e estratégias genéricas para o sucesso corporativo.",
+  "key_takeaways": [
+    "A rentabilidade de uma indústria é determinada por cinco forças competitivas.",
+    "Existem três estratégias genéricas: liderança em custo, diferenciação e enfoque.",
+    "A cadeia de valor é essencial para analisar as atividades que criam valor e vantagem competitiva."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "As Cinco Forças de Porter"
+    },
+    {
+      "level": 2,
+      "text": "Ameaça de Novos Entrantes"
+    },
+    {
+      "level": 2,
+      "text": "Poder de Barganha dos Clientes"
+    }
+  ],
+  "body": "A obra de Michael Porter é fundamental para a estratégia corporativa. Ele introduz a análise estrutural da indústria, que ajuda as empresas a entenderem a dinâmica competitiva e a se posicionarem de forma vantajosa.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Quais são as 5 forças de Porter?",
+      "answer": "Rivalidade entre concorrentes, ameaça de novos entrantes, poder de barganha dos fornecedores, poder de barganha dos clientes e ameaça de produtos substitutos."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Estratégia Competitiva",
+      "author": {
+        "@type": "Person",
+        "name": "Michael Porter"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/porter",
+      "attribution": "Harvard Business Review"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Diagrama das Cinco Forças de Porter",
+    "Cadeia de Valor"
+  ]
+}

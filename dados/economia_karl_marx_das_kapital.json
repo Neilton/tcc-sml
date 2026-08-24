@@ -1,0 +1,37 @@
+{
+  "title": "Das Kapital",
+  "meta_description": "Síntese da análise crítica do capitalismo feita por Karl Marx, com foco na exploração, na mais-valia e na luta de classes.",
+  "key_takeaways": [
+    "O valor de uma mercadoria é determinado pelo tempo de trabalho socialmente necessário para produzi-la.",
+    "O lucro capitalista deriva da mais-valia, ou trabalho não pago dos trabalhadores.",
+    "O capitalismo é um sistema inerentemente instável que leva a crises de superprodução."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Crítica da Economia Política"
+    }
+  ],
+  "body": "# Das Kapital\n\nMarx desenvolve uma crítica sistemática ao modo de produção capitalista e às suas contradições...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Das Kapital",
+      "author": {
+        "@type": "Person",
+        "name": "Karl Marx"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Das_Kapital",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Engrenagens industriais representando o trabalho assalariado"
+  ]
+}

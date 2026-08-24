@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: Atomic Habits - James Clear",
+  "meta_description": "Pequenas mudanças diárias (1% melhores) levam a resultados exponenciais no longo prazo.",
+  "key_takeaways": [
+    "Conceito central de James Clear.",
+    "Pequenas mudanças diárias (1% melhores) levam a resultados exponenciais no longo prazo.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Atomic Habits"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **James Clear**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('Pequenas mudanças diárias (1% melhores) levam a resultados exponenciais no longo prazo.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Atomic Habits",
+      "author": {
+        "@type": "Person",
+        "name": "James Clear"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/AtomicHabits",
+      "attribution": "James Clear"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

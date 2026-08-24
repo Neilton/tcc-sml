@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: The Whole Brain Child - Daniel Siegel",
+  "meta_description": "12 estratégias revolucionárias para nutrir a mente em desenvolvimento da criança.",
+  "key_takeaways": [
+    "Conceito central de Daniel Siegel.",
+    "12 estratégias revolucionárias para nutrir a mente em desenvolvimento da criança.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Whole Brain Child"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Daniel Siegel**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('12 estratégias revolucionárias para nutrir a mente em desenvolvimento da criança.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Whole Brain Child",
+      "author": {
+        "@type": "Person",
+        "name": "Daniel Siegel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/TheWholeBrainChild",
+      "attribution": "Daniel Siegel"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

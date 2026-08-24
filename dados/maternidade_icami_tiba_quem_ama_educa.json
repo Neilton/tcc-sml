@@ -1,0 +1,51 @@
+{
+  "title": "Quem Ama, Educa!",
+  "meta_description": "A visão de Içami Tiba sobre a necessidade de impor limites com amor, preparando a criança para a vida em sociedade e a cidadania.",
+  "key_takeaways": [
+    "A educação familiar é a base para a cidadania; pais que não impõem limites criam filhos despreparados para o mundo.",
+    "O 'Sim' é fácil, mas o 'Não' é o que realmente educa e protege a criança de frustrações maiores no futuro.",
+    "A importância da coerência entre o casal na hora de educar e estabelecer regras na casa."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Função Educativa dos Pais"
+    },
+    {
+      "level": 2,
+      "text": "A Importância do 'Não'"
+    },
+    {
+      "level": 2,
+      "text": "Preparando para a Cidadania"
+    }
+  ],
+  "body": "# Quem Ama, Educa!\n\nO psiquiatra e educador brasileiro Içami Tiba tornou-se uma referência ao combater a superproteção e a permissividade. Ele defendia que amar não é ceder a todas as vontades, mas sim preparar a criança para conviver em sociedade. Para Tiba, impor limites, cobrar responsabilidades adequadas à idade e ensinar a lidar com frustrações são as maiores provas de amor que os pais podem dar.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Dizer 'não' vai traumatizar a criança?",
+      "answer": "Pelo contrário. O 'não' bem colocado cria um contorno de segurança para a criança e evita que ela sofra choques de realidade ao lidar com as regras da sociedade."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Quem Ama, Educa!",
+      "author": {
+        "@type": "Person",
+        "name": "Içami Tiba"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/I%C3%A7ami_Tiba",
+      "attribution": "Içami Tiba - Psiquiatria Educacional"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Pai orientando o filho de forma segura e amorosa",
+    "Criança assumindo uma pequena responsabilidade em casa"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "config_sha256": "f1d33e0307b55e7a4482188eac92530aba1ca3cb1cfd2f46e2a1278f8a046f22",
+  "created_at_utc": "2026-08-23T12:22:22.644221+00:00",
+  "dataset": "/home/neilton/dev/tcc-sml/teste-sml/ocr-routing-poc/cord_pilot/runs/2026-08-23-router-calibration/router_calibration_dataset-v2.jsonl",
+  "dataset_sha256": "4844617d920defc8ba882d64f3f2f37ebd4f2188a5cce4395d224dd0bedd0388",
+  "features_use_gold": false,
+  "labels_use_gold_in_calibration_only": true,
+  "router_sha256": "5dee464fa102047644f6240c8ba83c2bd319dbb095ac87292ebdba7076472ce7",
+  "uses_final_test": false
+}

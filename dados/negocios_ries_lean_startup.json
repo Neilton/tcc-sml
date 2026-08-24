@@ -1,0 +1,42 @@
+{
+  "title": "A Startup Enxuta",
+  "meta_description": "A metodologia de Eric Ries para desenvolver negócios e produtos baseada na aprendizagem validada e na experimentação científica.",
+  "key_takeaways": [
+    "O ciclo Construir-Medir-Aprender é o núcleo do desenvolvimento rápido de produtos.",
+    "O Produto Mínimo Viável (MVP) é usado para testar hipóteses fundamentais do negócio.",
+    "Decisões de pivotar ou perseverar devem ser baseadas em métricas acionáveis, não métricas de vaidade."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Ciclo Construir-Medir-Aprender"
+    },
+    {
+      "level": 1,
+      "text": "Produto Mínimo Viável (MVP)"
+    }
+  ],
+  "body": "A Startup Enxuta, de Eric Ries, adapta os princípios da manufatura enxuta (Lean) para o empreendedorismo, defendendo a experimentação contínua para evitar o desperdício na criação de produtos que ninguém quer.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Startup Enxuta",
+      "author": {
+        "@type": "Person",
+        "name": "Eric Ries"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/ries",
+      "attribution": "The Lean Startup"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Ciclo Construir-Medir-Aprender",
+    "Gráfico de aprendizagem validada"
+  ]
+}

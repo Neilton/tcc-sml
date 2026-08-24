@@ -1,0 +1,51 @@
+{
+  "title": "Homo Deus: Uma Breve História do Amanhã",
+  "meta_description": "Yuval Noah Harari explora o futuro da humanidade, a inteligência artificial, biotecnologia e a busca pelo aprimoramento humano rumo à divindade tecnológica.",
+  "key_takeaways": [
+    "A humanidade focará em buscar imortalidade, felicidade e poderes quase divinos.",
+    "Os algoritmos poderão entender e tomar decisões pelos humanos melhor do que nós mesmos.",
+    "A inteligência se descolará da consciência."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "A Nova Agenda Humana"
+    },
+    {
+      "level": 2,
+      "text": "O Paradoxo do Conhecimento"
+    },
+    {
+      "level": 2,
+      "text": "Dataísmo: A Religião dos Dados"
+    }
+  ],
+  "body": "## A Nova Agenda Humana\n\nApós milênios focados em superar fome, doença e guerra, Harari postula que os novos objetivos da humanidade serão a imortalidade, a felicidade e a divindade (aprimoramento cognitivo e físico).\n\n## O Paradoxo do Conhecimento\n\nÀ medida que acumulamos conhecimento, o mundo muda cada vez mais rápido, tornando o conhecimento atual obsoleto. As tecnologias que estamos desenvolvendo (IA, bioengenharia) podem escapar ao nosso controle.\n\n## Dataísmo: A Religião dos Dados\n\nUma nova visão de mundo onde o valor de qualquer fenômeno ou entidade é determinado por sua contribuição para o processamento de dados do sistema global.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é Dataísmo?",
+      "answer": "Dataísmo é uma filosofia que venera o fluxo de dados e acredita que o processamento de dados é a chave para a compreensão de tudo no universo."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Homo Deus: Uma Breve História do Amanhã",
+      "author": {
+        "@type": "Person",
+        "name": "Yuval Noah Harari"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/homo-deus",
+      "attribution": "Harper"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Evolução do humano para ciborgue",
+    "Fluxo de dados em uma rede neural"
+  ]
+}

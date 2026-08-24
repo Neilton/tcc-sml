@@ -1,0 +1,80 @@
+{
+  "document_complete": {
+    "correct": 1,
+    "denominator": 5,
+    "rate": 0.2
+  },
+  "failure": {
+    "count": 0,
+    "denominator": 5,
+    "rate": 0.0
+  },
+  "generation_latency_seconds": {
+    "max": 23.789384285999404,
+    "median": 15.241007462002017,
+    "min": 9.064432357001351
+  },
+  "item_amount_string_em": {
+    "applicable": 8,
+    "correct": 7,
+    "rate": 0.875
+  },
+  "item_description_em": {
+    "applicable": 8,
+    "correct": 5,
+    "rate": 0.625
+  },
+  "item_quantity_em": {
+    "applicable": 8,
+    "correct": 6,
+    "rate": 0.75
+  },
+  "n_documents": 5,
+  "per_document": [
+    {
+      "document_complete": false,
+      "document_id": "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018",
+      "generation_seconds": 23.789384285999404,
+      "ordered_list_em": false,
+      "status": "success"
+    },
+    {
+      "document_complete": true,
+      "document_id": "cord-v1:validation:87:c34670a58ad43c66740281fa8a22ab25a4bf69276e5f511c626213a1fe9d2d5e",
+      "generation_seconds": 9.064432357001351,
+      "ordered_list_em": true,
+      "status": "success"
+    },
+    {
+      "document_complete": false,
+      "document_id": "cord-v1:validation:84:9f4fdaf2cd11a54661e658cbfe8749e39fae55b995eb5eb25da5059c6caf3bd1",
+      "generation_seconds": 22.081533409000258,
+      "ordered_list_em": false,
+      "status": "success"
+    },
+    {
+      "document_complete": false,
+      "document_id": "cord-v1:validation:15:20a241dd04301f4284696c507bc706df6fe4d2800750799d05076cfe0e162d8f",
+      "generation_seconds": 15.241007462002017,
+      "ordered_list_em": true,
+      "status": "success"
+    },
+    {
+      "document_complete": false,
+      "document_id": "cord-v1:validation:49:b18465531f0a7b530d9caa66c9d4346ce28f0a7164d6ba0cdaaad4836822cba5",
+      "generation_seconds": 14.809536824999668,
+      "ordered_list_em": true,
+      "status": "success"
+    }
+  ],
+  "total_hallucination": {
+    "count": 1,
+    "non_applicable": 1,
+    "rate": 1.0
+  },
+  "total_string_em": {
+    "applicable": 4,
+    "correct": 3,
+    "rate": 0.75
+  }
+}

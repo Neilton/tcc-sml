@@ -1,0 +1,81 @@
+{
+  "title": "DSLs Enable Reliable Use of LLMs",
+  "meta_description": "Why Domain-Specific Languages and good abstractions make LLM code generation reliable and reviewable.",
+  "key_takeaways": [
+    "LLMs require clear boundaries to generate exactly what is intended.",
+    "Abstractions and Domain-Specific Languages (DSLs) provide a strong harness to guide LLM behavior.",
+    "A DSL can act as the key source of truth for software systems built in partnership with LLMs."
+  ],
+  "headings": [
+    {
+      "level": 2,
+      "text": "The Limits of Upfront Specification"
+    },
+    {
+      "level": 2,
+      "text": "Design Is Discovered Through Implementation"
+    },
+    {
+      "level": 2,
+      "text": "Domain Abstractions and DSLs"
+    },
+    {
+      "level": 2,
+      "text": "Why DSLs work so well with LLMs"
+    },
+    {
+      "level": 2,
+      "text": "Example: Using LLMs to generate diagram rich powerpoint presentations"
+    },
+    {
+      "level": 2,
+      "text": "Building the Semantic Model"
+    },
+    {
+      "level": 2,
+      "text": "Example: Tickloom — a semantic model for distributed systems"
+    },
+    {
+      "level": 2,
+      "text": "Even good abstractions help — without a DSL"
+    },
+    {
+      "level": 2,
+      "text": "Example: Building a DSL for testing distributed system scenarios"
+    },
+    {
+      "level": 2,
+      "text": "Two phases working with LLMs"
+    },
+    {
+      "level": 2,
+      "text": "The DSL as the Source of Truth"
+    }
+  ],
+  "body": "LLMs can generate large amounts of code quickly from high-level natural language descriptions. However, building large systems involves many small design decisions that cannot be captured in upfront specifications alone. Design is typically discovered through implementation. To make LLM code generation reliable and reviewable, we must provide them with clear boundaries through good abstractions and Domain-Specific Languages (DSLs). DSLs offer a strong harness that guides LLMs, and they can act as the primary source of truth for software systems, enabling developers to use an LLM both as a partner to iteratively build the DSL and as a natural language interface to consume it.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "DSLs Enable Reliable Use of LLMs",
+      "author": {
+        "@type": "Person",
+        "name": "Unmesh Joshi"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Martin Fowler"
+      },
+      "datePublished": "2026-07-14"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://martinfowler.com/articles/llm-and-dsls.html",
+      "attribution": "Unmesh Joshi - Martin Fowler"
+    }
+  ],
+  "image_alt_suggestions": []
+}

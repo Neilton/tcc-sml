@@ -1,0 +1,42 @@
+{
+  "title": "Investindo em Ações no Longo Prazo",
+  "meta_description": "A pesquisa definitiva de Jeremy Siegel mostrando por que as ações são o melhor investimento de longo prazo para superar a inflação.",
+  "key_takeaways": [
+    "No longo prazo, ações superam consistentemente os títulos de dívida e a inflação.",
+    "O risco das ações diminui significativamente se mantidas por décadas.",
+    "A inflação é a maior ameaça à riqueza de longo prazo e as ações são um hedge natural contra ela."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Ações como Proteção Histórica"
+    }
+  ],
+  "body": "O professor Jeremy Siegel compilou e analisou o retorno dos ativos financeiros desde 1802. Em 'Stocks for the Long Run', sua principal conclusão é que as ações são muito menos arriscadas no longo prazo do que no curto prazo — e superam com sobras os títulos e o ouro em ganhos reais (descontada a inflação). Enquanto a inflação devora lenta e implacavelmente o poder de compra da renda fixa e do papel-moeda, as empresas conseguem repassar os preços para os consumidores, garantindo a proteção da riqueza de longo prazo.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "Qual o retorno real histórico das ações segundo Siegel?",
+      "answer": "Historicamente (nos EUA), as ações rendem em média cerca de 6,5% a 7% acima da inflação anualmente a longo prazo."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Investindo em Ações no Longo Prazo",
+      "author": {
+        "@type": "Person",
+        "name": "Jeremy Siegel"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Stocks_for_the_Long_Run",
+      "attribution": "Jeremy Siegel"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico centenário comparando retorno de Ações vs Títulos, Ouro e Dinheiro"
+  ]
+}

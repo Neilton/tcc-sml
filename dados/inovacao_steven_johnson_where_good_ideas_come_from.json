@@ -1,0 +1,51 @@
+{
+  "title": "De Onde Vêm as Boas Ideias: A História Natural da Inovação",
+  "meta_description": "Steven Johnson investiga os ambientes que promovem inovações, mostrando que grandes ideias raramente vêm em 'momentos eureka', mas evoluem ao longo do tempo.",
+  "key_takeaways": [
+    "A inovação prospera no limite do adjacente possível, as possibilidades disponíveis a partir da fronteira atual.",
+    "Boas ideias necessitam de 'palpites lentos' (slow hunches), amadurecendo durante anos até a tecnologia ou o mercado as acompanharem.",
+    "O 'Exaptation' (quando uma inovação concebida para um fim é usada para outro completamente diferente) é fundamental."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Adjacente Possível"
+    },
+    {
+      "level": 2,
+      "text": "Palpites Lentos (Slow Hunches)"
+    },
+    {
+      "level": 2,
+      "text": "O Papel dos Ambientes Conectados"
+    }
+  ],
+  "body": "## O Adjacente Possível\n\nUma ideia só pode nascer quando as peças e o conhecimento para ela estão no limite das possibilidades atuais. Ninguém poderia inventar o YouTube em 1980; a internet, o vídeo digital e o streaming não existiam como blocos.\n\n## Palpites Lentos (Slow Hunches)\n\nA maioria das inovações não ocorre em um momento de genialidade repentina. Elas começam como sentimentos vagos que coexistem na mente (ou em cadernos de anotações) de criadores por décadas.\n\n## O Papel dos Ambientes Conectados\n\nA inovação, frequentemente, acontece quando ideias colidem. Cafés do iluminismo ou a rede mundial de computadores (internet) são espaços fluidos que permitem que fragmentos de ideias de diferentes pessoas se fundam para completar uma inovação.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é o Adjacente Possível?",
+      "answer": "É o espaço de novas possibilidades que se abre sempre que uma nova tecnologia ou ideia é criada. O que antes era impossível de repente se torna adjacente e alcançável."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "De Onde Vêm as Boas Ideias",
+      "author": {
+        "@type": "Person",
+        "name": "Steven Johnson"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/where-good-ideas-come-from",
+      "attribution": "Riverhead Books"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mapa mental conectando várias pequenas ideias",
+    "Árvore de evolução mostrando o adjacente possível"
+  ]
+}

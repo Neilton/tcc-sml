@@ -1,0 +1,42 @@
+{
+  "title": "A Arte e a Ciência do Valuation por Aswath Damodaran",
+  "meta_description": "Entenda os princípios de avaliação de empresas de Aswath Damodaran, o 'Rei do Valuation' da Universidade de NYU.",
+  "key_takeaways": [
+    "Valuation não é apenas ciência (números) nem só arte (histórias), mas a interseção de ambos.",
+    "Toda avaliação de empresa madura deve se apoiar no Fluxo de Caixa Descontado (DCF).",
+    "Riscos, incertezas e o ciclo de vida da empresa afetam severamente as taxas de desconto."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Unindo Narrativa e Números"
+    }
+  ],
+  "body": "Aswath Damodaran, professor da NYU Stern, é a maior autoridade acadêmica viva sobre avaliação de ativos (Valuation). Ele defende que cada avaliação precisa ter uma 'Narrativa' coerente por trás dos 'Números' gerados nas planilhas. Modelar fluxos de caixa e calcular o custo de capital (WACC) é a espinha dorsal, mas a genialidade real está em saber como premissas macroeconômicas ou disrupções tecnológicas ajustam o valor terminal do negócio. Ele também enfatiza não perder de vista que os mercados precificam com base em emoções no curto prazo, gerando ineficiências.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é Fluxo de Caixa Descontado (DCF)?",
+      "answer": "É um método de avaliação que projeta os fluxos de caixa futuros de uma empresa e os traz a valor presente usando uma taxa de desconto adequada."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Valuation e Avaliação de Ativos",
+      "author": {
+        "@type": "Person",
+        "name": "Aswath Damodaran"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pages.stern.nyu.edu/~adamodar/",
+      "attribution": "Aswath Damodaran"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Balança com a palavra 'Narrativa' de um lado e 'Números' do outro"
+  ]
+}

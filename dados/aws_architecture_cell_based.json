@@ -1,0 +1,42 @@
+{
+  "title": "Cell-Based Architecture",
+  "meta_description": "Como a AWS desenha sistemas para resiliência máxima utilizando Arquitetura Baseada em Células (Cell-Based Architecture) para limitar o raio de falhas.",
+  "key_takeaways": [
+    "Em vez de escalar um sistema indefinidamente, a AWS o divide em cópias completas chamadas 'Células'.",
+    "Cada célula tem um limite de tamanho máximo predeterminado.",
+    "Falhas severas (poison pills, bad deployments) afetam apenas uma célula, não o sistema global.",
+    "Roteadores na borda (edge) mapeiam usuários/tenants para células específicas."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Limitando o Raio de Explosão"
+    },
+    {
+      "level": 2,
+      "text": "Células vs Microsserviços"
+    }
+  ],
+  "body": "## Limitando o Raio de Explosão\n\nMesmo em sistemas multi-AZ (Zonas de Disponibilidade), uma atualização de software corrompida pode derrubar todas as zonas simultaneamente. A arquitetura baseada em células isola domínios lógicos. Se a Célula 1 cair, as Células 2 a 100 continuam funcionando perfeitamente, garantindo que grandes interrupções globais não ocorram.\n\n## Células vs Microsserviços\n\nCélulas são implantações independentes de toda a stack (todos os microsserviços e bancos de dados para um grupo de clientes). O trade-off é o aumento no custo de infraestrutura e a complexidade na camada de roteamento inicial, além de exigir automação rigorosa para fazer deploy em dezenas de células de forma canário.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Cell-Based Architecture",
+      "author": {
+        "@type": "Person",
+        "name": "AWS Architecture"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://aws.amazon.com/architecture/",
+      "attribution": "AWS Architecture Blog"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de roteamento mostrando tráfego direcionado para células isoladas"
+  ]
+}

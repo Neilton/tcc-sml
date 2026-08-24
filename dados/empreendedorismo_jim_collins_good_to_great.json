@@ -1,0 +1,52 @@
+{
+  "title": "Feitas para Durar / Empresas Feitas para Vencer (Good to Great)",
+  "meta_description": "A análise rigorosa de Jim Collins sobre o porquê algumas empresas saltam da mediocridade para a excelência e se mantêm lá.",
+  "key_takeaways": [
+    "Liderança Nível 5: Líderes extraordinários misturam humildade pessoal com intensa vontade profissional.",
+    "Primeiro Quem, Depois O Quê: Coloque as pessoas certas no ônibus antes de decidir o destino.",
+    "O Conceito do Ouriço (Hedgehog Concept): Foque na intersecção entre o que você ama, no que pode ser o melhor do mundo e o que dá dinheiro.",
+    "Encare os Fatos Brutais: Nunca perca a fé de que vencerá no final, mas confronte a dura realidade atual (O Paradoxo de Stockdale)."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Do Bom ao Excelente"
+    },
+    {
+      "level": 2,
+      "text": "Líderes de Nível 5"
+    },
+    {
+      "level": 2,
+      "text": "O Conceito do Ouriço"
+    }
+  ],
+  "body": "# Do Bom ao Excelente\n\nBaseado em uma profunda pesquisa de anos, Jim Collins descobriu que o 'bom' é o inimigo do 'excelente'. Muitas empresas não se tornam fantásticas justamente porque se acomodam em ser apenas boas.\n\n## Líderes de Nível 5\n\nCollins desmistifica a ideia do CEO celebridade. Os líderes que transformaram suas empresas eram indivíduos incrivelmente determinados, porém modestos. Quando as coisas dão certo, eles olham pela janela para dar o crédito; quando dão errado, eles olham no espelho para assumir a culpa.\n\n## O Conceito do Ouriço\n\nA essência da estratégia corporativa de sucesso. As empresas excelentes funcionam baseadas em um princípio simples. Elas descobrem a interseção de três círculos: o que as apaixona, o que as move economicamente, e em que elas podem ser literalmente as melhores do mundo. O que estiver fora disso, é descartado.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que significa 'Primeiro quem, depois o quê'?",
+      "answer": "Significa que antes de definir uma nova visão estratégica, você deve garantir que possui as pessoas certas na equipe, e as erradas fora dela."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Empresas Feitas para Vencer (Good to Great)",
+      "author": {
+        "@type": "Person",
+        "name": "Jim Collins"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.jimcollins.com/books/good-to-great.html",
+      "attribution": "Jim Collins - Good to Great"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Os três círculos do Conceito do Ouriço",
+    "Capa do Livro Good to Great"
+  ]
+}

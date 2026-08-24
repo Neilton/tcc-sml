@@ -1,0 +1,52 @@
+{
+  "title": "Acordos de Venture Capital (Venture Deals)",
+  "meta_description": "Desmistificando o processo de captação de recursos com Brad Feld e Jason Mendelson, ensinando fundadores a negociarem seus Term Sheets de igual para igual.",
+  "key_takeaways": [
+    "Existem duas coisas que importam em um termo de compromisso (Term Sheet): Economia e Controle.",
+    "Avaliação pre-money vs post-money é crucial, mas a diluição futura e as preferências de liquidação podem ser letais.",
+    "É vital entender a estrutura interna de um fundo de Venture Capital para saber com quem negociar.",
+    "O papel do advogado de startups é estruturar negócios justos, não atrapalhá-los."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Mistério do Capital de Risco"
+    },
+    {
+      "level": 2,
+      "text": "Economia e Controle"
+    },
+    {
+      "level": 2,
+      "text": "A Psicologia do Investidor"
+    }
+  ],
+  "body": "# O Mistério do Capital de Risco\n\nBrad Feld escreveu este manual para nivelar o campo de jogo entre investidores de risco experientes e fundadores de primeira viagem. O investimento de VC possui jargões pesados projetados para favorecer o capital; entender essas regras é questão de sobrevivência.\n\n## Economia e Controle\n\nFeld simplifica a negociação focando no que realmente importa. Economia diz respeito a como o dinheiro será dividido na hora do 'exit' (venda da empresa), sendo guiada pelo valuation e 'liquidation preference'. Controle diz respeito a quem toma as decisões finais (vagas no conselho e direitos de proteção).\n\n## A Psicologia do Investidor\n\nPara negociar de forma eficaz, o fundador precisa saber como os VCs ganham dinheiro (taxa de administração vs 'carried interest') e qual o ciclo de vida do fundo deles. Isso explica a pressão por crescimento a todo custo e liquidez em 7 a 10 anos.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é 'Liquidation Preference'?",
+      "answer": "É uma cláusula que determina quem recebe o dinheiro primeiro quando a empresa é vendida ou liquidada; geralmente protege os investidores para garantir que recebam o capital de volta antes dos fundadores."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Acordos de Venture Capital (Venture Deals)",
+      "author": {
+        "@type": "Person",
+        "name": "Brad Feld"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.venturedeals.com/",
+      "attribution": "Venture Deals - Brad Feld e Jason Mendelson"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Capa do livro Venture Deals",
+    "Ilustração de negociação entre fundador e investidor"
+  ]
+}

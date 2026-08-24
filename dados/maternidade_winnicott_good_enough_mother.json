@@ -1,0 +1,50 @@
+{
+  "title": "A Mãe Suficientemente Boa",
+  "meta_description": "Exploração do conceito de mãe suficientemente boa de Donald Winnicott e seu impacto no desenvolvimento infantil.",
+  "key_takeaways": [
+    "Perfeição não é necessária; a adequação é essencial.",
+    "O ambiente facilitador é crucial para o desenvolvimento do ego.",
+    "Falhas maternas graduais ajudam a criança a lidar com a realidade."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Introdução ao Conceito de Winnicott"
+    },
+    {
+      "level": 2,
+      "text": "A Ilusão da Onipotência"
+    },
+    {
+      "level": 2,
+      "text": "Desilusão Gradual"
+    }
+  ],
+  "body": "# Introdução ao Conceito de Winnicott\n\nDonald Winnicott introduziu o conceito de 'mãe suficientemente boa' para aliviar a pressão da perfeição materna. Ele argumentou que a adaptação inicial completa às necessidades do bebê é vital, mas deve ser seguida por uma falha gradual na adaptação, o que permite que a criança aprenda a tolerar a frustração e a reconhecer a realidade externa.\n\n## A Ilusão da Onipotência\n\nNo início, a mãe cria um ambiente que dá ao bebê a ilusão de que seus desejos criam magicamente os objetos que os satisfazem.\n\n## Desilusão Gradual\n\nCom o tempo, pequenas falhas na adaptação materna (como demorar um pouco para responder ao choro) ajudam o bebê a perceber que a mãe é um ser separado.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "O que é uma mãe suficientemente boa?",
+      "answer": "É aquela que atende perfeitamente às necessidades iniciais do bebê, mas gradualmente permite pequenas frustrações para promover a independência."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "A Mãe Suficientemente Boa",
+      "author": {
+        "@type": "Person",
+        "name": "Donald Winnicott"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Donald_Woods_Winnicott",
+      "attribution": "Donald Winnicott - Playing and Reality"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Mãe e bebê interagindo de forma relaxada e natural."
+  ]
+}

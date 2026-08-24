@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: The Conscious Parent - Shefali Tsabary",
+  "meta_description": "Transformando a educação dos filhos em uma jornada de crescimento espiritual e autoconhecimento para os pais.",
+  "key_takeaways": [
+    "Conceito central de Shefali Tsabary.",
+    "Transformando a educação dos filhos em uma jornada de crescimento espiritual e autoconhecimento para os pais.",
+    "Aplicações práticas para regulação emocional e desenvolvimento cognitivo."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Conscious Parent"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Desenvolvimento Infantil"
+    }
+  ],
+  "body": "## Framework de Desenvolvimento Infantil\n\nNesta obra seminal de **Shefali Tsabary**, o foco está na compreensão profunda da mente infantil. \n\nA premissa principal ('Transformando a educação dos filhos em uma jornada de crescimento espiritual e autoconhecimento para os pais.') desafia os paradigmas tradicionais de disciplina autoritária, sugerindo que o desenvolvimento cognitivo e emocional ótimo exige conexão, presença e um ambiente adequadamente estruturado.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Conscious Parent",
+      "author": {
+        "@type": "Person",
+        "name": "Shefali Tsabary"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/maternity/TheConsciousParent",
+      "attribution": "Shefali Tsabary"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema de desenvolvimento cognitivo",
+    "Ilustração de regulação emocional entre pai e filho"
+  ]
+}

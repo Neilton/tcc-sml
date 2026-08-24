@@ -1,0 +1,51 @@
+{
+  "title": "Trust Me, I'm Lying: Confessions of a Media Manipulator",
+  "meta_description": "Ryan Holiday exposes the modern media landscape and how marketers can manipulate blogs and news outlets.",
+  "key_takeaways": [
+    "Modern media is driven by pageviews, making it vulnerable to sensationalism.",
+    "Marketers can trade up the chain: pitch small blogs, which are then sourced by larger outlets.",
+    "Anger is the most viral emotion."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Economics of Outrage"
+    },
+    {
+      "level": 2,
+      "text": "Trading Up the Chain"
+    },
+    {
+      "level": 2,
+      "text": "The Monster Returns"
+    }
+  ],
+  "body": "Ryan Holiday's *Trust Me, I'm Lying* is a controversial but essential look into the mechanics of digital PR and media manipulation. Holiday reveals how the incentive structure of online journalism (pay-per-click) forces blogs to publish unverified, sensational stories. By understanding this, marketers can manufacture news. They can plant a story on a small, hungry blog, which gets aggregated by mid-tier sites, and eventually picked up by national news. He warns, however, that this toxic media environment can eventually destroy the brands that use it.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What is 'trading up the chain'?",
+      "answer": "Planting a story on a small blog so that larger, more credible news outlets will pick it up as a source."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Trust Me, I'm Lying: Confessions of a Media Manipulator",
+      "author": {
+        "@type": "Person",
+        "name": "Ryan Holiday"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ryanholiday.net/",
+      "attribution": "Ryan Holiday Blog"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A diagram showing media aggregation flow",
+    "Cover of Trust Me, I'm Lying"
+  ]
+}

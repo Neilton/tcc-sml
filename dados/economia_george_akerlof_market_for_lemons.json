@@ -1,0 +1,37 @@
+{
+  "title": "The Market for 'Lemons'",
+  "meta_description": "Síntese do artigo clássico de George Akerlof sobre assimetria de informação e incerteza de qualidade no mercado.",
+  "key_takeaways": [
+    "A assimetria de informação ocorre quando uma parte (como o vendedor) tem mais informações que a outra (o comprador).",
+    "Isso pode levar à seleção adversa, expulsando produtos de alta qualidade do mercado.",
+    "Sinalização e garantias são mecanismos de mercado para superar esse problema."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "Assimetria de Informação e Seleção Adversa"
+    }
+  ],
+  "body": "# The Market for 'Lemons'\n\nAkerlof ilustra como a incerteza da qualidade no mercado de carros usados pode levar ao colapso do mercado para carros bons...",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Market for 'Lemons'",
+      "author": {
+        "@type": "Person",
+        "name": "George Akerlof"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Market_for_Lemons",
+      "attribution": "Wikipedia"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Limão e um carro ao lado, representando bens defeituosos"
+  ]
+}

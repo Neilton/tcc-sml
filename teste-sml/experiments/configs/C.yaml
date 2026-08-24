@@ -1,0 +1,8 @@
+# Braço C — SLM + QLoRA (ganho do fine-tuning; isola H2 vs B)
+arm: C
+generator: slm_local
+model: qwen3:4b-instruct-2507-q4_K_M
+adapter: adapters/seo-4b   # e adapters/ocr-4b conforme a tarefa
+constrained_decoding: false
+temperature: 0.0
+reps: 3

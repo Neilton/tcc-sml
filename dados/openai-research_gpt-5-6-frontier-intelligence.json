@@ -1,0 +1,43 @@
+{
+  "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
+  "meta_description": "An overview of OpenAI's GPT-5.6 model family, including Sol, Terra, and Luna, focusing on scalability, efficiency, and cost-effectiveness tradeoffs.",
+  "key_takeaways": [
+    "GPT-5.6 introduces a tiered architecture with Sol (flagship), Terra (cost-effective), and Luna (high-efficiency).",
+    "Architectural tradeoffs allow users to optimize for performance vs. cost depending on the workload.",
+    "The model family is designed to scale with ambition, balancing capability and resource constraints."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The GPT-5.6 Model Family Architecture"
+    },
+    {
+      "level": 2,
+      "text": "Sol vs. Terra vs. Luna: A Cost-Performance Tradeoff"
+    },
+    {
+      "level": 2,
+      "text": "Scalability and Efficiency"
+    }
+  ],
+  "body": "# The GPT-5.6 Model Family Architecture\n\nThe launch of OpenAI's GPT-5.6 model family introduces a deliberate architectural choice to offer a tiered intelligence system. Rather than a monolithic model, the architecture is split into three distinct models: Sol, Terra, and Luna.\n\n## Sol vs. Terra vs. Luna: A Cost-Performance Tradeoff\n\nThis tiered approach directly addresses the primary tradeoff in modern AI deployments: performance vs. cost. **Sol** represents the flagship, maximum-capability architecture, prioritizing raw intelligence over compute efficiency. **Terra** serves as the balanced architecture, offering cost-effectiveness for standard enterprise workloads. **Luna** is the high-efficiency model, where the architecture trades absolute reasoning depth for speed and minimal resource consumption.\n\n## Scalability and Efficiency\n\nFrom a systems architecture perspective, this allows developers to route queries dynamically based on the complexity of the task. Simple tasks can be routed to Luna, preserving expensive compute resources for Sol when deep reasoning is required. This architectural pattern—routing based on complexity—is essential for building scalable, cost-effective AI applications in production.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "GPT-5.6: Frontier intelligence that scales with your ambition",
+      "author": {
+        "@type": "Person",
+        "name": "OpenAI Research"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://openai.com/index/gpt-5-6/",
+      "attribution": "OpenAI Research"
+    }
+  ],
+  "image_alt_suggestions": []
+}

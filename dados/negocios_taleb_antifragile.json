@@ -1,0 +1,41 @@
+{
+  "title": "Antifrágil: Coisas que se Beneficiam com o Caos",
+  "meta_description": "O conceito de Antifragilidade de Nassim Nicholas Taleb: como sistemas prosperam sob estresse, volatilidade e desordem.",
+  "key_takeaways": [
+    "O frágil quebra com o estresse; o resiliente resiste ao estresse; o antifrágil melhora com o estresse.",
+    "A superproteção de sistemas (economia, negócios, saúde) cria fragilidade sistêmica.",
+    "A tentativa de eliminar o risco e a volatilidade aumenta o perigo dos Cisnes Negros."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "O Conceito de Antifragilidade"
+    },
+    {
+      "level": 1,
+      "text": "A Ilusão da Previsibilidade"
+    }
+  ],
+  "body": "Nassim Taleb desafia a visão tradicional de gestão de riscos, argumentando que devemos construir sistemas, organizações e estratégias que ganhem com a desordem, o estresse e a aleatoriedade, ao invés de apenas tentar prevê-los ou resistir a eles.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "Antifrágil",
+      "author": {
+        "@type": "Person",
+        "name": "Nassim Nicholas Taleb"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/taleb",
+      "attribution": "Nassim Nicholas Taleb"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Gráfico mostrando Frágil vs Resiliente vs Antifrágil"
+  ]
+}

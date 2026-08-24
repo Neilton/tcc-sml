@@ -1,0 +1,28 @@
+{
+  "api_key_recorded": false,
+  "arm": "L",
+  "completed_at_utc": "2026-08-22T13:30:36.177349+00:00",
+  "external_egress": true,
+  "manifest_sha256": "c2c757461d028fa131cb2dbd9b2c1e0394405d22063a68f4d1506be405b1a9d2",
+  "max_tokens": 512,
+  "model": "google/gemini-3.7-flash",
+  "prompt_sha256": "2b4385249cc2885ef6cbf8bd849fa02206b924ea1bbba8cf6437694dfc75c6e2",
+  "result_sha256": "a2798936d2ac0030b4de6f01b5eb18e113d587de2f402023af86deac5176d432",
+  "run_id": "2026-08-22-openrouter-gemini37-smoke",
+  "sample": {
+    "document_ids": [
+      "cord-v1:validation:50:8759d588dc2fd384e5e69ce2b4ac5c85cc0936b9622a932b0105231832058018"
+    ],
+    "flow": "imagem→Qwen3-VL multimodal",
+    "not_evidence_for": "OCR textual→SLM",
+    "pilot_status": "exploratory_preliminary",
+    "seed": 20260816,
+    "selection_algorithm": "sha256(str(seed)+document_id), ascending",
+    "size": 1,
+    "split": "validation"
+  },
+  "sample_sha256": "312905c9e5cba46169b80f1bfeb3f4703b2abb25f2743ae49d3d3f29af23f7b4",
+  "schema_sha256": "2a1c54806d7ffa0663815497299408e2b31b66ea2bfa29cb4171e1dce2eed9bf",
+  "started_at_utc": "2026-08-22T13:30:30.967762+00:00",
+  "status": "complete"
+}

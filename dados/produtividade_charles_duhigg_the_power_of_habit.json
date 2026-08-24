@@ -1,0 +1,42 @@
+{
+  "title": "Síntese: The Power of Habit - Charles Duhigg",
+  "meta_description": "O loop do hábito: Deixa, Rotina e Recompensa, e como hackear isso para ser mais produtivo.",
+  "key_takeaways": [
+    "Conceito central de Charles Duhigg.",
+    "O loop do hábito: Deixa, Rotina e Recompensa, e como hackear isso para ser mais produtivo.",
+    "Aplicações práticas para rotina e eliminação de distrações."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Power of Habit"
+    },
+    {
+      "level": 2,
+      "text": "Framework de Produtividade"
+    }
+  ],
+  "body": "## Framework de Produtividade\n\nNesta obra seminal de **Charles Duhigg**, o foco está em como reestruturar nossa relação com o trabalho e o tempo. A abordagem defende que a produtividade não é sobre fazer mais, mas sobre fazer o certo. \n\nA premissa principal ('O loop do hábito: Deixa, Rotina e Recompensa, e como hackear isso para ser mais produtivo.') desafia a hiper-ocupação moderna, sugerindo que a verdadeira eficiência exige limites claros, sistemas intencionais e proteção rigorosa da atenção.",
+  "tables": [],
+  "faq": [],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Power of Habit",
+      "author": {
+        "@type": "Person",
+        "name": "Charles Duhigg"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.com/ThePowerofHabit",
+      "attribution": "Charles Duhigg"
+    }
+  ],
+  "image_alt_suggestions": [
+    "Esquema visual do sistema de produtividade",
+    "Diagrama de blocos de tempo e gestão de energia"
+  ]
+}

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.cuda/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Dados, modelos e artefatos pesados (não versionar)
+data/raw/*
+!data/raw/MANIFEST.json
+!data/raw/clinocr_bench/
+data/raw/clinocr_bench/*
+!data/raw/clinocr_bench/INVENTORY.json
+data/**/images/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+models/
+adapters/
+outputs/
+unsloth_compiled_cache/
+
+# Resultados gerados (manter results.csv versionável se desejado; ignorar figuras pesadas)
+results/figures/
+*.log
+
+# Segredos / ambiente
+.env
+.env.*
+*.key
+*.pem
+secrets*
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

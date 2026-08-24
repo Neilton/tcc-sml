@@ -1,0 +1,51 @@
+{
+  "title": "The Ultimate Sales Letter",
+  "meta_description": "Dan Kennedy's step-by-step guide to writing copy that grabs attention and forces action.",
+  "key_takeaways": [
+    "Understand your customer's deepest fears and desires before writing a word.",
+    "Use a strong, benefit-driven headline to stop the reader in their tracks.",
+    "Always include a strong Call to Action (CTA) and a compelling reason to act NOW."
+  ],
+  "headings": [
+    {
+      "level": 1,
+      "text": "The Power of the Pen"
+    },
+    {
+      "level": 2,
+      "text": "Getting Inside the Customer's Head"
+    },
+    {
+      "level": 2,
+      "text": "Structuring the Pitch"
+    }
+  ],
+  "body": "In *The Ultimate Sales Letter*, direct-response legend Dan Kennedy provides a systematic approach to copywriting. Kennedy emphasizes that effective copy relies on deep psychological understanding rather than clever wordplay. Before writing, marketers must understand what keeps their prospect awake at night. The letter must systematically build the case, prove the claims with evidence (testimonials), reverse the risk (guarantees), and create absolute urgency to force an immediate response.",
+  "tables": [],
+  "faq": [
+    {
+      "question": "What makes an ultimate sales letter?",
+      "answer": "Deep customer insight, a gripping headline, undeniable proof, and a compelling offer with urgency."
+    }
+  ],
+  "jsonld": [
+    {
+      "@type": "Article",
+      "headline": "The Ultimate Sales Letter",
+      "author": {
+        "@type": "Person",
+        "name": "Dan Kennedy"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://magneticmarketing.com/",
+      "attribution": "Dan Kennedy / Magnetic Marketing"
+    }
+  ],
+  "image_alt_suggestions": [
+    "A classic long-form sales letter",
+    "Dan Kennedy copywriting framework"
+  ]
+}
